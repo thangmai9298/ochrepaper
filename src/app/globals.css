@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-paper: #f5efe6;
+  --bg-card: #fbf8f3;
+  --bg-subtle: #ece3d5;
+  --border-paper: #ddd1bf;
+  --border-strong: #c8b8a2;
+  --ink: #2c221e;
+  --ink-muted: #5f5149;
+  --primary-ochre: #c68b3c;
+  --primary-ochre-dark: #8e5f20;
+  --secondary-terracotta: #a44a3f;
+  --secondary-terracotta-dark: #86382f;
+}
+
+@theme inline {
+  --color-paper: var(--bg-paper);
+  --color-card: var(--bg-card);
+  --color-subtle: var(--bg-subtle);
+  --color-border-paper: var(--border-paper);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ochre: var(--primary-ochre);
+  --color-ochre-dark: var(--primary-ochre-dark);
+  --color-terracotta: var(--secondary-terracotta);
+  --color-terracotta-dark: var(--secondary-terracotta-dark);
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background-color: var(--bg-paper);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-paper);
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(198, 139, 60, 0.06), transparent 42%),
+    radial-gradient(circle at 85% 10%, rgba(164, 74, 63, 0.05), transparent 36%),
+    radial-gradient(rgba(44, 34, 30, 0.03) 0.5px, transparent 0.5px);
+  background-size: 100% 100%, 100% 100%, 18px 18px;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-serif);
+  font-variation-settings: "SOFT" 40, "WONK" 0;
+}
+
+.studio-prose {
+  --tw-prose-body: #2c221e;
+  --tw-prose-headings: #2c221e;
+  --tw-prose-lead: #5f5149;
+  --tw-prose-links: #8e5f20;
+  --tw-prose-bold: #2c221e;
+  --tw-prose-counters: #8e5f20;
+  --tw-prose-bullets: #c68b3c;
+  --tw-prose-hr: #ddd1bf;
+  --tw-prose-quotes: #2c221e;
+  --tw-prose-quote-borders: #c68b3c;
+  --tw-prose-captions: #5f5149;
+  --tw-prose-code: #2c221e;
+  --tw-prose-th-borders: #c8b8a2;
+  --tw-prose-td-borders: #ddd1bf;
+  max-width: none;
+}
+
+.studio-prose h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-paper);
+}
+
+.studio-prose h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  margin-top: 1.8rem;
+  margin-bottom: 0.65rem;
+}
+
+.studio-prose a {
+  text-decoration: underline;
+  text-decoration-color: rgba(198, 139, 60, 0.55);
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.studio-prose a:hover {
+  color: var(--secondary-terracotta-dark);
+  text-decoration-color: var(--secondary-terracotta);
+}
+
+.studio-prose blockquote {
+  background-color: var(--bg-card);
+  border-left: 3px solid var(--primary-ochre);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.9rem 1.25rem;
+  font-style: normal;
+}
+
+.studio-prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-paper);
+  border-radius: 0.625rem;
+  font-size: 0.92rem;
+}
+
+.studio-prose thead th {
+  background-color: var(--bg-subtle);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 0.95rem;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+.studio-prose tbody td {
+  padding: 0.75rem 0.95rem;
+  border-bottom: 1px solid var(--border-paper);
+  vertical-align: top;
+}
+
+.studio-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.paper-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-paper);
+  box-shadow: 0 1px 0 rgba(44, 34, 30, 0.03), 0 12px 30px -24px rgba(44, 34, 30, 0.25);
+}
+
+.deckle-divider {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--border-strong) 18%,
+    var(--primary-ochre) 50%,
+    var(--border-strong) 82%,
+    transparent
+  );
+  opacity: 0.55;
+}

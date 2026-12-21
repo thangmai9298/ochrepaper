@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Burnt Sienna vs Red Oxide">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.045"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect x="44" y="44" width="712" height="1112" rx="18" fill="none" stroke="#C8B8A2" stroke-width="2"/>
+  <text x="80" y="106" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4" fill="#6E5846">OCHREPAPER · STUDIO PLATE</text>
+  <text x="720" y="106" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="600" letter-spacing="2" fill="#9E4A2F">PBr7 · PR101</text>
+  
+        <circle cx="315" cy="390" r="190" fill="#9E4A2F" opacity="0.92"/>
+        <circle cx="485" cy="545" r="175" fill="#B85C3A" opacity="0.82"/>
+        <circle cx="350" cy="725" r="165" fill="#733726" opacity="0.88"/>
+        <rect x="130" y="180" width="540" height="740" rx="18" fill="none" stroke="#2F2623" stroke-width="2" opacity="0.22"/>
+      
+  <g transform="translate(80, 1020)">
+    <text x="0" y="0" font-family="Georgia, serif" font-size="38" font-weight="600" fill="#2C221E">Burnt Sienna vs Red Oxide</text>
+    <g transform="translate(0, 32)">
+      <circle cx="18" cy="18" r="16" fill="#9E4A2F" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="66" cy="18" r="16" fill="#B85C3A" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="114" cy="18" r="16" fill="#733726" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="162" cy="18" r="16" fill="#D69E7E" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="210" cy="18" r="16" fill="#2F2623" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+    </g>
+    <text x="640" y="56" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2" fill="#6E5846">2:3 ARCHIVAL</text>
+  </g>
+  <rect width="800" height="1200" filter="url(#grain)" opacity="0.9"/>
+</svg>

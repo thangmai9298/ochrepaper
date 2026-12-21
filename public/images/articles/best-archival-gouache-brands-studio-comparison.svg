@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Matte Studio Gouache">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.045"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#F7F1E7"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect x="44" y="44" width="712" height="1112" rx="18" fill="none" stroke="#C8B8A2" stroke-width="2"/>
+  <text x="80" y="106" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4" fill="#6E5846">OCHREPAPER · STUDIO PLATE</text>
+  <text x="720" y="106" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="600" letter-spacing="2" fill="#B85D3B">PIGMENT STUDY</text>
+  
+        <rect x="120" y="170" width="560" height="750" rx="20" fill="#EDE5D8" stroke="#2B2523" stroke-width="1.5" opacity="0.9"/>
+        <path d="M190 310 C320 260, 490 340, 610 290 L610 440 C470 495, 310 415, 190 465 Z" fill="#B85D3B" opacity="0.92"/>
+        <path d="M180 495 C315 445, 485 520, 615 470 L615 620 C480 675, 315 595, 180 645 Z" fill="#C89D46" opacity="0.9"/>
+        <path d="M195 680 C330 630, 475 710, 605 660 L605 805 C470 855, 330 785, 195 835 Z" fill="#4F6D6A" opacity="0.9"/>
+      
+  <g transform="translate(80, 1020)">
+    <text x="0" y="0" font-family="Georgia, serif" font-size="38" font-weight="600" fill="#2C221E">Matte Studio Gouache</text>
+    <g transform="translate(0, 32)">
+      <circle cx="18" cy="18" r="16" fill="#B85D3B" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="66" cy="18" r="16" fill="#C89D46" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="114" cy="18" r="16" fill="#4F6D6A" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="162" cy="18" r="16" fill="#EDE5D8" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+      <circle cx="210" cy="18" r="16" fill="#2B2523" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
+    </g>
+    <text x="640" y="56" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2" fill="#6E5846">2:3 ARCHIVAL</text>
+  </g>
+  <rect width="800" height="1200" filter="url(#grain)" opacity="0.9"/>
+</svg>
