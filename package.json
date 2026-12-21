@@ -11,7 +11,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",
-    "verify": "npm run validate && npm run typecheck && npm run build"
+    "audit:etsy": "node scripts/analyze-etsy-seo.mjs",
+    "media:cc0": "node scripts/fetch-cc0-artworks.mjs --dry-run",
+    "verify": "npm run validate && npm run audit:etsy && npm run typecheck && npm run build"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.2.5",

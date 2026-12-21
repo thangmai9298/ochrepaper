@@ -12,6 +12,7 @@ interface EtsyZazzleProductCardProps {
   sizes?: string;
   campaign?: string;
   priceRange?: string;
+  utmTerm?: string;
 }
 
 export function EtsyZazzleProductCard({
@@ -24,23 +25,30 @@ export function EtsyZazzleProductCard({
   sizes = '8×12" · 12×18" · 16×24" · 24×36" (20×30 – 60×90 cm)',
   campaign = "print-collection",
   priceRange,
+  utmTerm,
 }: EtsyZazzleProductCardProps) {
   const safeSlug = title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-  const trackedEtsyUrl = buildUtmUrl(etsyUrl, {
+  const rawEtsyUrl = buildUtmUrl(etsyUrl, {
     campaign,
     content: `${safeSlug}-etsy`,
     medium: "editorial-card",
   });
+  const trackedEtsyUrl = utmTerm
+    ? `${rawEtsyUrl}${rawEtsyUrl.includes("?") ? "&" : "?"}utm_term=${encodeURIComponent(utmTerm)}`
+    : rawEtsyUrl;
 
-  const trackedZazzleUrl = buildUtmUrl(zazzleUrl, {
+  const rawZazzleUrl = buildUtmUrl(zazzleUrl, {
     campaign,
     content: `${safeSlug}-zazzle`,
     medium: "editorial-card",
   });
+  const trackedZazzleUrl = utmTerm
+    ? `${rawZazzleUrl}${rawZazzleUrl.includes("?") ? "&" : "?"}utm_term=${encodeURIComponent(utmTerm)}`
+    : rawZazzleUrl;
 
   return (
     <aside className="paper-card not-prose my-8 overflow-hidden rounded-2xl">
@@ -103,6 +111,12 @@ export function EtsyZazzleProductCard({
               </strong>{" "}
               {sizes}
             </p>
+
+            <div className="mt-2.5 flex flex-wrap gap-1.5 font-mono text-[10px] font-medium text-ochre-dark">
+              <span className="rounded bg-subtle px-2 py-0.5">300 DPI</span>
+              <span className="rounded bg-subtle px-2 py-0.5">2:3 US &amp; Metric</span>
+              <span className="rounded bg-subtle px-2 py-0.5">Archival Matte</span>
+            </div>
 
             <div className="mt-3.5">
               <PaletteStrip colors={paletteHex} compact />

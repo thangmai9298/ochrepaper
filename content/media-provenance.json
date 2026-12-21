@@ -1,0 +1,48 @@
+{
+  "site": "OchrePaper",
+  "updatedAt": "2026-12-21",
+  "policy": "Every non-original image or plate must carry CC0 1.0 Public Domain, museum Open Access, or verified commercial license provenance before production use.",
+  "assets": [
+    {
+      "file": "public/images/articles/arches-vs-fabriano-artistico-watercolor-paper.svg",
+      "source": "OchrePaper Original Studio Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "OchrePaper Studio",
+      "sourceUrl": "https://ochrepaper.com/supplies/arches-vs-fabriano-artistico-watercolor-paper",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/yellow-ochre-py43-vs-raw-sienna-pigment-guide.svg",
+      "source": "OchrePaper Original Studio Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "OchrePaper Studio",
+      "sourceUrl": "https://ochrepaper.com/swatches/yellow-ochre-py43-vs-raw-sienna-pigment-guide",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/warm-ochre-terracotta-botanical-2x3-prints.svg",
+      "source": "OchrePaper Original Studio Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "OchrePaper Studio",
+      "sourceUrl": "https://ochrepaper.com/shop/warm-ochre-terracotta-botanical-2x3-prints",
+      "status": "active"
+    }
+  ],
+  "recommendedCc0Sources": [
+    {
+      "name": "Art Institute of Chicago Open Access API",
+      "apiUrl": "https://api.artic.edu/api/v1/artworks/search",
+      "license": "CC0 1.0 Public Domain"
+    },
+    {
+      "name": "The Metropolitan Museum of Art Open Access API",
+      "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/search",
+      "license": "CC0 1.0 Public Domain"
+    },
+    {
+      "name": "Cleveland Museum of Art Open Access API",
+      "apiUrl": "https://openaccess-api.clevelandart.org/api/artworks/",
+      "license": "CC0 1.0 Public Domain"
+    }
+  ]
+}
