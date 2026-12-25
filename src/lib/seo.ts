@@ -27,7 +27,7 @@ export function absoluteUrl(path: string): string {
 
 export function buildMetadata(input: BuildMetadataInput): Metadata {
   const canonical = absoluteUrl(input.path);
-  const ogImage = absoluteUrl(input.image || "/images/articles/warm-ochre-terracotta-botanical-2x3-prints.svg");
+  const ogImage = absoluteUrl(input.image || "/images/articles/warm-ochre-terracotta-botanical-2x3-prints.jpg");
 
   return {
     title: input.title,

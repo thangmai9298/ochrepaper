@@ -1,34 +1,96 @@
 {
   "site": "OchrePaper",
-  "updatedAt": "2026-12-21",
-  "policy": "Every non-original image or plate must carry CC0 1.0 Public Domain, museum Open Access, or verified commercial license provenance before production use.",
+  "updatedAt": "2026-12-25",
+  "policy": "All production article plates are sourced from CC0 1.0 Public Domain museum open-access archives (Cleveland Museum of Art & Art Institute of Chicago).",
   "assets": [
     {
-      "file": "public/images/articles/arches-vs-fabriano-artistico-watercolor-paper.svg",
-      "source": "OchrePaper Original Studio Vector",
-      "license": "Original Studio Asset (All Rights Reserved)",
-      "attribution": "OchrePaper Studio",
-      "sourceUrl": "https://ochrepaper.com/supplies/arches-vs-fabriano-artistico-watercolor-paper",
+      "file": "public/images/articles/arches-vs-fabriano-artistico-watercolor-paper.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Black and White Bird Perched on a Shrub",
+      "attribution": "Shafi' Abbasi (Iranian) (1651–52) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1971.84",
       "status": "active"
     },
     {
-      "file": "public/images/articles/yellow-ochre-py43-vs-raw-sienna-pigment-guide.svg",
-      "source": "OchrePaper Original Studio Vector",
-      "license": "Original Studio Asset (All Rights Reserved)",
-      "attribution": "OchrePaper Studio",
-      "sourceUrl": "https://ochrepaper.com/swatches/yellow-ochre-py43-vs-raw-sienna-pigment-guide",
+      "file": "public/images/articles/best-archival-gouache-brands-studio-comparison.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Trompe l'Oeil Still Life",
+      "attribution": "Jacobus Cornelis Meyer (Dutch, active 1700s) (c. 1754) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1955.376",
       "status": "active"
     },
     {
-      "file": "public/images/articles/warm-ochre-terracotta-botanical-2x3-prints.svg",
-      "source": "OchrePaper Original Studio Vector",
-      "license": "Original Studio Asset (All Rights Reserved)",
-      "attribution": "OchrePaper Studio",
-      "sourceUrl": "https://ochrepaper.com/shop/warm-ochre-terracotta-botanical-2x3-prints",
+      "file": "public/images/articles/yellow-ochre-py43-vs-raw-sienna-pigment-guide.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "The Golden Hour",
+      "attribution": "Samuel Palmer (British, 1805–1881) (1865) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/2009.3",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/burnt-sienna-pbr7-vs-red-iron-oxide-pr101.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "L'Invite",
+      "attribution": "Louis Rolland Trinquesse (French, c. 1746–c. 1800) (1775) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/2008.364",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/2x3-vertical-print-framing-size-chart.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Lions and Tigers in Peony and Bamboo",
+      "attribution": "Yamaguchi Sekkei (Japanese, 1644–1732) (1668) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1972.10",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/museum-glass-archival-mat-board-framing-guide.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Pasture Rose (Rosa Carolina Corymbosa)",
+      "attribution": "Pierre-Joseph Redouté (French, 1759–1840) (1817–24) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1959.15",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/warm-ochre-terracotta-botanical-2x3-prints.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Large Flowering Sensitive Plant, Plate 16",
+      "attribution": "Joseph Constantine Stadler (German, active 1780–1822) (1799) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1955.479",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/minimalist-earth-tone-studio-prints-2x3.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Tsukudajima from  Eitai Bridge, from the series One Hundred Views of Famous Places in Edo",
+      "attribution": "Utagawa Hiroshige (Japanese, 1797–1858) (1858) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/1992.73",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/why-museum-prints-need-deckled-edges.jpg",
+      "source": "Cleveland Museum of Art",
+      "title": "Youth Playing a Lyre to a Maiden by a Fountain",
+      "attribution": "Carl Wilhelm I Kolbe (German, 1757–1835) (1803) · Cleveland Museum of Art",
+      "license": "CC0 1.0 Public Domain",
+      "sourceUrl": "https://clevelandart.org/art/2019.243",
       "status": "active"
     }
   ],
   "recommendedCc0Sources": [
+    {
+      "name": "Cleveland Museum of Art Open Access API",
+      "apiUrl": "https://openaccess-api.clevelandart.org/api/artworks/",
+      "license": "CC0 1.0 Public Domain"
+    },
     {
       "name": "Art Institute of Chicago Open Access API",
       "apiUrl": "https://api.artic.edu/api/v1/artworks/search",
@@ -37,11 +99,6 @@
     {
       "name": "The Metropolitan Museum of Art Open Access API",
       "apiUrl": "https://collectionapi.metmuseum.org/public/collection/v1/search",
-      "license": "CC0 1.0 Public Domain"
-    },
-    {
-      "name": "Cleveland Museum of Art Open Access API",
-      "apiUrl": "https://openaccess-api.clevelandart.org/api/artworks/",
       "license": "CC0 1.0 Public Domain"
     }
   ]
