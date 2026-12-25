@@ -2,115 +2,178 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --bg-paper: #f5efe6;
-  --bg-card: #fbf8f3;
-  --bg-subtle: #ece3d5;
-  --border-paper: #ddd1bf;
-  --border-strong: #c8b8a2;
-  --ink: #2c221e;
-  --ink-muted: #5f5149;
-  --primary-ochre: #c68b3c;
-  --primary-ochre-dark: #8e5f20;
-  --secondary-terracotta: #a44a3f;
-  --secondary-terracotta-dark: #86382f;
+  /* It's Nice That — Art-School Broadsheet Tokens */
+  --color-page-mist: #f0efef;
+  --color-card-white: #ffffff;
+  --color-ink: #2b2b2b;
+  --color-graphite: #676767;
+  --color-slate: #555555;
+  --color-faint-line: #c2c2c2;
+  --color-ash: #929292;
+  --color-banner-cream: #faead9;
+  --color-signal-violet: #8147ff;
+  --color-deep-iris: #6219ff;
+  --color-hi-vis-yellow: #ffd519;
+
+  /* Compatibility aliases for existing utility classes */
+  --bg-paper: #f0efef;
+  --bg-card: #ffffff;
+  --bg-subtle: #faead9;
+  --border-paper: #c2c2c2;
+  --border-strong: #2b2b2b;
+  --ink: #2b2b2b;
+  --ink-muted: #676767;
+  --primary-ochre: #2b2b2b;
+  --primary-ochre-dark: #2b2b2b;
+  --secondary-terracotta: #8147ff;
+  --secondary-terracotta-dark: #6219ff;
 }
 
 @theme inline {
+  --color-page-mist: var(--color-page-mist);
+  --color-card-white: var(--color-card-white);
+  --color-ink: var(--color-ink);
+  --color-graphite: var(--color-graphite);
+  --color-slate: var(--color-slate);
+  --color-faint-line: var(--color-faint-line);
+  --color-ash: var(--color-ash);
+  --color-banner-cream: var(--color-banner-cream);
+  --color-signal-violet: var(--color-signal-violet);
+  --color-deep-iris: var(--color-deep-iris);
+  --color-hi-vis-yellow: var(--color-hi-vis-yellow);
+
   --color-paper: var(--bg-paper);
   --color-card: var(--bg-card);
   --color-subtle: var(--bg-subtle);
   --color-border-paper: var(--border-paper);
-  --color-ink: var(--ink);
   --color-ink-muted: var(--ink-muted);
   --color-ochre: var(--primary-ochre);
   --color-ochre-dark: var(--primary-ochre-dark);
   --color-terracotta: var(--secondary-terracotta);
   --color-terracotta-dark: var(--secondary-terracotta-dark);
-  --font-serif: "Fraunces", Georgia, Cambria, serif;
+
+  --font-display: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 html {
-  background-color: var(--bg-paper);
-  color: var(--ink);
+  background-color: var(--color-page-mist);
+  color: var(--color-ink);
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--bg-paper);
-  background-image:
-    radial-gradient(circle at 15% 15%, rgba(198, 139, 60, 0.06), transparent 42%),
-    radial-gradient(circle at 85% 10%, rgba(164, 74, 63, 0.05), transparent 36%),
-    radial-gradient(rgba(44, 34, 30, 0.03) 0.5px, transparent 0.5px);
-  background-size: 100% 100%, 100% 100%, 18px 18px;
-  color: var(--ink);
+  background-color: var(--color-page-mist);
+  color: var(--color-ink);
   font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.53;
+  letter-spacing: 0.08px;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-h1,
-h2,
-h3,
-h4,
-.font-display {
-  font-family: var(--font-serif);
-  font-variation-settings: "SOFT" 40, "WONK" 0;
+/* Signature wide-tracked LabilVariable-style display typography */
+.font-broadsheet {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.091em;
+}
+
+.type-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.6vw, 2.5rem); /* 40px */
+  line-height: 1.2;
+  letter-spacing: 0.091em; /* 3.64px at 40px */
+}
+
+.type-heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.2;
+  letter-spacing: 1.93px;
+}
+
+.type-label {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 1.47;
+  letter-spacing: 0.33px;
+}
+
+/* Strictly flat — no shadows, 0px cards */
+.paper-card {
+  background-color: var(--color-card-white);
+  border: 1px solid var(--color-faint-line);
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .studio-prose {
-  --tw-prose-body: #2c221e;
-  --tw-prose-headings: #2c221e;
-  --tw-prose-lead: #5f5149;
-  --tw-prose-links: #8e5f20;
-  --tw-prose-bold: #2c221e;
-  --tw-prose-counters: #8e5f20;
-  --tw-prose-bullets: #c68b3c;
-  --tw-prose-hr: #ddd1bf;
-  --tw-prose-quotes: #2c221e;
-  --tw-prose-quote-borders: #c68b3c;
-  --tw-prose-captions: #5f5149;
-  --tw-prose-code: #2c221e;
-  --tw-prose-th-borders: #c8b8a2;
-  --tw-prose-td-borders: #ddd1bf;
+  --tw-prose-body: #2b2b2b;
+  --tw-prose-headings: #2b2b2b;
+  --tw-prose-lead: #676767;
+  --tw-prose-links: #6219ff;
+  --tw-prose-bold: #2b2b2b;
+  --tw-prose-counters: #2b2b2b;
+  --tw-prose-bullets: #2b2b2b;
+  --tw-prose-hr: #c2c2c2;
+  --tw-prose-quotes: #2b2b2b;
+  --tw-prose-quote-borders: #ffd519;
+  --tw-prose-captions: #555555;
+  --tw-prose-code: #2b2b2b;
+  --tw-prose-th-borders: #2b2b2b;
+  --tw-prose-td-borders: #c2c2c2;
   max-width: none;
+  font-size: 15px;
+  line-height: 1.53;
+  letter-spacing: 0.08px;
 }
 
 .studio-prose h2 {
-  font-family: var(--font-serif);
-  font-weight: 600;
-  letter-spacing: -0.015em;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 25px;
+  line-height: 1.2;
+  letter-spacing: 1.93px;
   margin-top: 2.5rem;
   margin-bottom: 0.9rem;
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid var(--border-paper);
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-faint-line);
 }
 
 .studio-prose h3 {
-  font-family: var(--font-serif);
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 18px;
+  letter-spacing: 0.04em;
   margin-top: 1.8rem;
   margin-bottom: 0.65rem;
 }
 
 .studio-prose a {
+  color: var(--color-deep-iris);
   text-decoration: underline;
-  text-decoration-color: rgba(198, 139, 60, 0.55);
+  text-decoration-color: rgba(98, 25, 255, 0.35);
   text-underline-offset: 3px;
   font-weight: 500;
 }
 
 .studio-prose a:hover {
-  color: var(--secondary-terracotta-dark);
-  text-decoration-color: var(--secondary-terracotta);
+  color: var(--color-ink);
+  text-decoration-color: var(--color-ink);
 }
 
 .studio-prose blockquote {
-  background-color: var(--bg-card);
-  border-left: 3px solid var(--primary-ochre);
-  border-radius: 0 0.5rem 0.5rem 0;
-  padding: 0.9rem 1.25rem;
+  background-color: var(--color-banner-cream);
+  border-left: 2px solid var(--color-hi-vis-yellow);
+  border-radius: 0;
+  padding: 0.95rem 1.25rem;
   font-style: normal;
 }
 
@@ -119,26 +182,27 @@ h4,
   width: 100%;
   overflow-x: auto;
   border-collapse: collapse;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-paper);
-  border-radius: 0.625rem;
-  font-size: 0.92rem;
+  background-color: var(--color-card-white);
+  border: 1px solid var(--color-faint-line);
+  border-radius: 0;
+  font-size: 14px;
 }
 
 .studio-prose thead th {
-  background-color: var(--bg-subtle);
-  color: var(--ink);
-  font-family: var(--font-sans);
-  font-weight: 600;
+  background-color: var(--color-page-mist);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: 0.04em;
   text-align: left;
   padding: 0.75rem 0.95rem;
-  border-bottom: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--color-faint-line);
   white-space: nowrap;
 }
 
 .studio-prose tbody td {
   padding: 0.75rem 0.95rem;
-  border-bottom: 1px solid var(--border-paper);
+  border-bottom: 1px solid var(--color-faint-line);
   vertical-align: top;
 }
 
@@ -146,21 +210,11 @@ h4,
   border-bottom: none;
 }
 
-.paper-card {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-paper);
-  box-shadow: 0 1px 0 rgba(44, 34, 30, 0.03), 0 12px 30px -24px rgba(44, 34, 30, 0.25);
+.pill-control {
+  border-radius: 75px;
 }
 
 .deckle-divider {
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    var(--border-strong) 18%,
-    var(--primary-ochre) 50%,
-    var(--border-strong) 82%,
-    transparent
-  );
-  opacity: 0.55;
+  background-color: var(--color-faint-line);
 }

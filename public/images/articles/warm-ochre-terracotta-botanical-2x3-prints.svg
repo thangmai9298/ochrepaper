@@ -1,41 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Botanical Edition · 2:3 Print">
-  <defs>
-    <filter id="grain">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="table" tableValues="0 0.045"/>
-      </feComponentTransfer>
-    </filter>
-    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0%" stop-color="#F7F1E7"/>
-      <stop offset="100%" stop-color="#EAE0D1"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="1200" fill="url(#bg)"/>
-  <rect x="44" y="44" width="712" height="1112" rx="18" fill="none" stroke="#C8B8A2" stroke-width="2"/>
-  <text x="80" y="106" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="4" fill="#6E5846">OCHREPAPER · STUDIO PLATE</text>
-  <text x="720" y="106" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="600" letter-spacing="2" fill="#C68B3C">COLLECTION 01</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200" role="img" aria-label="Botanical 2:3 Edition">
+  <rect width="800" height="1200" fill="#C68B3C"/>
+  <text x="64" y="96" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" letter-spacing="4" fill="#FFFFFF">OCHREPAPER</text>
+  <text x="736" y="96" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="22" letter-spacing="2" fill="#FFFFFF">SERIES 01</text>
   
-        <rect x="120" y="175" width="560" height="760" rx="12" fill="#E8DCC8" stroke="#2C221E" stroke-width="1.5" opacity="0.85"/>
-        <circle cx="400" cy="430" r="170" fill="#C68B3C" opacity="0.78"/>
-        <path d="M180 935 C220 710, 390 650, 620 735 L620 935 Z" fill="#A44A3F" opacity="0.88"/>
-        <path d="M402 885 C395 660, 405 495, 412 275" stroke="#2C221E" stroke-width="8" stroke-linecap="round" fill="none"/>
-        <path d="M404 710 C320 670, 270 605, 250 520 C330 550, 375 610, 404 710 Z" fill="#6C7259" opacity="0.92"/>
-        <path d="M406 655 C490 610, 545 550, 565 465 C485 495, 435 560, 406 655 Z" fill="#6C7259" opacity="0.92"/>
-        <path d="M408 530 C335 495, 295 435, 285 360 C350 390, 385 445, 408 530 Z" fill="#6C7259" opacity="0.9"/>
-        <path d="M410 475 C478 440, 520 385, 535 320 C470 350, 432 405, 410 475 Z" fill="#6C7259" opacity="0.9"/>
+        <rect x="95" y="150" width="610" height="800" fill="#FAEAD9"/>
+        <circle cx="400" cy="420" r="185" fill="#A44A3F"/>
+        <path d="M140 950 C200 680, 400 620, 660 720 L660 950 Z" fill="#2B2B2B"/>
+        <path d="M402 900 C395 660, 408 480, 412 245" stroke="#2B2B2B" stroke-width="12" fill="none"/>
+        <path d="M404 700 C300 660, 240 580, 220 480 C320 515, 375 590, 404 700 Z" fill="#6B7B3C"/>
+        <path d="M406 640 C510 590, 575 510, 595 415 C500 455, 435 530, 406 640 Z" fill="#6B7B3C"/>
+        <path d="M408 490 C325 450, 280 380, 265 300 C340 335, 385 400, 408 490 Z" fill="#6B7B3C"/>
       
-  <g transform="translate(80, 1020)">
-    <text x="0" y="0" font-family="Georgia, serif" font-size="38" font-weight="600" fill="#2C221E">Botanical Edition · 2:3 Print</text>
-    <g transform="translate(0, 32)">
-      <circle cx="18" cy="18" r="16" fill="#C68B3C" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
-      <circle cx="66" cy="18" r="16" fill="#A44A3F" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
-      <circle cx="114" cy="18" r="16" fill="#E8DCC8" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
-      <circle cx="162" cy="18" r="16" fill="#6C7259" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
-      <circle cx="210" cy="18" r="16" fill="#2C221E" stroke="#2C221E" stroke-opacity="0.2" stroke-width="1.5"/>
-    </g>
-    <text x="640" y="56" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="20" letter-spacing="2" fill="#6E5846">2:3 ARCHIVAL</text>
-  </g>
-  <rect width="800" height="1200" filter="url(#grain)" opacity="0.9"/>
+  <rect x="64" y="1020" width="672" height="114" fill="#FFFFFF"/>
+  <text x="92" y="1076" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="500" letter-spacing="2" fill="#2B2B2B">Botanical 2:3 Edition</text>
+  <text x="92" y="1110" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="1" fill="#676767">2:3 RISOGRAPH STUDIO PLATE</text>
+  <rect x="688" y="1044" width="24" height="66" fill="#FFD519"/>
 </svg>

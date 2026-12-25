@@ -1,20 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/fraunces/500.css";
-import "@fontsource/fraunces/600.css";
-import "@fontsource/fraunces/700.css";
 import "@fontsource/dm-sans/400.css";
 import "@fontsource/dm-sans/500.css";
 import "@fontsource/dm-sans/600.css";
-import "@fontsource/dm-sans/700.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/600.css";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { FloatingBottomNav } from "@/components/layout/FloatingBottomNav";
+import { getAllArticles } from "@/lib/content";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SITE_URL,
+  SILOS,
+} from "@/lib/site";
 
 export const viewport: Viewport = {
-  themeColor: "#F5EFE6",
+  themeColor: "#f0efef",
   width: "device-width",
   initialScale: 1,
 };
@@ -49,12 +53,20 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const searchEntries = getAllArticles().map((article) => ({
+    title: article.frontmatter.title,
+    description: article.frontmatter.description,
+    urlPath: article.urlPath,
+    siloLabel: SILOS[article.silo].shortLabel,
+  }));
+
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col overflow-x-clip bg-paper text-ink antialiased">
+      <body className="flex min-h-screen flex-col overflow-x-clip bg-page-mist text-ink antialiased">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <FloatingBottomNav entries={searchEntries} />
       </body>
     </html>
   );

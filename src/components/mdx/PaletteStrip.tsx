@@ -12,7 +12,7 @@ export function PaletteStrip({ colors, labels, compact = false }: PaletteStripPr
       className={
         compact
           ? "flex items-center gap-1.5"
-          : "flex flex-wrap items-center gap-3 rounded-xl border border-border-paper bg-card p-3"
+          : "flex flex-wrap items-center gap-3 border border-faint-line bg-card-white p-3"
       }
       aria-label="Color palette swatches"
     >
@@ -24,8 +24,8 @@ export function PaletteStrip({ colors, labels, compact = false }: PaletteStripPr
           <span
             className={
               compact
-                ? "h-3.5 w-3.5 rounded-full border border-ink/15 shadow-xs"
-                : "h-7 w-7 rounded-full border border-ink/15 shadow-xs"
+                ? "h-3.5 w-3.5 border border-ink/20"
+                : "h-6 w-6 border border-ink/20"
             }
             style={{ backgroundColor: hex }}
             title={labels?.[idx] ? `${labels[idx]} (${hex})` : hex}
@@ -35,7 +35,7 @@ export function PaletteStrip({ colors, labels, compact = false }: PaletteStripPr
               {labels?.[idx] && (
                 <span className="text-[11px] font-medium text-ink">{labels[idx]}</span>
               )}
-              <span className="font-mono text-[11px] uppercase text-ink-muted">
+              <span className="font-mono text-[11px] uppercase text-graphite">
                 {hex}
               </span>
             </span>

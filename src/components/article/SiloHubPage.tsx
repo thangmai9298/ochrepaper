@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
 import { getArticlesBySilo } from "@/lib/content";
 import { SILOS, type SiloSlug } from "@/lib/site";
 import { buildBreadcrumbJsonLd } from "@/lib/seo";
@@ -21,36 +20,32 @@ export function SiloHubPage({ silo }: SiloHubPageProps) {
   return (
     <>
       <JsonLd data={buildBreadcrumbJsonLd(breadcrumbs)} />
-      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-        <nav aria-label="Breadcrumb" className="mb-6">
-          <ol className="flex items-center gap-1.5 text-xs text-ink-muted">
+      <div className="mx-auto max-w-[1200px] px-5 py-10">
+        <nav aria-label="Breadcrumb" className="mb-5">
+          <ol className="type-label flex items-center gap-2 text-graphite">
             <li>
-              <Link href="/" className="transition hover:text-ink">
+              <Link href="/" className="transition hover:text-deep-iris">
                 Home
               </Link>
             </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5" />
-            </li>
-            <li className="font-medium text-ink" aria-current="page">
+            <li aria-hidden="true">/</li>
+            <li className="text-ink" aria-current="page">
               {def.label}
             </li>
           </ol>
         </nav>
 
-        <header className="max-w-3xl border-b border-border-paper pb-8">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
+        <header className="max-w-3xl border-b border-faint-line pb-8">
+          <span className="inline-block rounded-[75px] border-l-2 border-l-hi-vis-yellow px-2.5 py-0.5 text-[11px] tracking-[0.33px] text-ink">
             {def.eyebrow}
-          </p>
-          <h1 className="mt-2 font-serif text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
-            {def.title}
-          </h1>
-          <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
+          </span>
+          <h1 className="type-display mt-3 text-ink">{def.title}</h1>
+          <p className="mt-4 text-[15px] leading-[1.53] tracking-[0.08px] text-graphite">
             {def.description}
           </p>
         </header>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
             <ArticleCard key={`${article.silo}-${article.slug}`} article={article} />
           ))}

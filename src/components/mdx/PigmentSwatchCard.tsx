@@ -1,4 +1,4 @@
-import { ExternalLink, Sparkles } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { AFFILIATE_REL } from "@/lib/site";
 
 interface PigmentSwatchCardProps {
@@ -35,101 +35,73 @@ export function PigmentSwatchCard({
   const diluted = undertoneHex || `${hex}55`;
 
   return (
-    <aside className="paper-card not-prose my-7 overflow-hidden rounded-2xl">
-      <div className="grid gap-0 sm:grid-cols-[190px_1fr]">
-        {/* Tactile wash swatch block */}
+    <aside className="not-prose my-7 border border-faint-line bg-card-white">
+      <div className="grid gap-0 sm:grid-cols-[180px_1fr]">
         <div
-          className="relative flex min-h-[176px] flex-col justify-between p-4"
+          className="relative flex min-h-[168px] flex-col justify-between p-4"
           style={{
             background: `linear-gradient(160deg, ${hex} 0%, ${hex} 50%, ${diluted} 100%)`,
           }}
         >
-          <div className="flex items-center justify-between gap-2">
-            <span className="rounded-full bg-[#FBF8F3]/92 px-2.5 py-0.5 font-mono text-xs font-semibold text-ink shadow-xs">
-              {pigmentCode}
-            </span>
-          </div>
-          <div className="rounded-lg bg-[#FBF8F3]/92 px-2.5 py-1.5 backdrop-blur-xs">
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-wide text-ink">
+          <span className="self-start rounded-[75px] bg-card-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-ink">
+            {pigmentCode}
+          </span>
+          <div className="bg-card-white px-2.5 py-1.5">
+            <p className="font-mono text-[11px] font-medium uppercase text-ink">
               {hex}
             </p>
             {undertoneHex && (
-              <p className="font-mono text-[10px] uppercase text-ink-muted">
+              <p className="font-mono text-[10px] uppercase text-graphite">
                 Wash: {undertoneHex}
               </p>
             )}
           </div>
         </div>
 
-        {/* Pigment metadata & studio notes */}
-        <div className="flex flex-col justify-between gap-4 p-5 sm:p-6">
+        <div className="flex flex-col justify-between gap-4 p-5">
           <div>
-            <div className="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wider text-ochre-dark">
-              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{brand}</span>
-              {binder && (
-                <>
-                  <span aria-hidden="true">·</span>
-                  <span className="text-ink-muted">{binder}</span>
-                </>
-              )}
-            </div>
-            <h4 className="mt-1.5 font-serif text-xl font-semibold text-ink">
+            <p className="type-label uppercase text-graphite">
+              {brand}
+              {binder ? ` · ${binder}` : ""}
+            </p>
+            <h4 className="mt-1 font-broadsheet text-[18px] tracking-[0.04em] text-ink">
               {name}
             </h4>
 
-            <dl className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-              <div className="rounded-lg border border-border-paper bg-paper/75 px-3 py-2">
-                <dt className="text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-                  Lightfastness
-                </dt>
-                <dd className="mt-0.5 text-xs font-semibold text-ink">
-                  {lightfastness}
-                </dd>
+            <dl className="mt-4 grid grid-cols-2 gap-2.5 border-y border-faint-line py-3 sm:grid-cols-4">
+              <div>
+                <dt className="type-label text-graphite">Lightfastness</dt>
+                <dd className="text-[13px] font-medium text-ink">{lightfastness}</dd>
               </div>
-              <div className="rounded-lg border border-border-paper bg-paper/75 px-3 py-2">
-                <dt className="text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-                  Transparency
-                </dt>
-                <dd className="mt-0.5 text-xs font-semibold text-ink">
-                  {transparency}
-                </dd>
+              <div>
+                <dt className="type-label text-graphite">Transparency</dt>
+                <dd className="text-[13px] font-medium text-ink">{transparency}</dd>
               </div>
-              <div className="rounded-lg border border-border-paper bg-paper/75 px-3 py-2">
-                <dt className="text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-                  Granulation
-                </dt>
-                <dd className="mt-0.5 text-xs font-semibold text-ink">
-                  {granulation}
-                </dd>
+              <div>
+                <dt className="type-label text-graphite">Granulation</dt>
+                <dd className="text-[13px] font-medium text-ink">{granulation}</dd>
               </div>
-              <div className="rounded-lg border border-border-paper bg-paper/75 px-3 py-2">
-                <dt className="text-[10px] font-semibold uppercase tracking-wider text-ink-muted">
-                  Staining
-                </dt>
-                <dd className="mt-0.5 text-xs font-semibold text-ink">
-                  {staining}
-                </dd>
+              <div>
+                <dt className="type-label text-graphite">Staining</dt>
+                <dd className="text-[13px] font-medium text-ink">{staining}</dd>
               </div>
             </dl>
 
             {notes && (
-              <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+              <p className="mt-3 text-[14px] leading-[1.53] text-graphite">
                 {notes}
               </p>
             )}
           </div>
 
           {affiliateUrl && (
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border-paper pt-3.5">
-              <span className="text-[11px] text-ink-muted">
-                Affiliate link · Independent studio swatch
-              </span>
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+              <span className="type-label text-graphite">Affiliate link</span>
               <a
                 href={affiliateUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center gap-1.5 rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-paper transition hover:bg-terracotta-dark"
+                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-4 py-1.5 text-[12px] text-card-white transition hover:bg-deep-iris"
               >
                 {ctaLabel}
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />

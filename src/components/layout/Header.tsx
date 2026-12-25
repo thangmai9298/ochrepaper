@@ -1,90 +1,123 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
-import { SITE_NAME, SILO_LIST } from "@/lib/site";
+import { Menu, X } from "lucide-react";
+import { SITE_NAME, SITE_TAGLINE, SILO_LIST } from "@/lib/site";
 
 export function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
-    <header className="sticky top-0 z-40 border-b border-border-paper bg-paper/92 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
-        <Link
-          href="/"
-          className="group inline-flex items-center gap-2.5 text-ink"
-          aria-label={`${SITE_NAME} home`}
-        >
-          <span
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-border-strong bg-card shadow-xs transition group-hover:border-ochre"
-            aria-hidden="true"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              className="h-5 w-5"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <rect x="4" y="3" width="16" height="18" rx="2" fill="#E8DCC8" stroke="#2C221E" strokeWidth="1.4" />
-              <circle cx="12" cy="11" r="4.5" fill="#C68B3C" />
-              <path d="M7 18.2C9 15.2 15 15.2 17 18.2" fill="#A44A3F" />
-            </svg>
-          </span>
-          <span className="flex flex-col leading-none">
-            <span className="font-serif text-xl font-semibold tracking-tight text-ink">
-              {SITE_NAME}
-            </span>
-            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.16em] text-ochre-dark">
-              Studio &amp; Pigment Journal
-            </span>
-          </span>
-        </Link>
-
-        <nav
-          aria-label="Primary navigation"
-          className="hidden items-center gap-1 md:flex"
-        >
-          {SILO_LIST.map((silo) => (
-            <Link
-              key={silo.slug}
-              href={silo.path}
-              className="rounded-full px-3.5 py-1.5 text-sm font-medium text-ink-muted transition hover:bg-subtle hover:text-ink"
-            >
-              {silo.label}
-            </Link>
-          ))}
+    <header className="w-full bg-page-mist">
+      {/* Top Partner Banner — 40px tall, Banner Cream #faead9 */}
+      <div className="w-full bg-banner-cream">
+        <div className="mx-auto grid min-h-[40px] max-w-[1200px] grid-cols-1 items-center gap-2 px-5 py-2 text-[11px] sm:grid-cols-3 sm:py-0">
           <Link
-            href="/about"
-            className="ml-1 rounded-full border border-border-paper bg-card px-3.5 py-1.5 text-sm font-medium text-ink transition hover:border-ochre"
+            href="/shop"
+            className="flex flex-col leading-tight transition hover:text-deep-iris sm:items-start"
           >
-            About
+            <span className="font-medium text-ink">Etsy 2:3 Printables</span>
+            <span className="text-graphite">300 DPI US &amp; Metric Downloads</span>
           </Link>
-        </nav>
-
-        <Link
-          href="/shop"
-          className="inline-flex items-center rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-paper transition hover:bg-terracotta-dark md:hidden"
-        >
-          Print Shop
-        </Link>
+          <Link
+            href="/wall-art-guides"
+            className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-center"
+          >
+            <span className="font-medium text-ink">Archival Framing Guides</span>
+            <span className="text-graphite">Museum Glass &amp; Cotton Mats</span>
+          </Link>
+          <Link
+            href="/swatches"
+            className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-end"
+          >
+            <span className="font-medium text-ink">Color Index Archive</span>
+            <span className="text-graphite">PY43 · PBr7 · PR101 Swatches</span>
+          </Link>
+        </div>
       </div>
 
-      {/* Compact mobile silo strip */}
-      <nav
-        aria-label="Mobile silo navigation"
-        className="flex items-center gap-2 overflow-x-auto border-t border-border-paper/70 px-5 py-2 md:hidden"
-      >
-        {SILO_LIST.map((silo) => (
-          <Link
-            key={silo.slug}
-            href={silo.path}
-            className="whitespace-nowrap rounded-full border border-border-paper bg-card px-3 py-1 text-xs font-medium text-ink"
-          >
-            {silo.shortLabel}
-          </Link>
-        ))}
+      {/* Centered Masthead — no top nav bar, hamburger on right */}
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-5 py-7 sm:py-9">
+        <div className="w-9" aria-hidden="true" />
+
         <Link
-          href="/about"
-          className="whitespace-nowrap rounded-full border border-border-paper bg-card px-3 py-1 text-xs font-medium text-ink-muted"
+          href="/"
+          className="group flex flex-col items-center text-center text-ink"
+          aria-label={`${SITE_NAME} home`}
         >
-          About
+          <span className="font-broadsheet text-[28px] font-normal leading-none tracking-[0.14em] text-ink sm:text-[36px]">
+            {SITE_NAME}
+          </span>
+          <span className="type-label mt-2 text-graphite">
+            {SITE_TAGLINE}
+          </span>
         </Link>
-      </nav>
+
+        <button
+          type="button"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-expanded={menuOpen}
+          aria-label={menuOpen ? "Close studio directory" : "Open studio directory"}
+          className="flex h-9 w-9 items-center justify-center rounded-[75px] text-ink transition hover:bg-card-white"
+        >
+          {menuOpen ? (
+            <X className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
+          ) : (
+            <Menu className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
+          )}
+        </button>
+      </div>
+
+      {/* Minimal Flat Directory Drawer */}
+      {menuOpen && (
+        <nav
+          aria-label="Studio directory"
+          className="border-y border-faint-line bg-card-white"
+        >
+          <div className="mx-auto grid max-w-[1200px] gap-6 px-5 py-6 sm:grid-cols-2 md:grid-cols-3">
+            {SILO_LIST.map((silo) => (
+              <Link
+                key={silo.slug}
+                href={silo.path}
+                onClick={() => setMenuOpen(false)}
+                className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"
+              >
+                <span className="font-broadsheet text-[15px] tracking-[0.06em] text-ink group-hover:text-deep-iris">
+                  {silo.label}
+                </span>
+                <span className="mt-0.5 text-[12px] text-graphite">
+                  {silo.eyebrow}
+                </span>
+              </Link>
+            ))}
+            <Link
+              href="/about"
+              onClick={() => setMenuOpen(false)}
+              className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"
+            >
+              <span className="font-broadsheet text-[15px] tracking-[0.06em] text-ink group-hover:text-deep-iris">
+                About the Studio
+              </span>
+              <span className="mt-0.5 text-[12px] text-graphite">
+                Materials &amp; Permanence Standards
+              </span>
+            </Link>
+            <Link
+              href="/affiliate-disclosure"
+              onClick={() => setMenuOpen(false)}
+              className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"
+            >
+              <span className="font-broadsheet text-[15px] tracking-[0.06em] text-ink group-hover:text-deep-iris">
+                Affiliate Disclosure
+              </span>
+              <span className="mt-0.5 text-[12px] text-graphite">
+                FTC Partner Transparency
+              </span>
+            </Link>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }

@@ -1,7 +1,12 @@
 import Link from "next/link";
-import { ArrowRight, Layers, Palette, Ruler, Sparkles } from "lucide-react";
 import { getAllArticles } from "@/lib/content";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SILO_LIST } from "@/lib/site";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SILOS,
+  formatDisplayDate,
+} from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ArticleCard } from "@/components/article/ArticleCard";
@@ -12,212 +17,151 @@ export const metadata = buildMetadata({
   path: "/",
 });
 
-const SILO_ICONS = {
-  supplies: Layers,
-  swatches: Palette,
-  "wall-art-guides": Ruler,
-  shop: Sparkles,
-};
+const TRIPTYCH_GROUNDS = ["#8147ff", "#1e6091", "#6b7b3c"];
 
 export default function HomePage() {
   const articles = getAllArticles();
-  const featured = articles.find(
-    (a) => a.slug === "warm-ochre-terracotta-botanical-2x3-prints"
-  ) || articles[0];
-  const secondaryFeatured = articles.find(
-    (a) => a.slug === "yellow-ochre-py43-vs-raw-sienna-pigment-guide"
-  ) || articles[1];
+  const feedItems = articles.slice(0, 3);
+  const triptychItems = [
+    articles.find((a) => a.slug === "warm-ochre-terracotta-botanical-2x3-prints") || articles[0],
+    articles.find((a) => a.slug === "yellow-ochre-py43-vs-raw-sienna-pigment-guide") || articles[1],
+    articles.find((a) => a.slug === "minimalist-earth-tone-studio-prints-2x3") || articles[2],
+  ].filter(Boolean);
+  const featured =
+    articles.find((a) => a.slug === "arches-vs-fabriano-artistico-watercolor-paper") ||
+    articles[0];
 
   return (
     <>
       <JsonLd data={buildWebsiteJsonLd()} />
 
-      {/* Editorial Studio Hero */}
-      <section className="mx-auto max-w-6xl px-5 pb-14 pt-12 sm:px-8 sm:pt-16">
-        <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-          <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-ochre/40 bg-card px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
-              <span className="h-2 w-2 rounded-full bg-terracotta" aria-hidden="true" />
-              Independent Fine-Art &amp; Studio Journal
-            </p>
-
-            <h1 className="mt-5 font-serif text-4xl font-semibold leading-[1.08] tracking-tight text-ink sm:text-6xl">
-              Earth pigments, cotton papers &amp; quiet{" "}
-              <span className="italic text-terracotta-dark">2:3 prints</span>.
+      {/* 1. The Studio Feed — Horizontal 3-column strip with square 0px thumbs */}
+      <section className="mx-auto max-w-[1200px] px-5 pb-10 pt-2">
+        <div className="flex items-center justify-between border-t border-faint-line py-2.5">
+          <div className="flex flex-wrap items-baseline gap-3">
+            <h1 className="font-broadsheet text-[13px] font-medium tracking-[0.06em] text-ink">
+              The Studio Feed
             </h1>
+            <span className="type-label text-graphite">
+              Refreshed Dec 2026
+            </span>
+          </div>
+          <Link
+            href="/supplies"
+            className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.04em] text-ink transition hover:text-deep-iris"
+          >
+            <span>Explore All</span>
+            <span className="h-2.5 w-2.5 bg-ink" aria-hidden="true" />
+          </Link>
+        </div>
 
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-              Tested archival studio supplies, verified Color Index swatches
-              (PY43, PBr7, PR101), and US/UK/CA/AU framing guides crafted for
-              artists and collectors who care how paper holds light.
-            </p>
-
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                href="/swatches"
-                className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-paper transition hover:bg-terracotta-dark"
-              >
-                Explore Pigment Swatches
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-              <Link
-                href="/shop"
-                className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-card px-6 py-3 text-sm font-semibold text-ink transition hover:border-ochre"
-              >
-                Browse 2:3 Print Shop
-              </Link>
-            </div>
-
-            {/* Signature Palette Legend */}
-            <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-border-paper pt-5">
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
-                House Palette:
+        <div className="mt-3 grid gap-5 md:grid-cols-3">
+          {feedItems.map((item, idx) => (
+            <Link
+              key={`${item.silo}-${item.slug}`}
+              href={item.urlPath}
+              className="group flex items-start gap-2.5 border-b border-faint-line pb-4 md:border-b-0 md:pb-0"
+            >
+              <div className="h-[72px] w-[72px] shrink-0 overflow-hidden bg-card-white">
+                <img
+                  src={item.frontmatter.featuredImage}
+                  alt={item.frontmatter.featuredImageAlt || item.frontmatter.title}
+                  width={72}
+                  height={72}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="min-w-0 flex-1">
+                <h2 className="text-[15px] font-medium leading-[1.3] tracking-[0.08px] text-ink transition group-hover:text-deep-iris">
+                  {item.frontmatter.title}
+                </h2>
+                <p className="type-label mt-1 text-graphite">
+                  {SILOS[item.silo].shortLabel}
+                </p>
+              </div>
+              <span className="type-label shrink-0 font-mono text-ash">
+                0{idx + 1}
               </span>
-              {[
-                { name: "Paper Ground", hex: "#F5EFE6" },
-                { name: "Yellow Ochre", hex: "#C68B3C" },
-                { name: "Terracotta", hex: "#A44A3F" },
-                { name: "Studio Ink", hex: "#2C221E" },
-              ].map((swatch) => (
-                <div key={swatch.hex} className="inline-flex items-center gap-1.5">
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* 2. Editorial Feature Triptych — Full-bleed edge-to-edge saturated panels, ZERO gaps/text */}
+      <section aria-label="Featured studio triptych" className="w-full">
+        <div className="grid grid-cols-1 gap-0 md:grid-cols-3">
+          {triptychItems.map((item, idx) => (
+            <Link
+              key={`triptych-${item.slug}`}
+              href={item.urlPath}
+              className="group flex items-center justify-center p-8 sm:p-12 md:p-14"
+              style={{ backgroundColor: TRIPTYCH_GROUNDS[idx % TRIPTYCH_GROUNDS.length] }}
+              aria-label={item.frontmatter.title}
+            >
+              <div className="w-full max-w-[270px] overflow-hidden bg-card-white transition duration-300 group-hover:scale-[1.02]">
+                <img
+                  src={item.frontmatter.featuredImage}
+                  alt={item.frontmatter.featuredImageAlt || item.frontmatter.title}
+                  width={800}
+                  height={1200}
+                  className="aspect-[2/3] w-full object-cover"
+                  fetchPriority={idx === 0 ? "high" : undefined}
+                />
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* 3. Featured Article (Large Title Block) — 2 columns, 40px wide-tracked left */}
+      {featured && (
+        <section className="mx-auto max-w-[1200px] px-5 py-10 sm:py-12">
+          <div className="grid gap-6 border-b border-faint-line pb-10 md:grid-cols-[1.25fr_0.75fr] md:items-start">
+            <div>
+              <Link href={featured.urlPath} className="group block">
+                <h2 className="type-display text-ink transition group-hover:text-deep-iris">
+                  {featured.frontmatter.title}
+                </h2>
+              </Link>
+            </div>
+            <div className="flex flex-col gap-3">
+              <p className="text-[15px] leading-[1.53] tracking-[0.08px] text-ink">
+                {featured.frontmatter.description}
+              </p>
+              <p className="type-label text-graphite">
+                Updated {formatDisplayDate(featured.frontmatter.updatedAt)}
+              </p>
+              <div className="mt-1 flex flex-wrap gap-2">
+                <Link
+                  href={SILOS[featured.silo].path}
+                  className="rounded-[75px] border-l-2 border-l-hi-vis-yellow bg-transparent px-2.5 py-1 text-[11px] tracking-[0.33px] text-ink transition hover:text-deep-iris"
+                >
+                  {SILOS[featured.silo].label}
+                </Link>
+                {featured.frontmatter.tags.slice(0, 2).map((tag) => (
                   <span
-                    className="h-4 w-4 rounded-full border border-ink/20"
-                    style={{ backgroundColor: swatch.hex }}
-                  />
-                  <span className="text-xs text-ink">{swatch.name}</span>
-                  <span className="font-mono text-[10px] text-ink-muted">
-                    {swatch.hex}
+                    key={tag}
+                    className="rounded-[75px] border border-faint-line bg-transparent px-2.5 py-1 text-[11px] tracking-[0.33px] text-graphite"
+                  >
+                    {tag}
                   </span>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
+        </section>
+      )}
 
-          {/* Vertical 2:3 Diptych Preview */}
-          <div className="grid grid-cols-2 gap-4">
-            {featured && (
-              <Link
-                href={featured.urlPath}
-                className="paper-card group block overflow-hidden rounded-2xl p-2.5 transition hover:-translate-y-1 hover:border-ochre"
-              >
-                <div className="aspect-[2/3] overflow-hidden rounded-xl">
-                  <img
-                    src={featured.frontmatter.featuredImage}
-                    alt={featured.frontmatter.featuredImageAlt || featured.frontmatter.title}
-                    width={800}
-                    height={1200}
-                    className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                    fetchPriority="high"
-                  />
-                </div>
-                <p className="mt-2.5 px-1 font-mono text-[10px] uppercase tracking-wider text-ochre-dark">
-                  Plate 01 · 2:3 Shop
-                </p>
-              </Link>
-            )}
-            {secondaryFeatured && (
-              <Link
-                href={secondaryFeatured.urlPath}
-                className="paper-card group mt-8 block overflow-hidden rounded-2xl p-2.5 transition hover:-translate-y-1 hover:border-ochre"
-              >
-                <div className="aspect-[2/3] overflow-hidden rounded-xl">
-                  <img
-                    src={secondaryFeatured.frontmatter.featuredImage}
-                    alt={
-                      secondaryFeatured.frontmatter.featuredImageAlt ||
-                      secondaryFeatured.frontmatter.title
-                    }
-                    width={800}
-                    height={1200}
-                    className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
-                  />
-                </div>
-                <p className="mt-2.5 px-1 font-mono text-[10px] uppercase tracking-wider text-terracotta-dark">
-                  Plate 02 · PY43 Study
-                </p>
-              </Link>
-            )}
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <div className="deckle-divider" />
-      </div>
-
-      {/* 4 Silos Directory */}
-      <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
-              Structured Archive
-            </p>
-            <h2 className="mt-1 font-serif text-3xl font-semibold text-ink">
-              Four Studio Silos
-            </h2>
-          </div>
-          <p className="max-w-md text-sm text-ink-muted">
-            Every guide lives in a dedicated subject silo—from archival cotton
-            sheets to conservation framing and vertical 2:3 editions.
-          </p>
-        </div>
-
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {SILO_LIST.map((silo) => {
-            const Icon = SILO_ICONS[silo.slug];
-            const count = articles.filter((a) => a.silo === silo.slug).length;
-            return (
-              <Link
-                key={silo.slug}
-                href={silo.path}
-                className="paper-card group flex flex-col justify-between rounded-2xl p-6 transition hover:-translate-y-0.5 hover:border-ochre"
-              >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <span
-                      className="flex h-10 w-10 items-center justify-center rounded-xl border border-border-paper bg-subtle"
-                      style={{ color: silo.accent }}
-                    >
-                      <Icon className="h-5 w-5" aria-hidden="true" />
-                    </span>
-                    <span className="font-mono text-[11px] text-ink-muted">
-                      {count} guides
-                    </span>
-                  </div>
-                  <h3 className="mt-4 font-serif text-xl font-semibold text-ink group-hover:text-terracotta-dark">
-                    {silo.label}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-                    {silo.description}
-                  </p>
-                </div>
-                <span className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-ochre-dark group-hover:text-terracotta-dark">
-                  Open silo
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </span>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* Latest Studio Guides */}
-      <section className="mx-auto max-w-6xl px-5 pb-6 sm:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border-paper pb-4">
-          <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
-              Complete Index
-            </p>
-            <h2 className="mt-1 font-serif text-3xl font-semibold text-ink">
-              Featured Studio Guides &amp; Editions
-            </h2>
-          </div>
-          <span className="font-mono text-xs text-ink-muted">
-            {articles.length} published notes
+      {/* 4. Article Card Grid (3-Column, 0px thumbs directly on #f0efef) */}
+      <section className="mx-auto max-w-[1200px] px-5 pb-12">
+        <div className="mb-6 flex items-baseline justify-between">
+          <h2 className="type-heading text-ink">Archive &amp; Editions</h2>
+          <span className="type-label text-graphite">
+            {articles.length} studio guides
           </span>
         </div>
 
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
             <ArticleCard key={`${article.silo}-${article.slug}`} article={article} />
           ))}

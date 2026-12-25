@@ -19,15 +19,15 @@ export default function ShopIndexPage() {
       <SiloHubPage silo="shop" />
 
       {listings.length > 0 && (
-        <section className="mx-auto max-w-6xl px-5 pb-14 sm:px-8">
-          <div className="border-t border-border-paper pt-10">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
+        <section className="mx-auto max-w-[1200px] px-5 pb-14">
+          <div className="border-t border-faint-line pt-10">
+            <span className="inline-block rounded-[75px] border-l-2 border-l-hi-vis-yellow px-2.5 py-0.5 text-[11px] tracking-[0.33px] text-ink">
               Etsy &amp; Zazzle Edition Specs
-            </p>
-            <h2 className="mt-1 font-serif text-3xl font-semibold text-ink">
+            </span>
+            <h2 className="type-heading mt-2 text-ink">
               Studio Etsy Edition Details
             </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-muted">
+            <p className="mt-2 max-w-2xl text-[15px] leading-[1.53] text-graphite">
               Every edition below ships as 300 DPI exact 2:3 files via Etsy (with
               optional archival physical printing and framing via Zazzle).
             </p>
@@ -42,64 +42,48 @@ export default function ShopIndexPage() {
                 return (
                   <article
                     key={item.id}
-                    className="paper-card flex flex-col justify-between gap-4 rounded-2xl p-6"
+                    className="flex flex-col justify-between gap-4 border border-faint-line bg-card-white p-6"
                   >
                     <div>
-                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                        <span className="rounded-full bg-subtle px-2.5 py-0.5 font-mono text-[10px] font-semibold text-ochre-dark">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 font-mono text-[10px] text-ink">
                           {item.attributes.framingRatio}
                         </span>
-                        <span className="font-mono font-semibold text-ink">
+                        <span className="font-mono text-[12px] font-medium text-ink">
                           From ${item.priceUsd.toFixed(0)} USD
                         </span>
                       </div>
-                      <h3 className="mt-3 font-serif text-xl font-semibold leading-snug text-ink">
+                      <h3 className="mt-3 font-broadsheet text-[19px] leading-snug tracking-[0.04em] text-ink">
                         {item.title.split(",")[0]}
                       </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-ink-muted">
+                      <p className="mt-2 text-[13px] leading-relaxed text-graphite">
                         {item.description.split("\n")[0]}
                       </p>
 
-                      <dl className="mt-4 grid grid-cols-2 gap-2 border-t border-border-paper pt-3 text-xs">
+                      <dl className="mt-4 grid grid-cols-2 gap-2 border-t border-faint-line pt-3 text-[12px]">
                         <div>
-                          <dt className="font-mono text-[10px] uppercase text-ink-muted">
-                            Style
-                          </dt>
-                          <dd className="font-medium text-ink">
-                            {item.attributes.style}
-                          </dd>
+                          <dt className="type-label text-graphite">Style</dt>
+                          <dd className="font-medium text-ink">{item.attributes.style}</dd>
                         </div>
                         <div>
-                          <dt className="font-mono text-[10px] uppercase text-ink-muted">
-                            Best Rooms
-                          </dt>
-                          <dd className="font-medium text-ink">
-                            {item.attributes.room}
-                          </dd>
+                          <dt className="type-label text-graphite">Best Rooms</dt>
+                          <dd className="font-medium text-ink">{item.attributes.room}</dd>
                         </div>
                         <div>
-                          <dt className="font-mono text-[10px] uppercase text-ink-muted">
-                            Format
-                          </dt>
-                          <dd className="font-medium text-ink">
-                            {item.attributes.format}
-                          </dd>
+                          <dt className="type-label text-graphite">Format</dt>
+                          <dd className="font-medium text-ink">{item.attributes.format}</dd>
                         </div>
                         <div>
-                          <dt className="font-mono text-[10px] uppercase text-ink-muted">
-                            Ratio
-                          </dt>
-                          <dd className="font-medium text-ink">
-                            {item.attributes.orientation}
-                          </dd>
+                          <dt className="type-label text-graphite">Ratio</dt>
+                          <dd className="font-medium text-ink">{item.attributes.orientation}</dd>
                         </div>
                       </dl>
                     </div>
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border-paper pt-3.5 text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-faint-line pt-3.5 text-[12px]">
                       <Link
                         href={item.articlePath}
-                        className="font-semibold text-ochre-dark hover:text-terracotta-dark hover:underline"
+                        className="text-deep-iris hover:underline"
                       >
                         Read companion guide →
                       </Link>
@@ -107,7 +91,7 @@ export default function ShopIndexPage() {
                         href={etsyLink}
                         target="_blank"
                         rel={AFFILIATE_REL}
-                        className="inline-flex items-center gap-1 rounded-full bg-terracotta px-4 py-1.5 font-semibold text-paper transition hover:bg-terracotta-dark"
+                        className="inline-flex items-center gap-1 rounded-[75px] bg-ink px-4 py-1.5 text-[12px] text-card-white transition hover:bg-deep-iris"
                       >
                         View on Etsy
                         <ExternalLink className="h-3 w-3" aria-hidden="true" />

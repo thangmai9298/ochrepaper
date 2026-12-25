@@ -1,4 +1,4 @@
-import { ExternalLink, ShoppingBag } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { AFFILIATE_REL, buildUtmUrl } from "@/lib/site";
 import { PaletteStrip } from "./PaletteStrip";
 
@@ -51,71 +51,68 @@ export function EtsyZazzleProductCard({
     : rawZazzleUrl;
 
   return (
-    <aside className="paper-card not-prose my-8 overflow-hidden rounded-2xl">
-      <div className="grid gap-6 p-5 sm:grid-cols-[190px_1fr] sm:p-6">
-        {/* Vertical 2:3 preview */}
-        <div className="mx-auto w-full max-w-[190px]">
-          <div className="aspect-[2/3] overflow-hidden rounded-xl border border-border-strong bg-subtle p-2 shadow-sm">
-            {image ? (
-              <img
-                src={image}
-                alt={title}
-                width={800}
-                height={1200}
-                className="h-full w-full rounded-md object-cover"
-                loading="lazy"
-              />
-            ) : (
-              <div
-                className="flex h-full w-full flex-col justify-between rounded-md p-3"
-                style={{
-                  background: `linear-gradient(160deg, ${paletteHex[2] || "#E8DCC8"} 0%, ${paletteHex[0] || "#C68B3C"} 56%, ${paletteHex[1] || "#A44A3F"} 100%)`,
-                }}
-              >
-                <span className="self-end rounded-sm bg-[#FBF8F3]/85 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-ink">
-                  2:3
-                </span>
-                <span className="rounded-sm bg-[#FBF8F3]/90 px-2 py-1 font-serif text-xs font-semibold text-ink">
-                  {title}
-                </span>
-              </div>
-            )}
-          </div>
+    <aside className="not-prose my-8 border border-faint-line bg-card-white p-5">
+      <div className="grid gap-6 sm:grid-cols-[180px_1fr]">
+        <div className="mx-auto w-full max-w-[180px] bg-page-mist">
+          {image ? (
+            <img
+              src={image}
+              alt={title}
+              width={800}
+              height={1200}
+              className="aspect-[2/3] w-full object-cover"
+              loading="lazy"
+            />
+          ) : (
+            <div
+              className="flex aspect-[2/3] w-full flex-col justify-between p-3"
+              style={{
+                background: `linear-gradient(160deg, ${paletteHex[2] || "#E8DCC8"} 0%, ${paletteHex[0] || "#C68B3C"} 56%, ${paletteHex[1] || "#A44A3F"} 100%)`,
+              }}
+            >
+              <span className="self-end bg-card-white px-2 py-0.5 font-mono text-[10px] text-ink">
+                2:3
+              </span>
+              <span className="bg-card-white px-2 py-1 text-xs font-medium text-ink">
+                {title}
+              </span>
+            </div>
+          )}
         </div>
 
-        {/* Details & dual CTAs */}
         <div className="flex flex-col justify-between gap-4">
           <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 rounded-full bg-subtle px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-ochre-dark">
-                <ShoppingBag className="h-3 w-3" aria-hidden="true" />
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="rounded-[75px] border-l-2 border-l-hi-vis-yellow px-2.5 py-0.5 text-[11px] tracking-[0.33px] text-ink">
                 Studio Print Edition
               </span>
               {priceRange && (
-                <span className="font-mono text-xs text-ink-muted">
+                <span className="font-mono text-[11px] text-graphite">
                   {priceRange}
                 </span>
               )}
             </div>
 
-            <h4 className="mt-2 font-serif text-2xl font-semibold leading-snug text-ink">
+            <h4 className="mt-2 font-broadsheet text-[22px] leading-snug tracking-[0.04em] text-ink">
               {title}
             </h4>
-            <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+            <p className="mt-2 text-[15px] leading-[1.53] text-graphite">
               {subtitle}
             </p>
-
-            <p className="mt-3 font-mono text-[11px] text-ink-muted">
-              <strong className="font-sans font-semibold text-ink">
-                Included 2:3 Ratios:
-              </strong>{" "}
-              {sizes}
+            <p className="mt-3 font-mono text-[11px] text-graphite">
+              Sizes: {sizes}
             </p>
 
-            <div className="mt-2.5 flex flex-wrap gap-1.5 font-mono text-[10px] font-medium text-ochre-dark">
-              <span className="rounded bg-subtle px-2 py-0.5">300 DPI</span>
-              <span className="rounded bg-subtle px-2 py-0.5">2:3 US &amp; Metric</span>
-              <span className="rounded bg-subtle px-2 py-0.5">Archival Matte</span>
+            <div className="mt-2.5 flex flex-wrap gap-2 text-[11px] tracking-[0.33px]">
+              <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
+                300 DPI
+              </span>
+              <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
+                2:3 US &amp; Metric
+              </span>
+              <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
+                Archival Matte
+              </span>
             </div>
 
             <div className="mt-3.5">
@@ -123,38 +120,31 @@ export function EtsyZazzleProductCard({
             </div>
           </div>
 
-          <div className="space-y-3 border-t border-border-paper pt-4">
+          <div className="space-y-2.5 border-t border-faint-line pt-4">
             <div className="flex flex-wrap gap-2.5">
               <a
                 href={trackedEtsyUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center justify-center gap-1.5 rounded-full bg-terracotta px-5 py-2.5 text-xs font-semibold text-paper transition hover:bg-terracotta-dark"
+                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-5 py-2 text-[13px] text-card-white transition hover:bg-deep-iris"
               >
-                Shop Digital &amp; Studio Print on Etsy
+                Shop Digital on Etsy
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
               <a
                 href={trackedZazzleUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center justify-center gap-1.5 rounded-full border border-ink bg-card px-5 py-2.5 text-xs font-semibold text-ink transition hover:bg-ink hover:text-paper"
+                className="inline-flex items-center gap-1.5 rounded-[75px] border border-ink px-5 py-2 text-[13px] text-ink transition hover:border-deep-iris hover:text-deep-iris"
               >
-                Order Archival Print on Zazzle
+                Archival Print on Zazzle
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
             </div>
-            <p className="text-[11px] text-ink-muted">
-              Partner links include UTM attribution and use{" "}
-              <code className="font-mono text-[10px]">
-                rel=&quot;sponsored nofollow noopener&quot;
-              </code>
-              . See our{" "}
-              <a
-                href="/affiliate-disclosure"
-                className="underline decoration-ochre/60 underline-offset-2 hover:text-terracotta-dark"
-              >
-                FTC affiliate disclosure
+            <p className="type-label text-graphite">
+              Partner links use <code className="font-mono">rel=&quot;sponsored nofollow noopener&quot;</code>.{" "}
+              <a href="/affiliate-disclosure" className="text-deep-iris underline">
+                Disclosure
               </a>
               .
             </p>

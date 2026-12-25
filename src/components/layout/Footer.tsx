@@ -8,32 +8,30 @@ import {
 
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-border-paper bg-[#EDE5D8]">
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
+    <footer className="mt-16 border-t border-faint-line bg-card-white pb-24">
+      <div className="mx-auto max-w-[1200px] px-5 py-10">
+        <div className="grid gap-8 md:grid-cols-[1.5fr_1fr_1fr]">
           <div>
-            <p className="font-serif text-2xl font-semibold text-ink">
+            <p className="font-broadsheet text-[22px] tracking-[0.1em] text-ink">
               {SITE_NAME}
             </p>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-ink-muted">
+            <p className="mt-3 max-w-md text-[15px] leading-[1.53] text-graphite">
               {SITE_DESCRIPTION}
             </p>
-            <p className="mt-4 max-w-lg rounded-xl border border-border-strong/60 bg-card/80 p-3.5 text-xs leading-relaxed text-ink-muted">
-              <strong className="text-ink">FTC Disclosure:</strong>{" "}
+            <p className="mt-4 max-w-lg border-l-2 border-hi-vis-yellow bg-banner-cream px-4 py-3 text-[12px] leading-relaxed text-ink">
+              <strong className="font-medium">FTC Disclosure:</strong>{" "}
               {AFFILIATE_DISCLOSURE_SHORT}
             </p>
           </div>
 
           <div>
-            <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ochre-dark">
-              Studio Silos
-            </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <h2 className="type-label uppercase text-graphite">Studio Silos</h2>
+            <ul className="mt-3 space-y-2 text-[15px]">
               {SILO_LIST.map((silo) => (
                 <li key={silo.slug}>
                   <Link
                     href={silo.path}
-                    className="text-ink-muted transition hover:text-ink hover:underline"
+                    className="text-ink transition hover:text-deep-iris"
                   >
                     {silo.label}
                   </Link>
@@ -43,14 +41,14 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-ochre-dark">
+            <h2 className="type-label uppercase text-graphite">
               Colophon &amp; Policies
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-3 space-y-2 text-[15px]">
               <li>
                 <Link
                   href="/about"
-                  className="text-ink-muted transition hover:text-ink hover:underline"
+                  className="text-ink transition hover:text-deep-iris"
                 >
                   About the Studio
                 </Link>
@@ -58,7 +56,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/affiliate-disclosure"
-                  className="text-ink-muted transition hover:text-ink hover:underline"
+                  className="text-ink transition hover:text-deep-iris"
                 >
                   Affiliate Disclosure
                 </Link>
@@ -66,7 +64,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/privacy-policy"
-                  className="text-ink-muted transition hover:text-ink hover:underline"
+                  className="text-ink transition hover:text-deep-iris"
                 >
                   Privacy Policy
                 </Link>
@@ -77,11 +75,9 @@ export function Footer() {
 
         <div className="deckle-divider my-8" />
 
-        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted">
+        <div className="type-label flex flex-wrap items-center justify-between gap-3 text-graphite">
           <p>© {new Date().getFullYear()} {SITE_NAME}. All studio notes and original 2:3 print layouts reserved.</p>
-          <p className="font-mono text-[11px]">
-            US · UK · CA · AU Editorial Edition
-          </p>
+          <p>US · UK · CA · AU Broadsheet Edition</p>
         </div>
       </div>
     </footer>
