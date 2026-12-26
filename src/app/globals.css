@@ -156,7 +156,7 @@ body {
   margin-bottom: 0.65rem;
 }
 
-.studio-prose a {
+.studio-prose a:not(.not-prose a) {
   color: var(--color-deep-iris);
   text-decoration: underline;
   text-decoration-color: rgba(98, 25, 255, 0.35);
@@ -164,7 +164,7 @@ body {
   font-weight: 500;
 }
 
-.studio-prose a:hover {
+.studio-prose a:not(.not-prose a):hover {
   color: var(--color-ink);
   text-decoration-color: var(--color-ink);
 }

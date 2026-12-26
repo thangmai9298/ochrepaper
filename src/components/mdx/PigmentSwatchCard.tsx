@@ -30,32 +30,33 @@ export function PigmentSwatchCard({
   binder,
   notes,
   affiliateUrl,
-  ctaLabel = "Check Current Price",
+  ctaLabel = "View Official Reference",
 }: PigmentSwatchCardProps) {
-  const diluted = undertoneHex || `${hex}55`;
-
   return (
     <aside className="not-prose my-7 border border-faint-line bg-card-white">
       <div className="grid gap-0 sm:grid-cols-[180px_1fr]">
-        <div
-          className="relative flex min-h-[168px] flex-col justify-between p-4"
-          style={{
-            background: `linear-gradient(160deg, ${hex} 0%, ${hex} 50%, ${diluted} 100%)`,
-          }}
-        >
-          <span className="self-start rounded-[75px] bg-card-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-ink">
-            {pigmentCode}
-          </span>
-          <div className="bg-card-white px-2.5 py-1.5">
-            <p className="font-mono text-[11px] font-medium uppercase text-ink">
-              {hex}
-            </p>
-            {undertoneHex && (
-              <p className="font-mono text-[10px] uppercase text-graphite">
-                Wash: {undertoneHex}
-              </p>
-            )}
+        <div className="flex min-h-[188px] flex-col border-b border-faint-line sm:border-b-0 sm:border-r">
+          <div
+            className="flex flex-1 flex-col justify-between p-3.5"
+            style={{ backgroundColor: hex }}
+          >
+            <span className="self-start rounded-[75px] bg-card-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-ink">
+              {pigmentCode}
+            </span>
+            <span className="self-start bg-card-white px-2 py-1 font-mono text-[10px] font-medium uppercase text-ink">
+              MASSTONE · {hex}
+            </span>
           </div>
+          {undertoneHex && (
+            <div
+              className="flex min-h-[72px] flex-col justify-end border-t border-card-white p-3.5"
+              style={{ backgroundColor: undertoneHex }}
+            >
+              <span className="self-start bg-card-white px-2 py-1 font-mono text-[10px] font-medium uppercase text-ink">
+                WASH · {undertoneHex}
+              </span>
+            </div>
+          )}
         </div>
 
         <div className="flex flex-col justify-between gap-4 p-5">
@@ -96,15 +97,19 @@ export function PigmentSwatchCard({
 
           {affiliateUrl && (
             <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-              <span className="type-label text-graphite">Affiliate link</span>
+              <span className="type-label text-graphite">
+                {affiliateUrl.includes("dickblick.com") || affiliateUrl.includes("etsy.com") || affiliateUrl.includes("zazzle.com")
+                  ? "Brand & partner link"
+                  : "Official brand reference"}
+              </span>
               <a
                 href={affiliateUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-4 py-1.5 text-[12px] text-card-white transition hover:bg-deep-iris"
+                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-4 py-2 text-[12px] font-medium !text-card-white !no-underline transition hover:bg-deep-iris hover:!text-card-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep-iris"
               >
                 {ctaLabel}
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
             </div>
           )}

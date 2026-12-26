@@ -16,7 +16,7 @@ import {
 } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PaletteStrip } from "@/components/mdx/PaletteStrip";
-import { getMediaCreditForPath } from "@/lib/media";
+import { formatPublicMediaCredit, getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
 interface ArticleLayoutProps {
@@ -181,14 +181,9 @@ export function ArticleLayout({
               />
             </div>
             <figcaption className="type-label mt-2 text-center text-slate">
-              {mediaCredit ? (
-                <>
-                  {mediaCredit.title ? `"${mediaCredit.title}" — ` : ""}
-                  {mediaCredit.attribution} ({mediaCredit.license})
-                </>
-              ) : (
-                "2:3 Vertical Studio Plate · OchrePaper"
-              )}
+              {mediaCredit
+                ? formatPublicMediaCredit(mediaCredit)
+                : "2:3 Vertical Studio Plate · OchrePaper"}
             </figcaption>
           </figure>
         </header>

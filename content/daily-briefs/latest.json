@@ -2,7 +2,7 @@
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
   "date": "2026-12-26",
-  "scannedAt": "2026-12-26T11:38:20+07:00",
+  "scannedAt": "2026-12-26T15:19:25+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,20 +12,21 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 19,
+    "nicheMatches": 18,
     "withImages": 10
   },
   "sources": {
     "direct-rss": {
       "ok": true,
-      "fetched": 23,
+      "fetched": 31,
       "errors": [
-        "Hyperallergic: HTTP 404 Not Found for https://hyperallergic.com/feed/"
+        "Hyperallergic: HTTP 404 Not Found for https://hyperallergic.com/feed/",
+        "My Modern Met: The operation was aborted due to timeout"
       ]
     },
     "reddit": {
       "ok": true,
-      "fetched": 12,
+      "fetched": 18,
       "mode": "google-index",
       "errors": [
         "r/painting: direct(HTTP 403 Blocked for https://www.reddit.com/r/painting/top.json?t=day&limit=10&raw_json=1) / index(0 results)",
@@ -34,7 +35,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 24,
+      "fetched": 25,
       "errors": []
     },
     "google-trends": {
@@ -45,60 +46,32 @@
   },
   "items": [
     {
-      "id": "press-1db2f14334a7",
-      "title": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview]",
-      "url": "https://mymodernmet.com/natalie-galindo-expressive-paintings-interview/",
+      "id": "press-dd29c5b217fa",
+      "title": "Creative Podcast Playlist: Studio Habits, Rituals and Creative Energy",
+      "url": "https://muddycolors.com/2026/12/creative-podcast-playlist-studio-habits-rituals-and-creative-energy/",
       "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-24T15:45:00.000Z",
+      "sourceLabel": "Muddy Colors",
+      "publishedAt": "2026-12-26T06:00:56.000Z",
       "hotScore": 98,
       "engagement": {
-        "metric": "My Modern Met · Image ready",
+        "metric": "Muddy Colors · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Artist Turns Personal Memories Into Paintings Exploring the Spiritual a…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Creative Podcast Playlist: Studio Habits, Rituals and Creative Energy F…\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "painting",
-        "artist",
+        "studio",
         "editorial",
-        "turns",
-        "personal"
+        "creative",
+        "podcast",
+        "playlist"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/natalie-galindo-expressive-paintings-interview-5.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview] For artist Natalie Galindo, painting offers a way to revisit the past, make sense of the present, and give form to…"
-    },
-    {
-      "id": "press-23523d719732",
-      "title": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing",
-      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-24T20:15:50.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Dazzling Installation of Light and Shadow Reveals the History Behind Ea…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "dazzling",
-        "installation",
-        "light"
-      ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/11/archana-hande-weaving-light-lyon-biennale-2026-8.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing At the 18th Lyon Biennale, Indian artist Archana Hande examines the history of textile production through Weaving Light, 2009–2023–2…"
+      "imageUrl": "https://muddycolors.com/wp-content/uploads/2026/12/Bambo-Brush_LisaLCyr-400x300.jpg",
+      "imageSourceDomain": "muddycolors.com",
+      "summary": "For the Holiday Season, I am curating a series of playlists from my Rediscovering Your Creative Self podcast that you can listen to. Each week, I will post a NEW PLAYLIST. This is the second in a series. The Rediscove…"
     },
     {
       "id": "press-16e7807b38a3",
@@ -107,7 +80,7 @@
       "source": "direct-rss",
       "sourceLabel": "Colossal",
       "publishedAt": "2026-12-21T20:00:00.000Z",
-      "hotScore": 92,
+      "hotScore": 95,
       "engagement": {
         "metric": "Colossal · Image ready",
         "upvotes": null,
@@ -116,13 +89,13 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, cultural mood, and pigment hex pairings—no storefront sales copy.",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
         "studio",
+        "acrylic",
         "editorial",
         "prism-like",
-        "pavilion",
-        "bathes"
+        "pavilion"
       ],
       "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
       "imageSourceDomain": "thisiscolossal.com",
@@ -144,7 +117,7 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"Systems Entwine in Raija Jokinen’s Poetic Flax Figures At once solid an…\" as an art-movement and visual-style knowledge post, then close with subtle external references for readers who want to explore further.",
+      "rewriteAngle": "Explore \"Systems Entwine in Raija Jokinen’s Poetic Flax Figures At once solid an…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
       "keywords": [
         "abstract",
         "editorial",
@@ -200,7 +173,7 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700,…\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
+      "rewriteAngle": "Adapt \"Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700,…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
         "museum",
         "arthistory",
@@ -241,56 +214,54 @@
       "summary": "Alic Brock Alic Brock’s Website Alic Brock on Instagram"
     },
     {
-      "id": "reddit-idx-9e26a75cdc6c",
-      "title": "This is my absolute peak. I cannot do better than this. I'm so fcking proud!!!! First ever gelli print in March this year. Now this!!!",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnVzQ2pVaGRlS1VMMUxhOS1aMVpCV1RBc3BBZGprWWtSSmVhbHAySDR4ZUxVbnpYVGNVc09weTd0MGRfb2NYbi1GNmdHZ24xVWp0OWFTcnl0bndJNEVKQXFnblo3Ym1KcjdRZkhheU83M1p2dl83QWFjQlE0T1pDalB0WmEtaVRJdHl2UVNBcnN0MWJMR0NGLWxSSl82YU40c3RQc1ln?oc=5",
+      "id": "reddit-idx-06f4b932c1da",
+      "title": "Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough Institute of Modern Art.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3VaUk9DQllnTG9rNUo3TmFUYkZDWE81MVpQVm9XV1ZsamxiRlNQU0lrUDROTzVhNW94LTFER2Y4ZzBUUlRmN0dTSG9NanJheVRja3p2N19YZVRxak54VDh3S3BkZ0dvM1A0RVlhWFVEcWprcnhCQjRJT0JTYnMzbU9fV0kzNTlpNFppMEZnUG5SMDFQb1BHZU9RVmprSEZ0SGd1Mw?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/printmaking",
-      "publishedAt": "2026-12-23T09:41:25.000Z",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-24T14:35:55.000Z",
       "hotScore": 88,
       "engagement": {
-        "metric": "Trending thread · r/printmaking",
+        "metric": "Trending thread · r/ArtHistory",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"This is my absolute peak. I cannot do better than this. I'm so fcking p…\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough In…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
       "keywords": [
-        "print",
-        "printmaking",
-        "absolute",
-        "peak",
-        "cannot"
+        "modern art",
+        "arthistory",
+        "divided",
+        "self",
+        "1979"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-804e10dd7cf5",
-      "title": "Cleveland Museum of Art unveils its 2027 exhibition schedule",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnltVXhXYmpXcFVVaWxXck5tTDB4QmRaM25wbGNMUWl3RlRzVWpZeW5nYXRzNjBYaGRGcjJFbDVLdGxsQlRNcXNYcndnemZPbWg4RGxoSmdPbG1YR1hpWm95enpKTzYyS0NsWGw4NXRtVDZSWUZRTjhHajNBVFBXR3ZWV3dhYjBHTUpfMlVzcVl4TzlzQ2U0V29ISGJlM1NYeHdLM05QSWRNTkJhQzJVZTNvUQ?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Cleveland.com",
-      "publishedAt": "2026-12-23T15:26:00.000Z",
-      "hotScore": 86,
+      "id": "reddit-idx-83d8c3c9a3be",
+      "title": "Recent artwork",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14Z1ppWkU4SXg0N2Q4QWliRldrN3ZaV083c3dFaTd4SWh6VGNJWmFXNlp1SjhXQTdhRkFFVzdiZzlaTWkyeTlEb3p5dVBWYkt5djdGOUlWZm54bjN1V2VRdzNxOTk4ZXRvdGVHWjJOaFM4RThqY2VDLUh3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-24T15:59:12.000Z",
+      "hotScore": 88,
       "engagement": {
-        "metric": "Google News · Cleveland.com",
+        "metric": "Trending thread · r/Illustration",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Cleveland Museum of Art unveils its 2027 exhibition schedule\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
+      "rewriteAngle": "Adapt \"Recent artwork\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "museum",
-        "exhibition",
-        "studio",
-        "cleveland",
-        "unveils"
+        "artwork",
+        "illustration",
+        "recent"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -312,7 +283,7 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National G…\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
+      "rewriteAngle": "Adapt \"Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National G…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
         "gallery",
         "arthistory",
@@ -325,95 +296,178 @@
       "summary": null
     },
     {
-      "id": "gnews-7ac3c0bc4d95",
-      "title": "Science meets the sublime in one of 34 museum exhibits this month",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTJleGpzNmVNc1pBUk1Gb1YxdnA2ZnRxWmJ4UW1DWDV0VDRhcXFGMmJWUndJN0ZFUElhRk9EWXhOMVVGMUI5R29HUUdYbVAtUkcyT2hQX2xkTEJJemxUbUEzcmVDYXpjTmpoZUtmUUF3bWVrT0hWQm44OGJST0xNM2xhWHJ6Y3pqVVVoQ1NzeEl6Ry1LdTRKZDVUZFNiODlqRnBWSjBjX3JjeTdFY1RqUTM5N3g?oc=5",
+      "id": "gnews-f8c1c543c421",
+      "title": "How to Choose Art Based on Your Interior Design Taste",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTVYMzJPcmZLMlF0TTQzMFBGZUdCdUhOU25OeUxnRUs1Z0p5dmJFLWotSmU2eU9vMEVTaGpBeTVvcjdnN3dJMk5kb3VnS1lOTFBTVy12bkhZSlh2ZTg5UTU5azhIazcyWlpwY1VBckJJZDBwTktmZWpUbUZpR3V1bmhLeHhpVVRHdWNxSQ?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · WGCU",
-      "publishedAt": "2026-12-22T17:51:00.000Z",
+      "sourceLabel": "Google News · Artsy",
+      "publishedAt": "2026-12-23T06:00:00.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · WGCU",
+        "metric": "Google News · Artsy",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Science meets the sublime in one of 34 museum exhibits this month\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
+      "rewriteAngle": "Adapt \"How to Choose Art Based on Your Interior Design Taste\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "museum",
+        "interior",
         "studio",
-        "science",
-        "meets",
-        "sublime"
+        "choose",
+        "based",
+        "design"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-fe5458516689",
-      "title": "Struggling to get a full print",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVdOVDRTbEdPVjR2NzVGcXh1Vk01MDA0OFBWNzFLUDhqb3pPbFhNUEtiMjA5Vk5qNDhSNWpUSmxmMHh4Mk1DSmdwaWkzS3o2TjZVOW10VlNSWWc3TnpUbmh4SE8yMjJtdDlYZ25Ba0VIYnRMbmFXZkU0bU0zdC1PV29wcFU5Y1dPQVRPc0hB?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/printmaking",
-      "publishedAt": "2026-12-16T03:49:43.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/printmaking",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Struggling to get a full print\" into an exhibition and spatial-composition guide explaining how artworks shape light, balance, and interior mood.",
-      "keywords": [
-        "print",
-        "printmaking",
-        "struggling",
-        "full"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-fc5b126ae4aa",
-      "title": "Coastal Rivers to host barn quilt painting workshop",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmRxSDA5Tmxlck0zeGw0Z3RuSVF0SzhoUFlmMWhGVE5PdFZISmNKNWNlbmZyQ3NFTDBiR050NHhERDQxUnJKVFJUNzkzNWN3Z0UwYkI1ZlBiMTlJOTlvbHpkSXhoM3piTVVqS0k1VklQdXVNYWU1UVp5N2REODJ5bWVnQUxVdHp6MjRZVEVOTDdxbjk5TDc1TEY1a0w?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Boothbay Register",
-      "publishedAt": "2026-12-16T18:25:00.000Z",
-      "hotScore": 80,
-      "engagement": {
-        "metric": "Google News · Boothbay Register",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Coastal Rivers to host barn quilt painting workshop\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "painting",
-        "studio",
-        "coastal",
-        "rivers",
-        "host"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-2091faed3dff",
-      "title": "Last Supper | Milan, Painting, Leonardo da Vinci, History, & Facts",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jc1pMUWVOUDFwTEdGSWN5ZHdBd1ljcnJZVUU0cXFIeVFCbkhtVmFEZi05ZU5uZTVvdzV2MXZmenVHSG92ZWlmQkw4RkZlWGxLMGdIejFwbjlLWTJIdkVmVU91MndReDRYNDVDUGJuSmlZYWU0cEZZM2RaczI?oc=5",
+      "id": "gnews-72a2692550cc",
+      "title": "Pierre Soulages | Biography, Artwork, & Facts",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRmZUck5DT1JFZ3dITEpPYVhUSGxLNlkzeEJYOEJfcGZoXzlGSy1PUXJsYlk5N0N4TjREQzNPeUtaQk9HRVpWOUoyWldEd0JMaHpLN1EwdVNiZnlPV2trX1NR?oc=5",
       "source": "google-news",
       "sourceLabel": "Google News · Britannica",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · Britannica",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Pierre Soulages | Biography, Artwork, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artwork",
+        "studio",
+        "pierre",
+        "soulages",
+        "biography"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-b22e382de620",
+      "title": "Who here prefers adjusting flow over opacity when painting?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMWNnSVlTdDdnODVWQTFXTmY1Zkxkd1k2ZzZ6RjE0eFp3bDFCNGtjTi1qTzN3THBIcHFJNmhyc2hQU2dJVWRCb3lBelNoQ3VmWFBpN0VVUmUtXzAxOU9FQXJ4Y1J0TU16TlNEM1FFdG8zeDFLUFE5Qkd1OVV4dUQ0d1ZvVWdkdXdrZnRwdnhlZW8tUm54WlZqU0c2TGNhT28wbVNDNUpuTEc5ZjIy?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/DigitalPainting",
+      "publishedAt": "2026-12-18T18:08:25.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/DigitalPainting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Who here prefers adjusting flow over opacity when painting?\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "digitalpainting",
+        "prefers",
+        "adjusting",
+        "flow"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-8fdc8f764dd7",
+      "title": "Illustrations for TENTE",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbjRUR3BnY2Ywc0FCX2cwVHNIYlduN1hFZzhJS29qQWNjMjhfem05ekp1d25BN0lISnBoWG12blhabHV4ZWdWcHpieDd3TmZLQU00TVoxZDliODNCRzlhN1JPZ0pOSnFWMjAzZWtnS195YzlGMDRVZzZQcDJWREs3eFB2SUhSdw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-25T12:04:46.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/Illustration",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Illustrations for TENTE\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "illustration",
+        "illustrations",
+        "tente"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-8b989ee27f59",
+      "title": "Modern Art and Music: An Everlasting Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGbnFVSGowbjVLOC1lQnY1aWNXRmllT0tMMmg0dVlKRmR4aENObUhOYXlIdTBtdTFXN3VRdWQ2c01PN3diUFBYQXFta3pCUXMyZXNOejNyT3docVBQXy1n?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · TheCollector",
+      "publishedAt": "2026-12-17T16:04:37.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · TheCollector",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Modern Art and Music: An Everlasting Exchange\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "modern art",
+        "studio",
+        "modern",
+        "music",
+        "everlasting"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-7f45b1e102d9",
+      "title": "Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdlI3RWdMS3ZPTEtjcnFvU1A0SXR2d3lKMlVYNEJZb0dqYmdJWDRiX29XcE1lZHpsM1d2aG5RMFF3ZmNZLW5hcjc1dGNEeTJ1am9Ta1hXTjlPeTVaOTZsZXJBMGZ6OVNrZ0pOa2dDNA?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Britannica",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · Britannica",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
+      "keywords": [
+        "abstract",
+        "color theory",
+        "studio",
+        "piet",
+        "mondrian"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-a592d786aa69",
+      "title": "The Starry Night | Vincent van Gogh, Painting, History, & Facts",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41QVZoTEhOczJGTnhjNUVNMGgxMmVlcngyRzZZSzBnV3VaQ1JSWXY2MW01bUt1NElJMlBLYTFhU01wOVhUSkhpZlRCckZtQ2VvU1R3cXBwS1BRbkYxQmc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Britannica",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
       "hotScore": 80,
       "engagement": {
         "metric": "Google News · Britannica",
@@ -423,249 +477,192 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Last Supper | Milan, Painting, Leonardo da Vinci, History, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"The Starry Night | Vincent van Gogh, Painting, History, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "painting",
         "studio",
-        "last",
-        "supper",
-        "milan"
+        "starry",
+        "night",
+        "vincent"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "press-e4d75e1aaa23",
-      "title": "Architect Imagines a Floating Island With 39 Trees on Florence’s Arno River",
-      "url": "https://mymodernmet.com/florence-floating-island-angelo-renna/",
+      "id": "press-a76b919434c4",
+      "title": "Prop designer reveals how Home Alone could have achieved one of its most iconic scenes",
+      "url": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes",
       "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-25T20:15:29.000Z",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
       "hotScore": 78,
       "engagement": {
-        "metric": "My Modern Met · Image ready",
+        "metric": "Creative Bloq · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Architect Imagines a Floating Island With 39 Trees on Florence’s Arno R…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Prop designer reveals how Home Alone could have achieved one of its mos…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "editorial",
-        "architect",
-        "imagines",
-        "floating",
-        "island"
+        "prop",
+        "designer",
+        "reveals",
+        "home"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/florence-floating-island-angelo-renna-2.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Architect Imagines a Floating Island With 39 Trees on Florence’s Arno River Architect Angelo Renna has designed Firenze Little Island, a proposal for a floating public space on Florence’s Arno River. The project cente…"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/8wGLpFsWkQ3GpwmBLWdPre-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Here's how to recreate it."
     },
     {
-      "id": "press-1f598b780a73",
-      "title": "Elephant Rescue Center in Thailand Provides a Caring Home To Injured and Senior Animals",
-      "url": "https://mymodernmet.com/elephant-nature-park/",
+      "id": "press-0dd466cca2a2",
+      "title": "5 tips to instantly improve your drawing skills",
+      "url": "https://www.creativebloq.com/inspiration/5-tips-to-instantly-improve-your-drawing-skills",
       "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-25T17:35:14.000Z",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
       "hotScore": 78,
       "engagement": {
-        "metric": "My Modern Met · Image ready",
+        "metric": "Creative Bloq · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Elephant Rescue Center in Thailand Provides a Caring Home To Injured an…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"5 tips to instantly improve your drawing skills Try these handy exercis…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "editorial",
-        "elephant",
-        "rescue",
-        "center",
-        "thailand"
+        "tips",
+        "instantly",
+        "improve",
+        "drawing"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/11/elephant-nature-park-5.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Elephant Rescue Center in Thailand Provides a Caring Home To Injured and Senior Animals When Saengduean “Lek” Chailert was a child, her grandfather, a traditional healer, was gifted an elephant. Named Thong Kham, she…"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/2hHaP3fUGEKhVRHYDqVGaf-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Try these handy exercises to get you out of a creative funk."
     },
     {
-      "id": "reddit-idx-06f4b932c1da",
-      "title": "Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough Institute of Modern Art.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3VaUk9DQllnTG9rNUo3TmFUYkZDWE81MVpQVm9XV1ZsamxiRlNQU0lrUDROTzVhNW94LTFER2Y4ZzBUUlRmN0dTSG9NanJheVRja3p2N19YZVRxak54VDh3S3BkZ0dvM1A0RVlhWFVEcWprcnhCQjRJT0JTYnMzbU9fV0kzNTlpNFppMEZnUG5SMDFQb1BHZU9RVmprSEZ0SGd1Mw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-24T14:35:55.000Z",
+      "id": "press-34591437ec78",
+      "title": "How Sainsbury's sleighed Christmas advertising with its stunning flying van stunt",
+      "url": "https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
       "hotScore": 78,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Creative Bloq · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
-      "relevance": "niche-match",
+      "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough In…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"How Sainsbury's sleighed Christmas advertising with its stunning flying…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
-        "arthistory",
-        "divided",
-        "self",
-        "1979",
-        "jacqueline"
+        "editorial",
+        "sainsbury",
+        "sleighed",
+        "christmas",
+        "advertising"
       ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/FXTjZdNu6MsRp3iiJtdgpY-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "This campaign really took off."
     },
     {
-      "id": "reddit-idx-ae7efe63bb9a",
-      "title": "someone tell me what im doing wrong",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanRhTlV6WTYyUW9ENnRCSmNXQ25SaWJiUF80WVdmeFhsQmJSMVRrczNNbVRvWlVQMUpCVjFiUWFrbnNualFJVHhBYmhfejdEeUdsbTRfZnJPSmpYZHd2RkxSM1ROS0RUZ0tlblY1UkZ5MnNzOG40RXNWQUJwR3FBcTR0T25OUm40OGtRRWZhakFsZlRo?oc=5",
+      "id": "reddit-idx-d54af1144366",
+      "title": "Sunny forest stream",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEgwVFRBWHE0UnFQb2pIRWxzU3B6ZGlPQ21Ba3l0UjNTVHRSVFBzRnk5NWVNaTJ0Yk5faFZtUjV4V1Vmck9fRjhWeEJpaW1BMWx2My1INzNRWkplVnFpQXF1UnNwVFZ4VmtZZUE4Z0tJSFpCMWNLX3dHTHh4cGJkb2EzcDg?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/printmaking",
-      "publishedAt": "2026-12-24T23:21:31.000Z",
+      "sourceLabel": "r/DigitalPainting",
+      "publishedAt": "2026-12-23T10:57:23.000Z",
       "hotScore": 78,
       "engagement": {
-        "metric": "Trending thread · r/printmaking",
+        "metric": "Trending thread · r/DigitalPainting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"someone tell me what im doing wrong\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Sunny forest stream\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "printmaking",
-        "someone",
-        "tell",
-        "doing",
-        "wrong"
+        "digitalpainting",
+        "sunny",
+        "forest",
+        "stream"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-78a965dc081b",
-      "title": "Color of the Year 2027: Here Are the Hues Paint Companies Predict You’ll Be Seeing Everywhere",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVNtSGN1TDBwWnFuSFZyVjY3b29sTHVOb3FfWF8xUTZyeXZKSnFQY1ZmSVZKS0hqZUZmVU5UZU5MejI4QkFHdVEzcEFjd3pTT1JxTmZUVVJLWjh3Rm01ZUtQYlN2b3pRQlY4eWRsYXdpZV9mVTRyNk9sa0tuVW9NRXBYNDk2OWJMOXRYbFJUTlNoZW5zYmxiZEltTExMb1dzSnUtdjhGYw?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Architectural Digest",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "hotScore": 77,
-      "engagement": {
-        "metric": "Google News · Architectural Digest",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend essay on \"Color of the Year 2027: Here Are the Hues Paint Companies Predict You’l…\" unpacking palette harmony, undertones, cultural mood, and pigment hex pairings—no storefront sales copy.",
-      "keywords": [
-        "color of the year",
-        "studio",
-        "color",
-        "year",
-        "2027"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-db69a2573c93",
-      "title": "\"If Hitler was a Hippie, how Happy Would We Be ?\" Jake and Dinos Chapman",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzlLR1B0X253RVZ6LUdBcnlsU180WnE3MkVmdnZhcmZmLWg4X2ljQ1FuLVBqTEVoVm5qNDNNQklwMlpSazlYY0tXbU8yZGJmcVVhTk1HTjFMY3JKc1NPZDQyQ0JEODk5NXo1eXNjelFmcnlSYTI3Yk1YRUl5bk9DbE50UVcyNzUzazZsdjBPUlVjeXEyNWJkNFNOX3NYMFBDLVBTU3BR?oc=5",
+      "id": "reddit-idx-426925b6d19b",
+      "title": "Sharing my fantasy art with a touch of nostalgia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXZhRnp2NjFUVlFDcmVVcUJfa0k5UHI3MlN0NmlMLXZVbTBYRmVReWhSMkI2QnVra3hnQ0I3X3NnVXZCVmREM09PU3BBNHA3TVVvT0dNMEVPbExBUkdNdEF4aEVsTk9lMm9wejZLNlFTR3hOSlRkcDE2WXJWT0JwLVR1M2tZaS1ORDBGM2x2SHNHYXZVbFhLSTNGTkFOUHE3VnJVQnJxcw?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-20T22:56:43.000Z",
-      "hotScore": 75,
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-24T19:35:49.000Z",
+      "hotScore": 78,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Trending thread · r/Illustration",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"\"If Hitler was a Hippie, how Happy Would We Be ?\" Jake and Dinos Chapman\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Sharing my fantasy art with a touch of nostalgia\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "arthistory",
-        "hitler",
-        "hippie",
-        "happy",
-        "would"
+        "illustration",
+        "sharing",
+        "fantasy",
+        "touch",
+        "nostalgia"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-0757ee018054",
-      "title": "What Art Movement or Style does Issac de Moucheron's Paintings come under?",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHE4andOaVRzNUlVYmQ0V0gyYjVfOEpGMmF5b2gzbVhVYzYzR3FjOS1pb09Nc2xKMmdCV3BJWWtSeFlYOWRQcWY0M2pOOHowM3V5REVuQ1V0d25vTW9XRHRWMGMtWHRmMHB4aW5CaXNNSXE4Mm1YRHE2RzhtaXYxMXYxTnAtWWF6Z3hmZVpocmZmTHpwN3otd2lB?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-19T13:13:41.000Z",
-      "hotScore": 75,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"What Art Movement or Style does Issac de Moucheron's Paintings come und…\" as an art-movement and visual-style knowledge post, then close with subtle external references for readers who want to explore further.",
-      "keywords": [
-        "arthistory",
-        "movement",
-        "style",
-        "does",
-        "issac"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gtrends-us-eca4d4905eed",
-      "title": "yaxel lendeborg — Meet the men behind Podziemski’s breakout Warriors season",
-      "url": "https://www.mercurynews.com/2026/12/20/brandin-podziemski-warriors-breakout-john-justin-van-lieu-curry/",
+      "id": "gtrends-us-65592ac3c95f",
+      "title": "x-men — All 9 X-Men In Avengers: Doomsday, Ranked From Wasted To MVP",
+      "url": "https://screenrant.com/avengers-doomsday-x-men-characters-ranked/",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "100+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "100+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"yaxel lendeborg Meet the men behind Podziemski’s breakout Warriors seas…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"x-men All 9 X-Men In Avengers: Doomsday, Ranked From Wasted To MVP\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "yaxel",
-        "lendeborg",
-        "meet"
+        "x-men",
+        "avengers",
+        "doomsday"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzb0sZjFQ58NolVoKaw-XRWI1p1yogdAYlDcg5V2IetTJM7qX_BY7uFHaLQbI",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkVirHMTxPOVdhW2E6gsmcGvIoHARsqj3e9FbU9AQBOabIEhkX4In9qq7ZQ_g",
       "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Meet the men behind Podziemski’s breakout Warriors season"
+      "summary": "All 9 X-Men In Avengers: Doomsday, Ranked From Wasted To MVP"
     },
     {
-      "id": "gtrends-us-992ddb6ca5e4",
-      "title": "saturday nfl games — CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
-      "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
+      "id": "gtrends-us-d8b987bc1656",
+      "title": "sa vs eng — South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+      "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
+      "publishedAt": "2026-12-26T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "1000+ searches (US)",
@@ -675,17 +672,17 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"saturday nfl games CFP First Round Scores 10 Million Average Viewers ac…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"sa vs eng South Africa vs England LIVE: Second Test, day one, Centurion…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "saturday",
-        "games",
-        "first"
+        "south",
+        "africa",
+        "england"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdF6BI9dB6_PX9IVofQpLIVc31nIabcGuOEv9i7J3U4D_He7-ntog3w4AfXMA",
-      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_YdCP057CK9NlIoOKkL-nc_QxmZAvBX6i0wmKrB-6jQefDHBBaXYxcr1IYp8",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates"
     }
   ]
 }

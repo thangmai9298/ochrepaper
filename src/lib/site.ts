@@ -1,7 +1,7 @@
 export const SITE_NAME = "OchrePaper";
-export const SITE_TAGLINE = "Painting Knowledge, Color Trends & Visual Art Movements";
+export const SITE_TAGLINE = "Traditional & Digital Painting, Illustration, Color Trends & Art Movements";
 export const SITE_DESCRIPTION =
-  "Independent art and painting journal exploring trending color palettes, painting styles, art history, pigment theory, and contemporary visual movements.";
+  "Independent visual art blog covering traditional and digital painting techniques, illustration workflows, modern and contemporary art movements, color theory, editorial perspectives, and SEO-ready tutorials.";
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://ochrepaper.com"
 ).replace(/\/+$/, "");
@@ -29,45 +29,45 @@ export const SILOS: Record<SiloSlug, SiloDefinition> = {
   supplies: {
     slug: "supplies",
     path: "/supplies",
-    label: "Painting Techniques",
-    shortLabel: "Techniques",
-    eyebrow: "Mediums & Craft",
-    title: "Painting Techniques, Papers & Studio Craft",
+    label: "Painting & Digital Craft",
+    shortLabel: "Craft & Tutorials",
+    eyebrow: "Traditional & Digital",
+    title: "Painting Techniques, Digital Illustration & Tutorials",
     description:
-      "Editorial deep dives on watercolor and gouache methods, cotton paper behavior, brushwork, layering, and timeless studio craft.",
+      "Step-by-step guides comparing watercolor, gouache, oil, and acrylic craft alongside digital painting, Procreate/Clip Studio workflows, and color studies.",
     accent: "#8E5F20",
   },
   swatches: {
     slug: "swatches",
     path: "/swatches",
-    label: "Color Trends",
-    shortLabel: "Color Trends",
-    eyebrow: "Palettes & Color Theory",
-    title: "Trending Color Palettes & Pigment Theory",
+    label: "Color Trends & Theory",
+    shortLabel: "Color Theory",
+    eyebrow: "Palettes & Pigments",
+    title: "Color Trends, Pigment Chemistry & Digital Palettes",
     description:
-      "Seasonal color trends, Color Index earth-pigment studies (PY43, PBr7, PR101), undertone harmonies, mixing notes, and hex references.",
+      "Seasonal color trends, Color Index earth-pigment studies (PY43, PBr7, PR101), sRGB/CMYK harmony, undertone mixing notes, and hex references.",
     accent: "#A44A3F",
   },
   "wall-art-guides": {
     slug: "wall-art-guides",
     path: "/wall-art-guides",
-    label: "Art & Spaces",
-    shortLabel: "Art & Spaces",
-    eyebrow: "Curation & Framing",
-    title: "Curating Artworks & Visual Composition",
+    label: "Critique & Art Spaces",
+    shortLabel: "Critique & Spaces",
+    eyebrow: "Perspectives & Curation",
+    title: "Editorial Perspectives, Critique & Visual Composition",
     description:
-      "How museums and collectors pair paintings with light, proportions, negative space, archival matting, and interior palettes.",
+      "Critical essays on exhibitions, visual storytelling, composition, museum lighting, negative space, and archival matting.",
     accent: "#6E5846",
   },
   shop: {
     slug: "shop",
     path: "/shop",
-    label: "Art Movements",
-    shortLabel: "Movements",
-    eyebrow: "Styles & Curated Picks",
-    title: "Art Movements, Aesthetics & External References",
+    label: "Art Styles & Movements",
+    shortLabel: "Styles & Movements",
+    eyebrow: "Modern & Contemporary",
+    title: "Modern, Contemporary & Illustration Movements",
     description:
-      "Essays exploring botanical illustration, minimalism, earth-tone abstraction, and historical painting movements—with curated links for further study.",
+      "In-depth essays exploring Modernism, Contemporary painting, botanical illustration, woodblock prints, and digital illustration aesthetics—with curated external references.",
     accent: "#C68B3C",
   },
 };

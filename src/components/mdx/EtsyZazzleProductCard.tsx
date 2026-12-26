@@ -64,18 +64,27 @@ export function EtsyZazzleProductCard({
               loading="lazy"
             />
           ) : (
-            <div
-              className="flex aspect-[2/3] w-full flex-col justify-between p-3"
-              style={{
-                background: `linear-gradient(160deg, ${paletteHex[2] || "#E8DCC8"} 0%, ${paletteHex[0] || "#C68B3C"} 56%, ${paletteHex[1] || "#A44A3F"} 100%)`,
-              }}
-            >
-              <span className="self-end bg-card-white px-2 py-0.5 font-mono text-[10px] text-ink">
-                2:3
-              </span>
-              <span className="bg-card-white px-2 py-1 text-xs font-medium text-ink">
-                {title}
-              </span>
+            <div className="flex aspect-[2/3] w-full flex-col border border-faint-line">
+              <div
+                className="flex flex-1 flex-col justify-between p-3"
+                style={{ backgroundColor: paletteHex[0] || "#C68B3C" }}
+              >
+                <span className="self-end bg-card-white px-2 py-0.5 font-mono text-[10px] text-ink">
+                  2:3
+                </span>
+              </div>
+              <div
+                className="h-12 border-t border-card-white"
+                style={{ backgroundColor: paletteHex[1] || "#A44A3F" }}
+              />
+              <div
+                className="flex items-end border-t border-card-white p-2.5"
+                style={{ backgroundColor: paletteHex[2] || "#E8DCC8" }}
+              >
+                <span className="bg-card-white px-2 py-1 text-xs font-medium text-ink">
+                  {title}
+                </span>
+              </div>
             </div>
           )}
         </div>
@@ -121,19 +130,19 @@ export function EtsyZazzleProductCard({
                 href={trackedEtsyUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-5 py-2 text-[13px] text-card-white transition hover:bg-deep-iris"
+                className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-5 py-2 text-[13px] font-medium !text-card-white !no-underline transition hover:bg-deep-iris hover:!text-card-white"
               >
                 Explore Similar Artworks on Etsy
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
               <a
                 href={trackedZazzleUrl}
                 target="_blank"
                 rel={AFFILIATE_REL}
-                className="inline-flex items-center gap-1.5 rounded-[75px] border border-ink px-5 py-2 text-[13px] text-ink transition hover:border-deep-iris hover:text-deep-iris"
+                className="inline-flex items-center gap-1.5 rounded-[75px] border border-ink px-5 py-2 text-[13px] font-medium !text-ink !no-underline transition hover:border-deep-iris hover:!text-deep-iris"
               >
                 Browse Prints on Zazzle
-                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
             </div>
             <p className="type-label text-graphite">
