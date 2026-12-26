@@ -1,0 +1,42 @@
+{
+  "site": "OchrePaper",
+  "positioning": "Pure Art & Painting Knowledge, Color Trends & Visual Movements Blog (Zero On-Site Storefront)",
+  "updatedAt": "2026-12-26",
+  "refreshCadenceDays": 90,
+  "rules": [
+    "Every article must have a real raster featuredImage (.jpg/.jpeg/.png/.webp, >= 5 KB). Zero SVG placeholders.",
+    "Follow .agents/skills/seo-google-top3/SKILL.md: Answer-First 40-60 words, >=1 Markdown table, >=3 FAQs, 2+ same-site internal links.",
+    "ZERO on-site prices or storefront sales pitches; outbound partner links stay inside External Art Reference blocks only.",
+    "ZERO cross-links to sibling sites."
+  ],
+  "silos": [
+    {
+      "slug": "swatches",
+      "label": "Color Trends",
+      "targetSharePct": 35,
+      "hubArticle": "/swatches/yellow-ochre-py43-vs-raw-sienna-pigment-guide",
+      "topics": ["Color of the Year", "Seasonal Palettes", "Color Index Pigments", "Color Psychology"]
+    },
+    {
+      "slug": "shop",
+      "label": "Art Movements",
+      "targetSharePct": 25,
+      "hubArticle": "/shop/minimalist-earth-tone-studio-prints-2x3",
+      "topics": ["Botanical History", "Japanese Woodblock", "Minimalist Abstraction", "Contemporary Movements"]
+    },
+    {
+      "slug": "supplies",
+      "label": "Painting Techniques",
+      "targetSharePct": 20,
+      "hubArticle": "/supplies/arches-vs-fabriano-artistico-watercolor-paper",
+      "topics": ["Watercolor Layering", "Gouache Opacity", "Paper Sizing & Grain", "Brushwork Craft"]
+    },
+    {
+      "slug": "wall-art-guides",
+      "label": "Art & Spaces",
+      "targetSharePct": 20,
+      "hubArticle": "/wall-art-guides/why-museum-prints-need-deckled-edges",
+      "topics": ["Exhibition Reviews", "Negative Space", "Archival Lighting", "Composition & Scale"]
+    }
+  ]
+}

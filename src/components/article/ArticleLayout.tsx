@@ -25,6 +25,22 @@ interface ArticleLayoutProps {
   related: ArticleSummary[];
 }
 
+function extractTocHeadings(markdown: string): { text: string; id: string }[] {
+  const headings: { text: string; id: string }[] = [];
+  for (const line of markdown.split(/\r?\n/)) {
+    const m = line.match(/^##\s+(.+?)\s*$/);
+    if (!m) continue;
+    const text = m[1].replace(/[`*_~]/g, "").trim();
+    const id = text
+      .toLowerCase()
+      .replace(/[^\w\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+    if (text && id) headings.push({ text, id });
+  }
+  return headings;
+}
+
 export function ArticleLayout({
   article,
   renderedMdx,
@@ -33,6 +49,7 @@ export function ArticleLayout({
   const { frontmatter, silo, slug, urlPath, readingTimeMinutes } = article;
   const siloDef = SILOS[silo];
   const mediaCredit = getMediaCreditForPath(frontmatter.featuredImage);
+  const toc = extractTocHeadings(article.content);
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -71,7 +88,7 @@ export function ArticleLayout({
       <JsonLd data={buildFaqJsonLd(frontmatter.faq)} />
       <JsonLd data={buildProductReviewJsonLd(schemaInput)} />
 
-      <article className="mx-auto max-w-[1200px] px-5 py-10">
+      <article className="mx-auto max-w-[1200px] px-5 pb-24 pt-10">
         <nav aria-label="Breadcrumb" className="mb-6">
           <ol className="type-label flex flex-wrap items-center gap-2 text-graphite">
             <li>
@@ -176,7 +193,25 @@ export function ArticleLayout({
           </figure>
         </header>
 
-        <div className="studio-prose prose prose-neutral mx-auto mt-10 max-w-none bg-card-white p-6 sm:p-10">
+        {toc.length >= 2 && (
+          <nav
+            aria-label="In this essay"
+            className="mx-auto mt-8 max-w-[78ch] border-l-2 border-hi-vis-yellow bg-card-white px-5 py-4"
+          >
+            <p className="type-label uppercase text-graphite">In This Essay</p>
+            <ol className="mt-2.5 grid gap-1.5 text-[14px] text-ink sm:grid-cols-2">
+              {toc.map((h) => (
+                <li key={h.id}>
+                  <a href={`#${h.id}`} className="hover:text-deep-iris hover:underline underline-offset-2">
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
+        <div className="studio-prose prose prose-neutral mx-auto mt-8 max-w-[78ch] bg-card-white p-6 sm:p-10">
           {renderedMdx}
         </div>
 
@@ -223,14 +258,15 @@ export function ArticleLayout({
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-center">
             <div className="max-w-xl">
               <p className="type-label uppercase text-graphite">
-                Bring This Palette Home
+                Further Exploration
               </p>
               <h2 className="type-heading mt-1 text-ink">
-                Matching 2:3 Studio Prints
+                External Art References
               </h2>
               <p className="mt-2 text-[15px] leading-[1.53] text-ink">
-                300 DPI digital downloads on Etsy or museum-grade archival framed
-                prints on Zazzle for US, UK, CA, and AU frame sizes.
+                OchrePaper is a painting and color-trend knowledge blog. Explore
+                related artworks and archival prints via trusted off-site
+                creative marketplaces below.
               </p>
             </div>
             <div className="flex flex-wrap gap-2.5">
@@ -240,7 +276,7 @@ export function ArticleLayout({
                 rel={AFFILIATE_REL}
                 className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-5 py-2.5 text-[13px] text-card-white transition hover:bg-deep-iris"
               >
-                Shop on Etsy
+                Explore Artworks on Etsy
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
               <a
@@ -249,7 +285,7 @@ export function ArticleLayout({
                 rel={AFFILIATE_REL}
                 className="inline-flex items-center gap-1.5 rounded-[75px] border border-ink px-5 py-2.5 text-[13px] text-ink transition hover:border-deep-iris hover:text-deep-iris"
               >
-                Shop on Zazzle
+                Browse Prints on Zazzle
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
             </div>
