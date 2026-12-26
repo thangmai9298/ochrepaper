@@ -47,14 +47,6 @@ export function Footer() {
             <ul className="mt-3 space-y-2 text-[15px]">
               <li>
                 <Link
-                  href="/radar"
-                  className="text-ink transition hover:text-deep-iris"
-                >
-                  Daily Radar
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/about"
                   className="text-ink transition hover:text-deep-iris"
                 >

@@ -25,14 +25,14 @@ export function Header() {
             className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-center"
           >
             <span className="font-medium text-ink">Art Styles &amp; Movements</span>
-            <span className="text-graphite">Botanical · Minimalist · Modern</span>
+            <span className="text-graphite">Modern · Contemporary · Botanical</span>
           </Link>
           <Link
             href="/supplies"
             className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-end"
           >
             <span className="font-medium text-ink">Painting Techniques</span>
-            <span className="text-graphite">Watercolor · Gouache · Craft</span>
+            <span className="text-graphite">Watercolor · Digital · Illustration</span>
           </Link>
         </div>
       </div>
@@ -91,18 +91,6 @@ export function Header() {
                 </span>
               </Link>
             ))}
-            <Link
-              href="/radar"
-              onClick={() => setMenuOpen(false)}
-              className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"
-            >
-              <span className="font-broadsheet text-[15px] tracking-[0.06em] text-ink group-hover:text-deep-iris">
-                Daily Radar
-              </span>
-              <span className="mt-0.5 text-[12px] text-graphite">
-                Trending News &amp; Rewrite Leads
-              </span>
-            </Link>
             <Link
               href="/about"
               onClick={() => setMenuOpen(false)}

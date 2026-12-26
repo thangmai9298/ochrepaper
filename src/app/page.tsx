@@ -22,11 +22,15 @@ const TRIPTYCH_GROUNDS = ["#8147ff", "#1e6091", "#6b7b3c"];
 
 export default function HomePage() {
   const articles = getAllArticles();
+  const latestUpdatedAt = articles.reduce(
+    (max, a) => (a.frontmatter.updatedAt > max ? a.frontmatter.updatedAt : max),
+    articles[0]?.frontmatter.updatedAt || "2026-12-26"
+  );
   const feedItems = articles.slice(0, 3);
   const triptychItems = [
-    articles.find((a) => a.slug === "warm-ochre-terracotta-botanical-2x3-prints") || articles[0],
+    articles.find((a) => a.slug === "digital-painting-vs-traditional-watercolor-color-workflow") || articles[0],
     articles.find((a) => a.slug === "yellow-ochre-py43-vs-raw-sienna-pigment-guide") || articles[1],
-    articles.find((a) => a.slug === "minimalist-earth-tone-studio-prints-2x3") || articles[2],
+    articles.find((a) => a.slug === "modern-vs-contemporary-painting-styles-visual-guide") || articles[2],
   ].filter(Boolean);
   const featured =
     articles.find((a) => a.slug === "arches-vs-fabriano-artistico-watercolor-paper") ||
@@ -40,11 +44,11 @@ export default function HomePage() {
       <section className="mx-auto max-w-[1200px] px-5 pb-10 pt-2">
         <div className="flex items-center justify-between border-t border-faint-line py-2.5">
           <div className="flex flex-wrap items-baseline gap-3">
-            <h1 className="font-broadsheet text-[13px] font-medium tracking-[0.06em] text-ink">
+            <p className="font-broadsheet text-[13px] font-medium tracking-[0.06em] text-ink">
               Art &amp; Color Feed
-            </h1>
+            </p>
             <span className="type-label text-graphite">
-              Refreshed Dec 2026
+              Refreshed {formatDisplayDate(latestUpdatedAt)}
             </span>
           </div>
           <Link
@@ -120,9 +124,9 @@ export default function HomePage() {
           <div className="grid gap-6 border-b border-faint-line pb-10 md:grid-cols-[1.25fr_0.75fr] md:items-start">
             <div>
               <Link href={featured.urlPath} className="group block">
-                <h2 className="type-display text-ink transition group-hover:text-deep-iris">
+                <h1 className="type-display text-ink transition group-hover:text-deep-iris">
                   {featured.frontmatter.title}
-                </h2>
+                </h1>
               </Link>
             </div>
             <div className="flex flex-col gap-3">
