@@ -92,6 +92,18 @@ export function Header() {
               </Link>
             ))}
             <Link
+              href="/radar"
+              onClick={() => setMenuOpen(false)}
+              className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"
+            >
+              <span className="font-broadsheet text-[15px] tracking-[0.06em] text-ink group-hover:text-deep-iris">
+                Daily Radar
+              </span>
+              <span className="mt-0.5 text-[12px] text-graphite">
+                Trending News &amp; Rewrite Leads
+              </span>
+            </Link>
+            <Link
               href="/about"
               onClick={() => setMenuOpen(false)}
               className="group flex flex-col border-l-2 border-transparent pl-3 transition hover:border-hi-vis-yellow"

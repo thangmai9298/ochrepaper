@@ -13,7 +13,9 @@
     "validate": "node scripts/validate-content.mjs",
     "audit:etsy": "node scripts/analyze-etsy-seo.mjs",
     "media:cc0": "node scripts/fetch-cc0-artworks.mjs --dry-run",
-    "verify": "npm run validate && npm run audit:etsy && npm run typecheck && npm run build"
+    "radar:scan": "node scripts/scan-daily-radar.mjs",
+    "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
+    "verify": "npm run validate && npm run audit:etsy && npm run radar:check && npm run typecheck && npm run build"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.2.5",

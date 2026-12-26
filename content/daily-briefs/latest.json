@@ -1,0 +1,480 @@
+{
+  "site": "OchrePaper",
+  "domain": "ochrepaper.com",
+  "date": "2026-12-26",
+  "scannedAt": "2026-12-26T08:04:59+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "summary": {
+    "total": 18,
+    "bySource": {
+      "reddit": 10,
+      "google-news": 6,
+      "google-trends": 2
+    },
+    "nicheMatches": 16
+  },
+  "sources": {
+    "reddit": {
+      "ok": true,
+      "fetched": 18,
+      "mode": "google-index",
+      "errors": [
+        "r/watercolor: direct(HTTP 403 Blocked for https://www.reddit.com/r/watercolor/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
+      ]
+    },
+    "google-news": {
+      "ok": true,
+      "fetched": 17,
+      "errors": []
+    },
+    "google-trends": {
+      "ok": true,
+      "fetched": 20,
+      "errors": []
+    }
+  },
+  "items": [
+    {
+      "id": "reddit-idx-9e26a75cdc6c",
+      "title": "This is my absolute peak. I cannot do better than this. I'm so fcking proud!!!! First ever gelli print in March this year. Now this!!!",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnVzQ2pVaGRlS1VMMUxhOS1aMVpCV1RBc3BBZGprWWtSSmVhbHAySDR4ZUxVbnpYVGNVc09weTd0MGRfb2NYbi1GNmdHZ24xVWp0OWFTcnl0bndJNEVKQXFnblo3Ym1KcjdRZkhheU83M1p2dl83QWFjQlE0T1pDalB0WmEtaVRJdHl2UVNBcnN0MWJMR0NGLWxSSl82YU40c3RQc1ln?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/printmaking",
+      "publishedAt": "2026-12-23T09:41:25.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/printmaking",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"This is my absolute peak. I cannot do better than this. I'm so fcking p…\" into an archival framing and wall-art placement guide with US/metric frame dimensions and lighting tips.",
+      "keywords": [
+        "print",
+        "printmaking",
+        "absolute",
+        "peak",
+        "cannot"
+      ]
+    },
+    {
+      "id": "reddit-idx-6ec6302064de",
+      "title": "Gouache turning out very see through",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlKaHdqVTcwVG9Oc05PNk5hN2RMRWMyeXVITFFhUVNWUG9ESDJkTjlVdWpucmdiZmNtUmc3LUJKcW1iTTR2c25hbGtBZU82ckZtOU16THRiYllqdnVoZGNsekhzWFZ5UE1FZzBGS05BVEtBNzM2MWtUdjZKS2FZb0Njc0VYV1lKUVZwLWNSVVA?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/gouache",
+      "publishedAt": "2026-12-19T07:15:48.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/gouache",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Gouache turning out very see through\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "gouache",
+        "turning",
+        "through"
+      ]
+    },
+    {
+      "id": "reddit-idx-f41246ccc924",
+      "title": "Dry gouache?",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USElfNnh2V21xZ3p3RFRMeGtNNkhtVDZ1aEVaa2paTE1WZzl6Q0JlRTNCVVVjVmpaQ29DQjBkb3IyT2JYTTJBR21GU3RUdmVDQjJoNWhackVHYmxMOWJiOUpITFZuMUQydHU3RUJtWQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/gouache",
+      "publishedAt": "2026-12-21T13:48:01.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/gouache",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Dry gouache?\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "gouache"
+      ]
+    },
+    {
+      "id": "gnews-82901a044d84",
+      "title": "30x40 cm - Daylily Watercolor Painting. Black and Go… (2026) by Tutsi Nellis - For Sale",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFQ3V3hIZ0R6bXkySEpqRHpVWk5CWUNTQmZwQmZsUjdJdmpXQ080MDFReG52STFBaDd4RVZ6OGpNMDFHOEdjMVVYeF9uUjlKa1NtU1AxR3cxNTdIbGJrZmFDaHdrS3l2Z2lHTWFoN3AwRmV6Q1hDVEZtY0ctT05aZHBDODNERms3MkJsU0FqamFUSGl3cTdHdWo0Zml3QjhmLUFMY0JxRVY?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Artsy",
+      "publishedAt": "2026-12-22T00:22:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · Artsy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"30x40 cm - Daylily Watercolor Painting. Black and Go… (2026) by Tutsi N…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolor",
+        "painting",
+        "studio",
+        "30x40",
+        "daylily"
+      ]
+    },
+    {
+      "id": "reddit-idx-8a5360acc697",
+      "title": "Faraonul, watercolour and gouache - my take on the fish-women of Romanian folklore, reimagined as a Dacian warrior taming a winter sea beast",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWVpTHcyam00dHlxOGdoOXA2eHowU2plYnZIZmRNTjRhU3RfU1QwQUkwcE5DWUlyZzBnV2ZidXhoclR5dWVrU2ZSbWJ2dl9lV2duZTdBRmZSaHlPVW5NODd0REExbGpjbTc1d3NneEQ4ZHR0RjJtX3NpXzlINFBsUl9QSmhIQ2JrblRESnNiZ3BoRkc1aVFkNEppWWVRcEU?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/gouache",
+      "publishedAt": "2026-12-18T10:58:06.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/gouache",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Faraonul, watercolour and gouache - my take on the fish-women of Romani…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolour",
+        "gouache",
+        "faraonul",
+        "take",
+        "fish-women"
+      ]
+    },
+    {
+      "id": "reddit-idx-fe5458516689",
+      "title": "Struggling to get a full print",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVdOVDRTbEdPVjR2NzVGcXh1Vk01MDA0OFBWNzFLUDhqb3pPbFhNUEtiMjA5Vk5qNDhSNWpUSmxmMHh4Mk1DSmdwaWkzS3o2TjZVOW10VlNSWWc3TnpUbmh4SE8yMjJtdDlYZ25Ba0VIYnRMbmFXZkU0bU0zdC1PV29wcFU5Y1dPQVRPc0hB?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/printmaking",
+      "publishedAt": "2026-12-16T03:49:43.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/printmaking",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Struggling to get a full print\" into an archival framing and wall-art placement guide with US/metric frame dimensions and lighting tips.",
+      "keywords": [
+        "print",
+        "printmaking",
+        "struggling",
+        "full"
+      ]
+    },
+    {
+      "id": "reddit-idx-2bf949c93c3b",
+      "title": "Looking for design/layout ideas for railroad apartment",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWtrdTZRNC1jYms0QTVERFdlUW1kSzRaNzdRdjhNLV9BZ3E0ZzBiSUFMM0pJOTh4Y3FUeFB6bU9peGJaSnp2eTQ0b0VBZkhyVWZTeHpVR2xIZzNXLThOMFFENkNvQS0yWWFSUG5XMzI1X1p3cEVPbnBMZmRDQ2NkWm13Q3FaWkg0bDY3X3ZoU0toYXlqRHFQZDFVa21MSzlRVUN3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/InteriorDesign",
+      "publishedAt": "2026-12-25T18:32:42.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/InteriorDesign",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Looking for design/layout ideas for railroad apartment\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "interiordesign",
+        "looking",
+        "design",
+        "layout",
+        "ideas"
+      ]
+    },
+    {
+      "id": "reddit-idx-6367069528c5",
+      "title": "Golden Hour - Ruth Wilshaw Tutorial",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0h1a2k1SzBtNE5renJUMWFSeFpLNDVFakpjMTZOaG1lUkd3NDh4RV95NmdaczBpdkhWOGlSQk51Y2R0RHVPdWUweVNXeGhwcmlqdWV2VElmd1lTNm5pbElSeWR3WWN3ZVZiYmVYNndWQlJVRzdpSklla2NkdkdoMzNISUpTTFdUWGZLYw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/gouache",
+      "publishedAt": "2026-12-24T10:53:20.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/gouache",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Golden Hour - Ruth Wilshaw Tutorial\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "gouache",
+        "golden",
+        "hour",
+        "ruth",
+        "wilshaw"
+      ]
+    },
+    {
+      "id": "reddit-idx-0436c43e99a5",
+      "title": "Where to put TV in a living room full of windows?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQi1jOXlRX0RNRFBYMzB6OG5MUGlGV04xVXYtTHJCVUwwOXBQRkpEY1p3WThRd2RPTHNVeTJKTmRpb3gtUHZ3WkZ4cnRTcEF5VV93X3MyWkpvZzdDYWRHT1FSYXFDZ2hUWjB0c29pcXJxanpaUExTb3VhOXAtWDlNY0VES1dwN2VJU3JUM0ExcURwMlZLZzhtRHJhYjM0TDN3ekllMDFFWE9Jdw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/InteriorDesign",
+      "publishedAt": "2026-12-24T21:52:50.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/InteriorDesign",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Where to put TV in a living room full of windows?\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "interiordesign",
+        "living",
+        "room",
+        "full",
+        "windows"
+      ]
+    },
+    {
+      "id": "reddit-idx-caa1dc48486b",
+      "title": "Master Suite layout",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRU85NUZzNFhKd3AtNGJwbUJWaHBtLVIxcnVycTk3YkU0NE5jNElSNnA5YkxzMzRVNW0xbzV6UzlkQlNCdGFrYWVWbWd5YWFRN05hbFlLMUhHUTJpM2hKWTJxaDE1V2pjT3hSTndFN2F6dnRwM1NhMGgwWHhwTGpmMlJZbw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/InteriorDesign",
+      "publishedAt": "2026-12-23T06:38:30.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/InteriorDesign",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Master Suite layout\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "interiordesign",
+        "master",
+        "suite",
+        "layout"
+      ]
+    },
+    {
+      "id": "reddit-idx-ae7efe63bb9a",
+      "title": "someone tell me what im doing wrong",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanRhTlV6WTYyUW9ENnRCSmNXQ25SaWJiUF80WVdmeFhsQmJSMVRrczNNbVRvWlVQMUpCVjFiUWFrbnNualFJVHhBYmhfejdEeUdsbTRfZnJPSmpYZHd2RkxSM1ROS0RUZ0tlblY1UkZ5MnNzOG40RXNWQUJwR3FBcTR0T25OUm40OGtRRWZhakFsZlRo?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/printmaking",
+      "publishedAt": "2026-12-24T23:21:31.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/printmaking",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"someone tell me what im doing wrong\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "printmaking",
+        "someone",
+        "tell",
+        "doing",
+        "wrong"
+      ]
+    },
+    {
+      "id": "gnews-e487066297c4",
+      "title": "Painting - Watercolour Techniques, Pigments, History",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkelpWay1IV0xWNko3OG5KN3hxZVBOTnVDZmE2LUxRRjZHZkYzWkIybnFUcVkzU01fSS1MSTVvaUxtSnVHN2x3aEhyUW9SNjZLSXZwTEI2alZmM3gyb2ZB?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Britannica",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · Britannica",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Painting - Watercolour Techniques, Pigments, History\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolour",
+        "painting",
+        "studio",
+        "techniques",
+        "pigments"
+      ]
+    },
+    {
+      "id": "gnews-82a56f0734a4",
+      "title": "Princeton Sketchbook’s Relaxing with Watercolors was the most peaceful I’ve felt all semester",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1l5SUhzYk9CV0JpRVBIQWdEVlVMMmJMZzNRU3RBNVZVQjY0UVFpZTdaamZacXIxTHNLQlR1SkZtbFhqdHMzLTgwVlFDUDFvWklqTkg4NzZual80cVAtc2U5M0VMQ25KTmJCcnZTVGc0MGF6eFFSR2xaV05QbnVpbnpNWS01eHRfc0RoeGZQVVJzS0RkRXhtT1p2ZmxWZzlNZm5iNHBvNXM5M3pENnpBX2FhS21UVE5ZWjZmQU4yVjd0anlzQWIwdUQ1Z2xWTFhaLXlVbEIzbnB3dlE?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The Daily Princetonian",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · The Daily Princetonian",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Princeton Sketchbook’s Relaxing with Watercolors was the most peaceful…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "sketchbook",
+        "studio",
+        "princeton",
+        "relaxing",
+        "watercolors"
+      ]
+    },
+    {
+      "id": "gnews-d59e3eacaff4",
+      "title": "The Best Watercolor Sets for Beginners and Artists: 9 Paints, Papers and Brushes Worth Buying",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2tEaG1NNTQwb3hEOVVyanlqT0d2REd4TmlJdldOZTU4Zlk5OTNFdHBqNWVtLUVGRWVTMVBxQ1FaZWFFZ1REeGRyNGd1THZQZF9CRGxtQTU5THRpcklfcXAtU295Nm9FWV9iRFdoOHNaNGJrdHFHX1dOMXRjMlNkT3AwVkVGUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The Art Insider",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · The Art Insider",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"The Best Watercolor Sets for Beginners and Artists: 9 Paints, Papers an…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolor",
+        "studio",
+        "sets",
+        "beginners",
+        "artists"
+      ]
+    },
+    {
+      "id": "gnews-7f0e726c6638",
+      "title": "Painting the Colors of Nature with Watercolor: Winter Solstice",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGo4Qzg2UzYzQkZ6cjg1OE80ZnRKbWMtLWJVT21KQTNGU1ZTVnBBN1FzZnB5dGplcU9LQ0x4Z3BQd0xGRks3bnBuaTJBTmthZVFNNGd2MUxnR2dNZFF4d2lENGYxNXFvQnBOTnBoald5SWswODFZWG4xNU85ajZsVlhVa1RIRUVSLU5iYkVLMWpaQQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Franklin County Free Press",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · Franklin County Free Press",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Painting the Colors of Nature with Watercolor: Winter Solstice\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolor",
+        "painting",
+        "studio",
+        "colors",
+        "nature"
+      ]
+    },
+    {
+      "id": "gnews-a62717138c30",
+      "title": "Illustrator Tom Herzberg to paint a watercolor live in St. Charles",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjVBaEVZOGVMa0VFNlg4ZUhreGQycVRBOE1sTVdyR2NBZlBXWkUxMFdZVExOWFBfcEdiUVU1enlsckN1Q1NHNWQ2aGhpY3Nwd2FjZjA4V3JCNVZQaWhFWUo4NGZEX01TOXV1WFpFYkowbC1BdmJtaXdDek5xaFM3dGlENFlSRVJOVmNNSThiWWVRWGVHdmRoaDUzUDl2U0lxMTZsZHVydDdlQnBCQ3VCdjNQWQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Daily Herald",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · Daily Herald",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"Illustrator Tom Herzberg to paint a watercolor live in St. Charles\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "keywords": [
+        "watercolor",
+        "studio",
+        "illustrator",
+        "herzberg",
+        "paint"
+      ]
+    },
+    {
+      "id": "gtrends-us-237564804d5d",
+      "title": "afc west — Kansas City Chiefs can fall out of playoff picture in the AFC",
+      "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/kansas-city-chiefs-can-fall-out-of-playoff-picture-in-the-afc",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "1000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "1000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"afc west Kansas City Chiefs can fall out of playoff picture in the AFC\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "us",
+        "trend",
+        "west",
+        "kansas",
+        "city"
+      ]
+    },
+    {
+      "id": "gtrends-us-53bd94beace9",
+      "title": "terry bradshaw — Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue",
+      "url": "https://stillcurtain.com/week-15-must-be-the-end-of-mason-rudolph-if-the-steelers-struggles-continue-01",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "1000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "1000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"terry bradshaw Week 15 must be the end of Mason Rudolph if the Steelers…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "us",
+        "trend",
+        "terry",
+        "bradshaw",
+        "week"
+      ]
+    }
+  ]
+}
