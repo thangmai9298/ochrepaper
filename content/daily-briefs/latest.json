@@ -2,18 +2,27 @@
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
   "date": "2026-12-26",
-  "scannedAt": "2026-12-26T08:04:59+07:00",
+  "scannedAt": "2026-12-26T09:12:27+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "total": 18,
+    "total": 23,
     "bySource": {
-      "reddit": 10,
-      "google-news": 6,
+      "direct-rss": 8,
+      "reddit": 8,
+      "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 16
+    "nicheMatches": 16,
+    "withImages": 10
   },
   "sources": {
+    "direct-rss": {
+      "ok": true,
+      "fetched": 23,
+      "errors": [
+        "Hyperallergic: HTTP 404 Not Found for https://hyperallergic.com/feed/"
+      ]
+    },
     "reddit": {
       "ok": true,
       "fetched": 18,
@@ -34,6 +43,90 @@
     }
   },
   "items": [
+    {
+      "id": "press-16e7807b38a3",
+      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "source": "direct-rss",
+      "sourceLabel": "Colossal",
+      "publishedAt": "2026-12-21T20:00:00.000Z",
+      "hotScore": 92,
+      "engagement": {
+        "metric": "Colossal · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Turn \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" into a pigment-swatch breakdown comparing undertones, lightfastness ratings, and hex palettes for US/UK studio painters.",
+      "keywords": [
+        "studio",
+        "editorial",
+        "prism-like",
+        "pavilion",
+        "bathes"
+      ],
+      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+      "imageSourceDomain": "thisiscolossal.com",
+      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
+    },
+    {
+      "id": "press-1b4067be87d2",
+      "title": "“Tête-à-Tête” by Artist Andrew James McKay",
+      "url": "https://www.booooooom.com/2026/12/21/tete-a-tete-by-artist-andrew-james-mckay/",
+      "source": "direct-rss",
+      "sourceLabel": "Booooooom",
+      "publishedAt": "2026-12-21T13:00:17.000Z",
+      "hotScore": 92,
+      "engagement": {
+        "metric": "Booooooom · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"“Tête-à-Tête” by Artist Andrew James McKay Andrew McKay Andrew McKay’s…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "andrew",
+        "james",
+        "mckay"
+      ],
+      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Mckay1.jpg",
+      "imageSourceDomain": "cdn.booooooom.com",
+      "summary": "Andrew McKay Andrew McKay’s Website Andrew McKay on Instagram"
+    },
+    {
+      "id": "press-7d61fd5d2c33",
+      "title": "“A Box of Surprises” by Artist Alic Brock",
+      "url": "https://www.booooooom.com/2026/12/17/a-box-of-surprises-by-artist-alic-brock/",
+      "source": "direct-rss",
+      "sourceLabel": "Booooooom",
+      "publishedAt": "2026-12-17T13:00:25.000Z",
+      "hotScore": 89,
+      "engagement": {
+        "metric": "Booooooom · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"“A Box of Surprises” by Artist Alic Brock Alic Brock Alic Brock’s Websi…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "surprises",
+        "alic",
+        "brock"
+      ],
+      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Brock1.jpg",
+      "imageSourceDomain": "cdn.booooooom.com",
+      "summary": "Alic Brock Alic Brock’s Website Alic Brock on Instagram"
+    },
     {
       "id": "reddit-idx-9e26a75cdc6c",
       "title": "This is my absolute peak. I cannot do better than this. I'm so fcking proud!!!! First ever gelli print in March this year. Now this!!!",
@@ -57,7 +150,10 @@
         "absolute",
         "peak",
         "cannot"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-6ec6302064de",
@@ -80,7 +176,10 @@
         "gouache",
         "turning",
         "through"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-f41246ccc924",
@@ -101,32 +200,10 @@
       "rewriteAngle": "Rewrite \"Dry gouache?\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
       "keywords": [
         "gouache"
-      ]
-    },
-    {
-      "id": "gnews-82901a044d84",
-      "title": "30x40 cm - Daylily Watercolor Painting. Black and Go… (2026) by Tutsi Nellis - For Sale",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFQ3V3hIZ0R6bXkySEpqRHpVWk5CWUNTQmZwQmZsUjdJdmpXQ080MDFReG52STFBaDd4RVZ6OGpNMDFHOEdjMVVYeF9uUjlKa1NtU1AxR3cxNTdIbGJrZmFDaHdrS3l2Z2lHTWFoN3AwRmV6Q1hDVEZtY0ctT05aZHBDODNERms3MkJsU0FqamFUSGl3cTdHdWo0Zml3QjhmLUFMY0JxRVY?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Artsy",
-      "publishedAt": "2026-12-22T00:22:00.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · Artsy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Rewrite \"30x40 cm - Daylily Watercolor Painting. Black and Go… (2026) by Tutsi N…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
-      "keywords": [
-        "watercolor",
-        "painting",
-        "studio",
-        "30x40",
-        "daylily"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-8a5360acc697",
@@ -151,7 +228,10 @@
         "faraonul",
         "take",
         "fish-women"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-fe5458516689",
@@ -175,32 +255,122 @@
         "printmaking",
         "struggling",
         "full"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "reddit-idx-2bf949c93c3b",
-      "title": "Looking for design/layout ideas for railroad apartment",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWtrdTZRNC1jYms0QTVERFdlUW1kSzRaNzdRdjhNLV9BZ3E0ZzBiSUFMM0pJOTh4Y3FUeFB6bU9peGJaSnp2eTQ0b0VBZkhyVWZTeHpVR2xIZzNXLThOMFFENkNvQS0yWWFSUG5XMzI1X1p3cEVPbnBMZmRDQ2NkWm13Q3FaWkg0bDY3X3ZoU0toYXlqRHFQZDFVa21MSzlRVUN3?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/InteriorDesign",
-      "publishedAt": "2026-12-25T18:32:42.000Z",
-      "hotScore": 81,
+      "id": "gnews-f55d92ae66e8",
+      "title": "process ... adding highlights inked drawing on sketchbook watercolor paper, painting process in Procreate 🪾 #digitalarts #inkdrawings #droldn #timelapseart #watercolors",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNMEVqWXhTcllOMVhqeUVLU3I1N2lzTy1fWGtIRGk1M1dyYXg3d0lRb3VIUHNnc1V4U2g3R0VFbGN4VlZwNDU2ZUNvbEVuZ2NkclktVVVxMzYyU3c1bEd0QTFGX0FZM2tKbGxxaDREbFBzZ0g0WHFERnpfbXhiR3U1R1dvcW9QVUE2Q3JibkNOUXVDMUtYNVVFYWotYUYwaWJ3UjFCeEM1WEJQY0FvSm9zbHk5dE8xZmgwZXozZ0tYVmczMDlBTzVEUlZiVXJjT2FIRnN2c0EtX1ZfTlpZa2ZfMHNJV2JEWjlfRS1HX1U2UTVyUVR6YnBqdUhQaVhsT2E4Q1hyX1pLYzlVbjI4SjBwclY1b25lcmdkS3QxSk5LelZaY0FzaHRzM1M0c0l6OHBERl9nR1JPdDdETzNaRVN6TE5n?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-16T16:26:48.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/InteriorDesign",
+        "metric": "Google News · NewsBreak: Local News & Alerts",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Looking for design/layout ideas for railroad apartment\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Rewrite \"process ... adding highlights inked drawing on sketchbook watercolor pa…\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
       "keywords": [
-        "interiordesign",
-        "looking",
-        "design",
-        "layout",
-        "ideas"
-      ]
+        "watercolor",
+        "paper",
+        "sketchbook",
+        "painting",
+        "studio"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "press-26d6ec90a0c0",
+      "title": "My “Nonstick Driveway” Trick for Clearing Snow Works All Winter Long",
+      "url": "https://www.apartmenttherapy.com/cooking-spray-snow-shoveling-method-37708139",
+      "source": "direct-rss",
+      "sourceLabel": "Apartment Therapy",
+      "publishedAt": "2026-12-25T14:15:00.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Apartment Therapy · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"My “Nonstick Driveway” Trick for Clearing Snow Works All Winter Long He…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "editorial",
+        "nonstick",
+        "driveway",
+        "trick",
+        "clearing"
+      ],
+      "imageUrl": "https://cdn.apartmenttherapy.info/image/upload//stock/GettyImages-1195793605",
+      "imageSourceDomain": "cdn.apartmenttherapy.info",
+      "summary": "Here in the Northeast, we usually get a few good snowstorms each winter &#8212; and they almost always hit when the shoveling is entirely up to me. It&#8217;s back-breaking work, especially when inches of wet, heavy s…"
+    },
+    {
+      "id": "press-551b12ce3db3",
+      "title": "Don’t Throw Out Your 2026 Advent Calendar Yet — Here’s What to Do Instead",
+      "url": "https://www.apartmenttherapy.com/advent-calendar-ornament-storage-37695064",
+      "source": "direct-rss",
+      "sourceLabel": "Apartment Therapy",
+      "publishedAt": "2026-12-25T13:30:00.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Apartment Therapy · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Don’t Throw Out Your 2026 Advent Calendar Yet — Here’s What to Do Inste…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "editorial",
+        "throw",
+        "2026",
+        "advent",
+        "calendar"
+      ],
+      "imageUrl": "https://cdn.apartmenttherapy.info/image/upload//stock/shutterstock_2078191222",
+      "imageSourceDomain": "cdn.apartmenttherapy.info",
+      "summary": "It’s so smart! READ MORE..."
+    },
+    {
+      "id": "press-134341fab71a",
+      "title": "Floral Wallpaper Covers Almost Every Inch of This Once “Depressing” Unused Attic",
+      "url": "https://www.apartmenttherapy.com/tiny-attic-home-office-transformation-ba-37708169",
+      "source": "direct-rss",
+      "sourceLabel": "Apartment Therapy",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Apartment Therapy · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Floral Wallpaper Covers Almost Every Inch of This Once “Depressing” Unu…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "editorial",
+        "floral",
+        "wallpaper",
+        "covers",
+        "almost"
+      ],
+      "imageUrl": "https://cdn.apartmenttherapy.info/image/upload//at/style/2026/2026-05/dreamy-home-office/before-office-tagged-1",
+      "imageSourceDomain": "cdn.apartmenttherapy.info",
+      "summary": "Pattern drenching makes this awkward attic into a beautiful office space. READ MORE..."
     },
     {
       "id": "reddit-idx-6367069528c5",
@@ -225,7 +395,10 @@
         "hour",
         "ruth",
         "wilshaw"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-0436c43e99a5",
@@ -250,7 +423,10 @@
         "room",
         "full",
         "windows"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-caa1dc48486b",
@@ -274,32 +450,10 @@
         "master",
         "suite",
         "layout"
-      ]
-    },
-    {
-      "id": "reddit-idx-ae7efe63bb9a",
-      "title": "someone tell me what im doing wrong",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanRhTlV6WTYyUW9ENnRCSmNXQ25SaWJiUF80WVdmeFhsQmJSMVRrczNNbVRvWlVQMUpCVjFiUWFrbnNualFJVHhBYmhfejdEeUdsbTRfZnJPSmpYZHd2RkxSM1ROS0RUZ0tlblY1UkZ5MnNzOG40RXNWQUJwR3FBcTR0T25OUm40OGtRRWZhakFsZlRo?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/printmaking",
-      "publishedAt": "2026-12-24T23:21:31.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/printmaking",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"someone tell me what im doing wrong\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "printmaking",
-        "someone",
-        "tell",
-        "doing",
-        "wrong"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-e487066297c4",
@@ -324,7 +478,10 @@
         "studio",
         "techniques",
         "pigments"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-82a56f0734a4",
@@ -349,7 +506,10 @@
         "princeton",
         "relaxing",
         "watercolors"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-d59e3eacaff4",
@@ -374,7 +534,10 @@
         "sets",
         "beginners",
         "artists"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-7f0e726c6638",
@@ -399,82 +562,121 @@
         "studio",
         "colors",
         "nature"
-      ]
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "gnews-a62717138c30",
-      "title": "Illustrator Tom Herzberg to paint a watercolor live in St. Charles",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjVBaEVZOGVMa0VFNlg4ZUhreGQycVRBOE1sTVdyR2NBZlBXWkUxMFdZVExOWFBfcEdiUVU1enlsckN1Q1NHNWQ2aGhpY3Nwd2FjZjA4V3JCNVZQaWhFWUo4NGZEX01TOXV1WFpFYkowbC1BdmJtaXdDek5xaFM3dGlENFlSRVJOVmNNSThiWWVRWGVHdmRoaDUzUDl2U0lxMTZsZHVydDdlQnBCQ3VCdjNQWQ?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Daily Herald",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "hotScore": 77,
+      "id": "press-3137666f620e",
+      "title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+      "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+      "source": "direct-rss",
+      "sourceLabel": "Colossal",
+      "publishedAt": "2026-12-23T17:20:00.000Z",
+      "hotScore": 75,
       "engagement": {
-        "metric": "Google News · Daily Herald",
+        "metric": "Colossal · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Rewrite \"Illustrator Tom Herzberg to paint a watercolor live in St. Charles\" as a hands-on studio material test covering GSM weight, buckle resistance, sizing, and value alternatives.",
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air a…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
-        "watercolor",
-        "studio",
-        "illustrator",
-        "herzberg",
-        "paint"
-      ]
+        "editorial",
+        "pinaffo",
+        "pluvinage",
+        "transform",
+        "chapel"
+      ],
+      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif",
+      "imageSourceDomain": "thisiscolossal.com",
+      "summary": "A row of seven synchronized automata installations swing long, bi-color sheets of silk through the air. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publi…"
     },
     {
-      "id": "gtrends-us-237564804d5d",
-      "title": "afc west — Kansas City Chiefs can fall out of playoff picture in the AFC",
-      "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/kansas-city-chiefs-can-fall-out-of-playoff-picture-in-the-afc",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T00:50:00.000Z",
-      "hotScore": 64,
+      "id": "press-ed9d57588df8",
+      "title": "Our Favorite Stories of 2026",
+      "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
+      "source": "direct-rss",
+      "sourceLabel": "Colossal",
+      "publishedAt": "2026-12-23T15:14:15.000Z",
+      "hotScore": 75,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "Colossal · Image ready",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": null
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"afc west Kansas City Chiefs can fall out of playoff picture in the AFC\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Our Favorite Stories of 2026 Before turning the page on 2026, we're sha…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
-        "us",
-        "trend",
-        "west",
-        "kansas",
-        "city"
-      ]
+        "editorial",
+        "favorite",
+        "stories",
+        "2026"
+      ],
+      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/popup.gif",
+      "imageSourceDomain": "thisiscolossal.com",
+      "summary": "Before turning the page on 2026, we're sharing some of the best stories of the year. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
     },
     {
-      "id": "gtrends-us-53bd94beace9",
-      "title": "terry bradshaw — Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue",
-      "url": "https://stillcurtain.com/week-15-must-be-the-end-of-mason-rudolph-if-the-steelers-struggles-continue-01",
+      "id": "gtrends-us-834721557d2f",
+      "title": "scarlett johansson — Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)",
+      "url": "https://people.com/scarlett-johansson-reveals-sons-home-alone-obsession-almost-led-real-life-injury-exclusive-12402731",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T00:50:00.000Z",
+      "publishedAt": "2026-12-26T01:50:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "2000+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "2000+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"terry bradshaw Week 15 must be the end of Mason Rudolph if the Steelers…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"scarlett johansson Scarlett Johansson Reveals How Her Son’s Home Alone…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "terry",
-        "bradshaw",
-        "week"
-      ]
+        "scarlett",
+        "johansson",
+        "reveals"
+      ],
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROYEnIpzy0zdMw4bbE_RM45_jnigsCMHynYREBJAvlV7zXttxZa8CA5G8vOjM",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Scarlett Johansson Reveals How Her Son’s Home Alone Obsession Almost Led to a Real-Life Injury (Exclusive)"
+    },
+    {
+      "id": "gtrends-us-74cc1eeec345",
+      "title": "pamela anderson — Alix Earle References Pamela Anderson With New Wispy Bangs",
+      "url": "https://sg.news.yahoo.com/alix-earle-references-pamela-anderson-153841248.html",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T01:50:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "200+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "200+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"pamela anderson Alix Earle References Pamela Anderson With New Wispy Ba…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "us",
+        "trend",
+        "pamela",
+        "anderson",
+        "alix"
+      ],
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXtAnJiVJci4g-1xEpt9nGQK7TuD3TudeNHVMdWGJplTwBYiTeHzHOrrBo5aM",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "Alix Earle References Pamela Anderson With New Wispy Bangs"
     }
   ]
 }

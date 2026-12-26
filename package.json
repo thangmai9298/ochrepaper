@@ -14,6 +14,7 @@
     "audit:etsy": "node scripts/analyze-etsy-seo.mjs",
     "media:cc0": "node scripts/fetch-cc0-artworks.mjs --dry-run",
     "radar:scan": "node scripts/scan-daily-radar.mjs",
+    "radar:prep": "node scripts/prepare-radar-publish.mjs",
     "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
     "verify": "npm run validate && npm run audit:etsy && npm run radar:check && npm run typecheck && npm run build"
   },

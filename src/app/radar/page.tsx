@@ -40,22 +40,26 @@ export default function RadarPage() {
         </p>
 
         {feed && (
-          <div className="mt-8 grid gap-4 border-t border-faint-line pt-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid gap-4 border-t border-faint-line pt-6 sm:grid-cols-2 lg:grid-cols-5">
             <div>
               <p className="type-label uppercase text-graphite">Total Leads</p>
               <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.total}</p>
+            </div>
+            <div>
+              <p className="type-label uppercase text-graphite">Direct Press</p>
+              <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.bySource["direct-rss"] ?? 0}</p>
+            </div>
+            <div>
+              <p className="type-label uppercase text-graphite">With Images</p>
+              <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.withImages ?? 0}</p>
             </div>
             <div>
               <p className="type-label uppercase text-graphite">Reddit Viral</p>
               <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.bySource.reddit}</p>
             </div>
             <div>
-              <p className="type-label uppercase text-graphite">Google News</p>
-              <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.bySource["google-news"]}</p>
-            </div>
-            <div>
-              <p className="type-label uppercase text-graphite">Google Trends</p>
-              <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.bySource["google-trends"]}</p>
+              <p className="type-label uppercase text-graphite">News + Trends</p>
+              <p className="mt-1 font-broadsheet text-[28px] text-ink">{feed.summary.bySource["google-news"] + feed.summary.bySource["google-trends"]}</p>
             </div>
           </div>
         )}
