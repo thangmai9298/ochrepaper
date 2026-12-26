@@ -56,7 +56,7 @@ export function FloatingBottomNav({ entries }: FloatingBottomNavProps) {
                   autoFocus
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search pigments, papers, framing sizes…"
+                  placeholder="Search art styles, color trends, painting techniques…"
                   className="w-full bg-transparent text-[15px] text-ink placeholder:text-ash focus:outline-none"
                 />
               </div>

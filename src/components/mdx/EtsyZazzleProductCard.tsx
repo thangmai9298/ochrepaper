@@ -84,13 +84,8 @@ export function EtsyZazzleProductCard({
           <div>
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="rounded-[75px] border-l-2 border-l-hi-vis-yellow px-2.5 py-0.5 text-[11px] tracking-[0.33px] text-ink">
-                Studio Print Edition
+                External Art Reference
               </span>
-              {priceRange && (
-                <span className="font-mono text-[11px] text-graphite">
-                  {priceRange}
-                </span>
-              )}
             </div>
 
             <h4 className="mt-2 font-broadsheet text-[22px] leading-snug tracking-[0.04em] text-ink">
@@ -100,18 +95,18 @@ export function EtsyZazzleProductCard({
               {subtitle}
             </p>
             <p className="mt-3 font-mono text-[11px] text-graphite">
-              Sizes: {sizes}
+              Reference proportions: {sizes}
             </p>
 
             <div className="mt-2.5 flex flex-wrap gap-2 text-[11px] tracking-[0.33px]">
               <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
-                300 DPI
+                Color Study
               </span>
               <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
-                2:3 US &amp; Metric
+                2:3 Ratio Notes
               </span>
               <span className="rounded-[75px] border border-faint-line px-2.5 py-0.5 text-ink">
-                Archival Matte
+                Off-Site Link
               </span>
             </div>
 
@@ -128,7 +123,7 @@ export function EtsyZazzleProductCard({
                 rel={AFFILIATE_REL}
                 className="inline-flex items-center gap-1.5 rounded-[75px] bg-ink px-5 py-2 text-[13px] text-card-white transition hover:bg-deep-iris"
               >
-                Shop Digital on Etsy
+                Explore Similar Artworks on Etsy
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
               <a
@@ -137,14 +132,14 @@ export function EtsyZazzleProductCard({
                 rel={AFFILIATE_REL}
                 className="inline-flex items-center gap-1.5 rounded-[75px] border border-ink px-5 py-2 text-[13px] text-ink transition hover:border-deep-iris hover:text-deep-iris"
               >
-                Archival Print on Zazzle
+                Browse Prints on Zazzle
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
             </div>
             <p className="type-label text-graphite">
-              Partner links use <code className="font-mono">rel=&quot;sponsored nofollow noopener&quot;</code>.{" "}
+              External references only—we do not sell directly on this blog.{" "}
               <a href="/affiliate-disclosure" className="text-deep-iris underline">
-                Disclosure
+                Partner disclosure
               </a>
               .
             </p>

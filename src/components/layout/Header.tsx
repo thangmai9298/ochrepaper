@@ -14,25 +14,25 @@ export function Header() {
       <div className="w-full bg-banner-cream">
         <div className="mx-auto grid min-h-[40px] max-w-[1200px] grid-cols-1 items-center gap-2 px-5 py-2 text-[11px] sm:grid-cols-3 sm:py-0">
           <Link
-            href="/shop"
+            href="/swatches"
             className="flex flex-col leading-tight transition hover:text-deep-iris sm:items-start"
           >
-            <span className="font-medium text-ink">Etsy 2:3 Printables</span>
-            <span className="text-graphite">300 DPI US &amp; Metric Downloads</span>
+            <span className="font-medium text-ink">Color Trends &amp; Theory</span>
+            <span className="text-graphite">Seasonal Palettes · Pigment Guides</span>
           </Link>
           <Link
-            href="/wall-art-guides"
+            href="/shop"
             className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-center"
           >
-            <span className="font-medium text-ink">Archival Framing Guides</span>
-            <span className="text-graphite">Museum Glass &amp; Cotton Mats</span>
+            <span className="font-medium text-ink">Art Styles &amp; Movements</span>
+            <span className="text-graphite">Botanical · Minimalist · Modern</span>
           </Link>
           <Link
-            href="/swatches"
+            href="/supplies"
             className="hidden flex-col leading-tight transition hover:text-deep-iris sm:flex sm:items-end"
           >
-            <span className="font-medium text-ink">Color Index Archive</span>
-            <span className="text-graphite">PY43 · PBr7 · PR101 Swatches</span>
+            <span className="font-medium text-ink">Painting Techniques</span>
+            <span className="text-graphite">Watercolor · Gouache · Craft</span>
           </Link>
         </div>
       </div>

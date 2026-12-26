@@ -1,7 +1,7 @@
 export const SITE_NAME = "OchrePaper";
-export const SITE_TAGLINE = "Earth Pigments, Fine-Art Papers & 2:3 Studio Prints";
+export const SITE_TAGLINE = "Painting Knowledge, Color Trends & Visual Art Movements";
 export const SITE_DESCRIPTION =
-  "Independent studio journal covering 100% cotton watercolor papers, Color Index pigment swatches, archival 2:3 framing guides, and warm earth-tone print collections.";
+  "Independent art and painting journal exploring trending color palettes, painting styles, art history, pigment theory, and contemporary visual movements.";
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://ochrepaper.com"
 ).replace(/\/+$/, "");
@@ -10,7 +10,7 @@ export const SITE_LOCALE = "en_US";
 export const SITE_EMAIL = "studio@ochrepaper.com";
 
 export const AFFILIATE_DISCLOSURE_SHORT =
-  "OchrePaper is reader-supported. Some links to art retailers, Etsy, and Zazzle are affiliate or studio partner links—if you purchase through them, we may earn a small commission at no extra cost to you.";
+  "OchrePaper is an independent art and painting blog. We do not sell products directly; some outbound links to art galleries, books, or creative marketplaces are partner links that may earn a small referral commission at no cost to you.";
 
 export type SiloSlug = "supplies" | "swatches" | "wall-art-guides" | "shop";
 
@@ -29,45 +29,45 @@ export const SILOS: Record<SiloSlug, SiloDefinition> = {
   supplies: {
     slug: "supplies",
     path: "/supplies",
-    label: "Studio Supplies",
-    shortLabel: "Supplies",
-    eyebrow: "Archival Materials",
-    title: "Fine-Art Paper & Studio Supply Comparisons",
+    label: "Painting Techniques",
+    shortLabel: "Techniques",
+    eyebrow: "Mediums & Craft",
+    title: "Painting Techniques, Papers & Studio Craft",
     description:
-      "Hands-on testing notes on 100% cotton mould-made papers, archival gouache formulations, sizing behavior, and studio longevity.",
+      "Editorial deep dives on watercolor and gouache methods, cotton paper behavior, brushwork, layering, and timeless studio craft.",
     accent: "#8E5F20",
   },
   swatches: {
     slug: "swatches",
     path: "/swatches",
-    label: "Pigment Swatches",
-    shortLabel: "Swatches",
-    eyebrow: "Color Index Archive",
-    title: "Mineral & Earth Pigment Swatches",
+    label: "Color Trends",
+    shortLabel: "Color Trends",
+    eyebrow: "Palettes & Color Theory",
+    title: "Trending Color Palettes & Pigment Theory",
     description:
-      "Verified Color Index swatches across PY43, PBr7, and PR101 earth oxides with brand comparisons, granulation behavior, mixing charts, and hex references.",
+      "Seasonal color trends, Color Index earth-pigment studies (PY43, PBr7, PR101), undertone harmonies, mixing notes, and hex references.",
     accent: "#A44A3F",
   },
   "wall-art-guides": {
     slug: "wall-art-guides",
     path: "/wall-art-guides",
-    label: "Wall-Art Guides",
-    shortLabel: "Framing",
-    eyebrow: "Conservation & Scale",
-    title: "2:3 Print Sizing & Archival Framing Guides",
+    label: "Art & Spaces",
+    shortLabel: "Art & Spaces",
+    eyebrow: "Curation & Framing",
+    title: "Curating Artworks & Visual Composition",
     description:
-      "Practical framing guides for US, UK, CA, and AU rooms covering exact 2:3 imperial-to-metric dimensions, mat borders, UV glazing, and hanging heights.",
+      "How museums and collectors pair paintings with light, proportions, negative space, archival matting, and interior palettes.",
     accent: "#6E5846",
   },
   shop: {
     slug: "shop",
     path: "/shop",
-    label: "2:3 Print Shop",
-    shortLabel: "Shop",
-    eyebrow: "Curated Collections",
-    title: "Vertical 2:3 Studio Print Collections",
+    label: "Art Movements",
+    shortLabel: "Movements",
+    eyebrow: "Styles & Curated Picks",
+    title: "Art Movements, Aesthetics & External References",
     description:
-      "Earth-toned botanical and mineral wash prints composed in vertical 2:3 proportions for effortless archival framing via Etsy and Zazzle.",
+      "Essays exploring botanical illustration, minimalism, earth-tone abstraction, and historical painting movements—with curated links for further study.",
     accent: "#C68B3C",
   },
 };

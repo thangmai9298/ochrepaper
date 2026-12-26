@@ -35,12 +35,12 @@ export default function HomePage() {
     <>
       <JsonLd data={buildWebsiteJsonLd()} />
 
-      {/* 1. The Studio Feed — Horizontal 3-column strip with square 0px thumbs */}
+      {/* 1. Art & Color Feed — Horizontal 3-column strip with square 0px thumbs */}
       <section className="mx-auto max-w-[1200px] px-5 pb-10 pt-2">
         <div className="flex items-center justify-between border-t border-faint-line py-2.5">
           <div className="flex flex-wrap items-baseline gap-3">
             <h1 className="font-broadsheet text-[13px] font-medium tracking-[0.06em] text-ink">
-              The Studio Feed
+              Art &amp; Color Feed
             </h1>
             <span className="type-label text-graphite">
               Refreshed Dec 2026
@@ -155,9 +155,9 @@ export default function HomePage() {
       {/* 4. Article Card Grid (3-Column, 0px thumbs directly on #f0efef) */}
       <section className="mx-auto max-w-[1200px] px-5 pb-12">
         <div className="mb-6 flex items-baseline justify-between">
-          <h2 className="type-heading text-ink">Archive &amp; Editions</h2>
+          <h2 className="type-heading text-ink">Journal &amp; Essays</h2>
           <span className="type-label text-graphite">
-            {articles.length} studio guides
+            {articles.length} art essays
           </span>
         </div>
 

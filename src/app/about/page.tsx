@@ -3,9 +3,9 @@ import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "About the Studio",
+  title: "About the Journal",
   description:
-    "How OchrePaper tests 100% cotton watercolor papers, swatches Color Index mineral pigments, and curates archival 2:3 wall-art prints for US, UK, CA, and AU homes.",
+    "OchrePaper is an independent art and painting knowledge blog covering trending color palettes, painting movements, art history, and pigment theory.",
   path: "/about",
 });
 
@@ -20,34 +20,31 @@ export default function AboutPage() {
       </h1>
       <div className="studio-prose prose prose-stone mt-8">
         <p>
-          <strong>{SITE_NAME}</strong> is an independent fine-art studio journal
-          built for watercolor painters, printmakers, and collectors furnishing
-          calm, tactile spaces across the United States, United Kingdom, Canada,
-          and Australia.
+          <strong>{SITE_NAME}</strong> is an independent painting and visual-art
+          knowledge blog. We publish essays on seasonal color trends, art
+          movements, historical painting styles, pigment theory, and studio
+          craft—we do <strong>not</strong> sell products directly on this site.
         </p>
-        <h2>How We Evaluate Materials</h2>
+        <h2>What We Research &amp; Publish</h2>
         <p>
-          Every paper and pigment note follows verifiable manufacturer
-          standards: ISO 9706 permanence for mould-made cotton rag sheets, ASTM
-          lightfastness ratings, and official Color Index pigment codes such as{" "}
-          <code>PY43</code> (Yellow Ochre), <code>PBr7</code> (Burnt Sienna), and{" "}
-          <code>PR101</code> (synthetic Red Iron Oxide).
+          Our articles translate exhibition trends, museum collections, and
+          technical craft standards into readable reference guides: Color Index
+          pigment codes such as <code>PY43</code> (Yellow Ochre),{" "}
+          <code>PBr7</code> (Burnt Sienna), and <code>PR101</code> (Red Iron
+          Oxide), ISO 9706 paper permanence, and contemporary color forecasting.
         </p>
-        <h2>Why Vertical 2:3 Proportions</h2>
+        <h2>Curated External Links</h2>
         <p>
-          Across both North American imperial frames (<code>8×12</code>,{" "}
-          <code>12×18</code>, <code>16×24</code>, <code>24×36 in</code>) and
-          metric European/Australian poster frames (<code>20×30</code> through{" "}
-          <code>60×90 cm</code>), the 2:3 ratio eliminates awkward edge cropping
-          and keeps diptych spacing predictable.
+          When readers want to explore artworks, prints, or reference editions
+          mentioned in an essay, we point outward to trusted external galleries
+          and creative marketplaces with clear attribution.
         </p>
         <h2>Contact</h2>
         <p>
-          Editorial corrections, pigment swatch submissions, or print sizing
-          questions can be sent to{" "}
+          Editorial notes, exhibition tips, or corrections can be sent to{" "}
           <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>. Read our full{" "}
           <Link href="/affiliate-disclosure">affiliate disclosure</Link> for how
-          our independent publishing is funded.
+          our independent publishing is supported.
         </p>
       </div>
     </div>
