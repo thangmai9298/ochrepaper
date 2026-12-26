@@ -1,5 +1,6 @@
 import { SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "Affiliate Disclosure",
@@ -11,6 +12,14 @@ export const metadata = buildMetadata({
 export default function AffiliateDisclosurePage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/affiliate-disclosure",
+          title: "Affiliate & Partner Disclosure",
+          description:
+            "Full FTC affiliate and studio partner disclosure explaining how OchrePaper uses rel=sponsored links for external art references, Etsy, and Zazzle.",
+        })}
+      />
       <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ochre-dark">
         FTC Transparency Notice
       </p>
@@ -22,7 +31,7 @@ export default function AffiliateDisclosurePage() {
           In accordance with the Federal Trade Commission (FTC) guidelines
           concerning endorsements and testimonials, {SITE_NAME} discloses that
           certain outbound links on this website are affiliate links or links to
-          our print collections on Etsy and Zazzle.
+          external collections and references on Etsy and Zazzle.
         </p>
         <h2>How Commissions Work</h2>
         <p>

@@ -177,6 +177,18 @@ body {
   font-style: normal;
 }
 
+.studio-prose code::before,
+.studio-prose code::after {
+  content: none;
+}
+
+.studio-prose code {
+  background-color: var(--color-page-mist);
+  padding: 0.1rem 0.35rem;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
 .studio-prose table {
   display: block;
   width: 100%;
@@ -186,6 +198,12 @@ body {
   border: 1px solid var(--color-faint-line);
   border-radius: 0;
   font-size: 14px;
+}
+
+@media (min-width: 640px) {
+  .studio-prose table {
+    display: table;
+  }
 }
 
 .studio-prose thead th {

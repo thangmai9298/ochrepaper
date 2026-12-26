@@ -101,11 +101,19 @@ export function FloatingBottomNav({ entries }: FloatingBottomNavProps) {
       {/* Floating Bottom Pill Nav Bar — Signature 75px pill, ZERO shadow */}
       <nav
         aria-label="Floating studio navigation"
-        className="fixed bottom-4 left-1/2 z-40 flex max-w-[95vw] -translate-x-1/2 items-center gap-0.5 rounded-[75px] border border-faint-line bg-card-white p-1.5"
+        className="fixed bottom-4 left-1/2 z-40 flex max-w-[96vw] -translate-x-1/2 items-center gap-0.5 rounded-[75px] border border-faint-line bg-card-white p-1 sm:p-1.5"
       >
-        <div className="flex items-center overflow-x-auto">
+        <div className="flex items-center">
           {SILO_LIST.map((silo, idx) => {
             const active = pathname === silo.path || pathname.startsWith(`${silo.path}/`);
+            const mobileLabel =
+              silo.slug === "supplies"
+                ? "Craft"
+                : silo.slug === "swatches"
+                ? "Color"
+                : silo.slug === "wall-art-guides"
+                ? "Critique"
+                : "Styles";
             return (
               <span key={silo.slug} className="inline-flex items-center">
                 {idx > 0 && (
@@ -118,13 +126,14 @@ export function FloatingBottomNav({ entries }: FloatingBottomNavProps) {
                 )}
                 <Link
                   href={silo.path}
-                  className={`whitespace-nowrap rounded-[75px] px-2.5 py-2 text-[13px] tracking-[0.33px] transition sm:px-3.5 ${
+                  className={`whitespace-nowrap rounded-[75px] px-2.5 py-2 text-[12px] tracking-[0.2px] transition sm:px-3.5 sm:text-[13px] sm:tracking-[0.33px] ${
                     active
                       ? "font-medium text-deep-iris"
                       : "text-ink hover:text-deep-iris"
                   }`}
                 >
-                  {silo.shortLabel}
+                  <span className="sm:hidden">{mobileLabel}</span>
+                  <span className="hidden sm:inline">{silo.shortLabel}</span>
                 </Link>
               </span>
             );
@@ -135,10 +144,10 @@ export function FloatingBottomNav({ entries }: FloatingBottomNavProps) {
         <button
           type="button"
           onClick={() => setSearchOpen(true)}
-          className="ml-1 inline-flex shrink-0 items-center gap-1.5 rounded-[75px] bg-signal-violet px-4 py-2 text-[13px] font-normal tracking-[0.33px] text-card-white transition hover:bg-deep-iris sm:px-5"
+          className="ml-0.5 inline-flex shrink-0 items-center gap-1.5 rounded-[75px] bg-signal-violet px-3 py-2 text-[12px] font-normal tracking-[0.2px] text-card-white transition hover:bg-deep-iris sm:ml-1 sm:px-5 sm:text-[13px] sm:tracking-[0.33px]"
         >
           <Search className="h-3.5 w-3.5" strokeWidth={2} aria-hidden="true" />
-          <span>Search</span>
+          <span className="sr-only sm:not-sr-only">Search</span>
         </button>
       </nav>
     </>

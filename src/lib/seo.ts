@@ -159,49 +159,34 @@ export function buildFaqJsonLd(
   };
 }
 
-export function buildProductReviewJsonLd(article: ArticleFrontmatterLike) {
-  const meta = article.productMeta;
-  if (!meta) return null;
-
-  const pageUrl = absoluteUrl(article.urlPath);
-
+export function buildWebPageJsonLd(input: {
+  path: string;
+  title: string;
+  description: string;
+  type?: "WebPage" | "AboutPage";
+}) {
+  const url = absoluteUrl(input.path);
   return {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: meta.name,
-    description: article.description,
-    image: [absoluteUrl(article.featuredImage)],
-    brand: {
-      "@type": "Brand",
-      name: meta.brand,
-    },
-    ...(meta.sku ? { sku: meta.sku } : {}),
-    review: {
-      "@type": "Review",
-      author: {
-        "@type": "Organization",
-        name: `${SITE_NAME} Studio Editorial`,
+    "@graph": [
+      {
+        "@type": input.type ?? "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: input.title,
+        description: input.description,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        inLanguage: "en-US",
       },
-      datePublished: article.publishedAt,
-      reviewBody: article.description,
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: meta.ratingValue,
-        bestRating: meta.bestRating ?? 5,
-        worstRating: 1,
-      },
-    },
-    ...(meta.price
-      ? {
-          offers: {
-            "@type": "Offer",
-            price: meta.price,
-            priceCurrency: meta.priceCurrency ?? "USD",
-            availability:
-              meta.availability ?? "https://schema.org/InStock",
-            url: meta.url ?? pageUrl,
-          },
-        }
-      : {}),
+      buildBreadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: input.title, path: input.path },
+      ]),
+    ],
   };
+}
+
+export function buildProductReviewJsonLd(_article: ArticleFrontmatterLike) {
+  // OchrePaper is a pure visual-art, painting, and color-theory blog (no on-site storefront or product sales).
+  return null;
 }
