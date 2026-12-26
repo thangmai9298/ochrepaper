@@ -1,5 +1,5 @@
 import { ExternalLink } from "lucide-react";
-import { AFFILIATE_REL, buildUtmUrl } from "@/lib/site";
+import { AFFILIATE_REL, buildUtmUrl, withBasePath } from "@/lib/site";
 import { PaletteStrip } from "./PaletteStrip";
 
 interface EtsyZazzleProductCardProps {
@@ -56,7 +56,7 @@ export function EtsyZazzleProductCard({
         <div className="mx-auto w-full max-w-[180px] bg-page-mist">
           {image ? (
             <img
-              src={image}
+              src={withBasePath(image)}
               alt={title}
               width={800}
               height={1200}
@@ -147,7 +147,7 @@ export function EtsyZazzleProductCard({
             </div>
             <p className="type-label text-graphite">
               External references only—we do not sell directly on this blog.{" "}
-              <a href="/affiliate-disclosure" className="text-deep-iris underline">
+              <a href={withBasePath("/affiliate-disclosure")} className="text-deep-iris underline">
                 Partner disclosure
               </a>
               .

@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Check, Copy } from "lucide-react";
 import type { RadarItem, RadarSource } from "@/lib/radar";
+import { withBasePath } from "@/lib/site";
 
 const SOURCE_TABS: { key: "all" | RadarSource; label: string }[] = [
   { key: "all", label: "All Sources" },
@@ -162,7 +163,7 @@ export function RadarFeed({ items }: { items: RadarItem[] }) {
                   className="mt-4 block overflow-hidden border border-faint-line bg-page-mist"
                 >
                   <img
-                    src={item.imageUrl}
+                    src={withBasePath(item.imageUrl)}
                     alt={item.title}
                     loading="lazy"
                     className="aspect-[16/9] w-full object-cover transition duration-300 hover:opacity-90"

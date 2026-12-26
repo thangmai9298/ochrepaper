@@ -7,6 +7,7 @@ import {
   SILOS,
   buildUtmUrl,
   formatDisplayDate,
+  withBasePath,
 } from "@/lib/site";
 import {
   buildArticleJsonLd,
@@ -172,7 +173,7 @@ export function ArticleLayout({
           <figure className="mx-auto w-full max-w-[280px]">
             <div className="bg-card-white p-0">
               <img
-                src={frontmatter.featuredImage}
+                src={withBasePath(frontmatter.featuredImage)}
                 alt={frontmatter.featuredImageAlt || frontmatter.title}
                 width={800}
                 height={1200}

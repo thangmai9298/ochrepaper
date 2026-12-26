@@ -6,6 +6,7 @@ import {
   SITE_TAGLINE,
   SILOS,
   formatDisplayDate,
+  withBasePath,
 } from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -64,7 +65,7 @@ export default function HomePage() {
             >
               <div className="h-[72px] w-[72px] shrink-0 overflow-hidden bg-card-white">
                 <img
-                  src={item.frontmatter.featuredImage}
+                  src={withBasePath(item.frontmatter.featuredImage)}
                   alt={item.frontmatter.featuredImageAlt || item.frontmatter.title}
                   width={72}
                   height={72}
@@ -100,7 +101,7 @@ export default function HomePage() {
             >
               <div className="w-full max-w-[270px] overflow-hidden bg-card-white transition duration-300 group-hover:scale-[1.02]">
                 <img
-                  src={item.frontmatter.featuredImage}
+                  src={withBasePath(item.frontmatter.featuredImage)}
                   alt={item.frontmatter.featuredImageAlt || item.frontmatter.title}
                   width={800}
                   height={1200}

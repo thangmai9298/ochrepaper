@@ -5,6 +5,13 @@ export const SITE_DESCRIPTION =
 export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL || "https://ochrepaper.com"
 ).replace(/\/+$/, "");
+export const BASE_PATH = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/+$/, "");
+
+export function withBasePath(src: string): string {
+  if (!src || !BASE_PATH || !src.startsWith("/")) return src;
+  if (src.startsWith(`${BASE_PATH}/`)) return src;
+  return `${BASE_PATH}${src}`;
+}
 
 export const SITE_LOCALE = "en_US";
 export const SITE_EMAIL = "studio@ochrepaper.com";
