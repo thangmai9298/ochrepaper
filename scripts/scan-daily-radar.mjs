@@ -299,7 +299,7 @@ function normalizeUrl(raw) {
   try {
     const u = new URL(raw);
     u.hash = "";
-    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"].forEach((p) =>
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "adt_ei"].forEach((p) =>
       u.searchParams.delete(p)
     );
     return u.toString();

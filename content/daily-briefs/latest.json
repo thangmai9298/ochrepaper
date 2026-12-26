@@ -2,7 +2,7 @@
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
   "date": "2026-12-26",
-  "scannedAt": "2026-12-26T11:33:22+07:00",
+  "scannedAt": "2026-12-26T11:38:20+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -47,7 +47,7 @@
     {
       "id": "press-1db2f14334a7",
       "title": "Artist Turns Personal Memories Into Paintings Exploring the Spiritual and Physical Worlds [Interview]",
-      "url": "https://mymodernmet.com/natalie-galindo-expressive-paintings-interview/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+      "url": "https://mymodernmet.com/natalie-galindo-expressive-paintings-interview/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-24T15:45:00.000Z",
@@ -75,7 +75,7 @@
     {
       "id": "press-23523d719732",
       "title": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing",
-      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-24T20:15:50.000Z",
@@ -438,7 +438,7 @@
     {
       "id": "press-e4d75e1aaa23",
       "title": "Architect Imagines a Floating Island With 39 Trees on Florence’s Arno River",
-      "url": "https://mymodernmet.com/florence-floating-island-angelo-renna/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+      "url": "https://mymodernmet.com/florence-floating-island-angelo-renna/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-25T20:15:29.000Z",
@@ -466,7 +466,7 @@
     {
       "id": "press-1f598b780a73",
       "title": "Elephant Rescue Center in Thailand Provides a Caring Home To Injured and Senior Animals",
-      "url": "https://mymodernmet.com/elephant-nature-park/?adt_ei=%7B%7B+subscriber.email_address+%7D%7D",
+      "url": "https://mymodernmet.com/elephant-nature-park/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-25T17:35:14.000Z",
@@ -660,32 +660,32 @@
       "summary": "Meet the men behind Podziemski’s breakout Warriors season"
     },
     {
-      "id": "gtrends-us-3e67a6ca2cfa",
-      "title": "are the rams eliminated from the playoffs — The Rams and Commanders face elimination this weekend",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rams-and-commanders-fact-elimination-this-weekend",
+      "id": "gtrends-us-992ddb6ca5e4",
+      "title": "saturday nfl games — CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
+      "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:10:00.000Z",
+      "publishedAt": "2026-12-26T04:20:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "2000+ searches (US)",
+        "metric": "1000+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "2000+"
+        "approxTraffic": "1000+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"are the rams eliminated from the playoffs The Rams and Commanders face…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"saturday nfl games CFP First Round Scores 10 Million Average Viewers ac…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "rams",
-        "eliminated",
-        "playoffs"
+        "saturday",
+        "games",
+        "first"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXZ6DUSBwviU-_kXJ_LKfV8Z_rqtH_QCRgT9Rv4V8vb1r1FsC_pTOczaFjbvo",
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdF6BI9dB6_PX9IVofQpLIVc31nIabcGuOEv9i7J3U4D_He7-ntog3w4AfXMA",
       "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "The Rams and Commanders face elimination this weekend"
+      "summary": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports"
     }
   ]
 }
