@@ -50,7 +50,7 @@ export default function ShopIndexPage() {
                           {item.attributes.framingRatio}
                         </span>
                         <span className="font-mono text-[12px] font-medium text-ink">
-                          From ${item.priceUsd.toFixed(0)} USD
+                          {item.attributes.format.includes("PDF") ? "Printable PDF" : "300 DPI Digital"}
                         </span>
                       </div>
                       <h3 className="mt-3 font-broadsheet text-[19px] leading-snug tracking-[0.04em] text-ink">
