@@ -1,6 +1,6 @@
 {
   "site": "OchrePaper",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "policy": "All production article plates are sourced from CC0 1.0 Public Domain museum open-access archives (Cleveland Museum of Art & Art Institute of Chicago).",
   "assets": [
     {
@@ -123,6 +123,20 @@
       "attribution": "Sanford Robinson Gifford (American, 1823–1880) (1859) · Cleveland Museum of Art",
       "license": "CC0 1.0 Public Domain",
       "sourceUrl": "https://clevelandart.org/art/1971.116.d",
+      "status": "active"
+    },
+    {
+      "file": "public/images/radar/a-prism-like-pavilion-by-poh-sin-studio-bathes-visitors-in-col.jpg",
+      "source": "Colossal",
+      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+      "attribution": "Editorial reference image via Colossal (https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/)",
+      "license": "Third-Party Editorial Reference — Review Before Commercial Ad Scaling",
+      "licenseStatus": "editorial-reference-review",
+      "sourceUrl": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "sourceArticleUrl": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "sourceImageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+      "sourcePublisher": "Colossal",
+      "downloadedAt": "2026-12-28",
       "status": "active"
     }
   ],
