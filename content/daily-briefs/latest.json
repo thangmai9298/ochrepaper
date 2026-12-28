@@ -1,8 +1,8 @@
 {
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
-  "date": "2026-12-27",
-  "scannedAt": "2026-12-27T13:56:50+07:00",
+  "date": "2026-12-28",
+  "scannedAt": "2026-12-28T14:53:04+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -34,7 +34,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 24,
+      "fetched": 25,
       "errors": []
     },
     "google-trends": {
@@ -44,90 +44,6 @@
     }
   },
   "items": [
-    {
-      "id": "press-c132b92bf5a1",
-      "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
-      "url": "https://mymodernmet.com/ramona-russu-gold-leaf-portrait-paintings/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-26T13:50:45.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded W…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "uses",
-        "24-karat",
-        "gold"
-      ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/ramona-russu-gold-leaf-paintings-4.jpeg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-dar…"
-    },
-    {
-      "id": "press-b035c65ad21c",
-      "title": "2027 could be the year digital artists take back control",
-      "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
-      "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-26T14:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Creative Bloq · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"2027 could be the year digital artists take back control Forget chasing…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "digital art",
-        "editorial",
-        "2027",
-        "could",
-        "year"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/RL8FHoQC9opcV65rYfgCU3-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Forget chasing the latest tech. I think the future of digital art is about experimentation, happy accidents and making things your own."
-    },
-    {
-      "id": "press-51dcd11f093c",
-      "title": "Just unboxed a new 3D printer? These accessories will save you lots of failed prints",
-      "url": "https://www.creativebloq.com/deals/just-unboxed-a-new-3d-printer-these-accessories-will-save-you-lots-of-failed-prints",
-      "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-26T09:46:57.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Creative Bloq · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Just unboxed a new 3D printer? These accessories will save you lots of…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "prints",
-        "editorial",
-        "unboxed",
-        "printer",
-        "these"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/zZXQ9mPan3gEx43xnMT9iD-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "You'll get better results from day one."
-    },
     {
       "id": "press-16e7807b38a3",
       "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
@@ -157,12 +73,12 @@
       "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
     },
     {
-      "id": "press-23523d719732",
-      "title": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing",
-      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/",
+      "id": "press-c132b92bf5a1",
+      "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
+      "url": "https://mymodernmet.com/ramona-russu-gold-leaf-portrait-paintings/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-24T20:15:50.000Z",
+      "publishedAt": "2026-12-26T13:50:45.000Z",
       "hotScore": 95,
       "engagement": {
         "metric": "My Modern Met · Image ready",
@@ -172,17 +88,45 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Dazzling Installation of Light and Shadow Reveals the History Behind Ea…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded W…\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "artist",
         "editorial",
-        "dazzling",
-        "installation",
-        "light"
+        "uses",
+        "24-karat",
+        "gold"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/11/archana-hande-weaving-light-lyon-biennale-2026-8.jpg",
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/ramona-russu-gold-leaf-paintings-4.jpeg",
       "imageSourceDomain": "mymodernmet.com",
-      "summary": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing At the 18th Lyon Biennale, Indian artist Archana Hande examines the history of textile production through Weaving Light, 2009–2023–2…"
+      "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-dar…"
+    },
+    {
+      "id": "press-b035c65ad21c",
+      "title": "2027 could be the year digital artists take back control",
+      "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-26T14:00:00.000Z",
+      "hotScore": 95,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"2027 could be the year digital artists take back control Forget chasing…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "digital art",
+        "editorial",
+        "2027",
+        "could",
+        "year"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/RL8FHoQC9opcV65rYfgCU3-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Forget chasing the latest tech. I think the future of digital art is about experimentation, happy accidents and making things your own."
     },
     {
       "id": "press-dd29c5b217fa",
@@ -269,13 +213,69 @@
       "summary": "Andrew McKay Andrew McKay’s Website Andrew McKay on Instagram"
     },
     {
+      "id": "press-23523d719732",
+      "title": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing",
+      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-24T20:15:50.000Z",
+      "hotScore": 92,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Dazzling Installation of Light and Shadow Reveals the History Behind Ea…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "dazzling",
+        "installation",
+        "light"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/11/archana-hande-weaving-light-lyon-biennale-2026-8.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing At the 18th Lyon Biennale, Indian artist Archana Hande examines the history of textile production through Weaving Light, 2009–2023–2…"
+    },
+    {
+      "id": "press-7d61fd5d2c33",
+      "title": "“A Box of Surprises” by Artist Alic Brock",
+      "url": "https://www.booooooom.com/2026/12/17/a-box-of-surprises-by-artist-alic-brock/",
+      "source": "direct-rss",
+      "sourceLabel": "Booooooom",
+      "publishedAt": "2026-12-17T13:00:25.000Z",
+      "hotScore": 89,
+      "engagement": {
+        "metric": "Booooooom · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"“A Box of Surprises” by Artist Alic Brock Alic Brock Alic Brock’s Websi…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "surprises",
+        "alic",
+        "brock"
+      ],
+      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Brock1.jpg",
+      "imageSourceDomain": "cdn.booooooom.com",
+      "summary": "Alic Brock Alic Brock’s Website Alic Brock on Instagram"
+    },
+    {
       "id": "reddit-idx-06f4b932c1da",
       "title": "Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough Institute of Modern Art.",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3VaUk9DQllnTG9rNUo3TmFUYkZDWE81MVpQVm9XV1ZsamxiRlNQU0lrUDROTzVhNW94LTFER2Y4ZzBUUlRmN0dTSG9NanJheVRja3p2N19YZVRxak54VDh3S3BkZ0dvM1A0RVlhWFVEcWprcnhCQjRJT0JTYnMzbU9fV0kzNTlpNFppMEZnUG5SMDFQb1BHZU9RVmprSEZ0SGd1Mw?oc=5",
       "source": "reddit",
       "sourceLabel": "r/ArtHistory",
       "publishedAt": "2026-12-24T14:35:55.000Z",
-      "hotScore": 88,
+      "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/ArtHistory",
         "upvotes": null,
@@ -291,62 +291,6 @@
         "divided",
         "self",
         "1979"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-2656a3e4c0b6",
-      "title": "Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700, enconchado (mother-of-pearl inlay on panel), Metropolitan Museum of Art",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFpEYXJpbnRxU3NVcGJHX1NuQXMtcW9hZTdJTS03b0dYZ09TZWg5cFVCbHJZa3BaZ0dwVVhxMTFZVkE2SnZZY3BiYl80NzAzUFhRTzM1bGhMc2E5VjVTYUVYZlVtbHZVclAtU0tmZWRPZ091OUhxWGw3TGlKNEZRbEhaUVNIVzlnYnBaYTRleUROcUxJUHVERGtYTDlyekFKVVE?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-25T21:43:58.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700,…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "museum",
-        "arthistory",
-        "attributed",
-        "miguel",
-        "gonzalez"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-521fafbbbcc4",
-      "title": "Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National Gallery of Art, Washington, D.C.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUhMd0lnd0tTY3ZONzB2TUVKZjdGUEhFMzBYRzV1N2g0ZHdLcGlJSnlZZWIzLV9oRWN5bU1BNjJFT2tDX1VPaGc4ajE2N09yZFcwVlFrZ3FqZkZLbHl0Z21zVHBfZkx3Tlh4QnZicWpGYTVoSjZ3UzV1a0hsM1R5RkNNNlhPTHJla3dzSko2d0MxcjAxWWVocmlKVnJNZFMtcmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-21T02:01:31.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National G…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "gallery",
-        "arthistory",
-        "andrew",
-        "wyeth",
-        "wind"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -381,13 +325,124 @@
       "summary": null
     },
     {
+      "id": "reddit-idx-521fafbbbcc4",
+      "title": "Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National Gallery of Art, Washington, D.C.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUhMd0lnd0tTY3ZONzB2TUVKZjdGUEhFMzBYRzV1N2g0ZHdLcGlJSnlZZWIzLV9oRWN5bU1BNjJFT2tDX1VPaGc4ajE2N09yZFcwVlFrZ3FqZkZLbHl0Z21zVHBfZkx3Tlh4QnZicWpGYTVoSjZ3UzV1a0hsM1R5RkNNNlhPTHJla3dzSko2d0MxcjAxWWVocmlKVnJNZFMtcmc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-21T02:01:31.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National G…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "gallery",
+        "arthistory",
+        "andrew",
+        "wyeth",
+        "wind"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-509cfd3bffea",
+      "title": "The Garden of Earthly Delights: A Deconstruction",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVdNZ2dBWXljQnBNbUtPM3k4NFFvOGdyWGJzaWhGU0VUTkt3RjRXNHByQVNuVlk1SzZuYWlQODVXRkZzLVIxOGZ4X0J3cXc2SUJ1akNDYzRsZEJneGozNHZNWDBKeld1Ymg1cDlnMzhFSFFuVDRvb0FyS3F5dGlOeVZfLXY3RW1YanVMTlVyUXhaX1YwaFpOLVpoZFBXTkFDVnBr?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-27T16:16:53.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"The Garden of Earthly Delights: A Deconstruction\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "arthistory",
+        "garden",
+        "earthly",
+        "delights",
+        "deconstruction"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-7bd034482105",
+      "title": "Paul Cézanne - The Lion and the Basin at Jas de Bouffan (1866)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTV9EcXRfSGtRSUZkTkpBUDE1OUNHQkhjaGF5dlctTWl6Tl9mdjlDZUEzcFV4MUx5QjBKa3FVMm00VFAxdTc0alMzVnE5ZjVsN093THRiR2pFT3ZuWVFmV0x5SWJQZnNOd01pOFZ5eXJRU1FuOGU2d0xlMzRIbm56aU1jTWE3c2c5a21vd1JtOFNrRXpvbXN4d2JsLXozN1lGN1FTVXBDOA?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-27T20:15:49.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Paul Cézanne - The Lion and the Basin at Jas de Bouffan (1866)\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "arthistory",
+        "paul",
+        "zanne",
+        "lion",
+        "basin"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-be0ed92bc228",
+      "title": "Mystery shopper in a restaurant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWU5d2hGdHZIVEY5Mzg5UVlDMU1HMkR6clNOSzlNVkR3Q05hUHpQenlvSTdWcWVsY29NbWZlWHVNYzM4RHdUNHU1Q2paUFVpNlhMSkRmYlBiR1p2cEg3Wmp2TEd6MVFnR3hvd0tIRE4ydUpyRnV2d3Y5ZlBUbVlrR3Fzc2NkNXFMNzhkSzNpVVo?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-27T22:28:19.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/Illustration",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Mystery shopper in a restaurant\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "illustration",
+        "mystery",
+        "shopper",
+        "restaurant"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "gnews-72a2692550cc",
       "title": "Pierre Soulages | Biography, Artwork, & Facts",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRmZUck5DT1JFZ3dITEpPYVhUSGxLNlkzeEJYOEJfcGZoXzlGSy1PUXJsYlk5N0N4TjREQzNPeUtaQk9HRVpWOUoyWldEd0JMaHpLN1EwdVNiZnlPV2trX1NR?oc=5",
       "source": "google-news",
       "sourceLabel": "Google News · Britannica",
       "publishedAt": "2026-12-20T08:00:00.000Z",
-      "hotScore": 83,
+      "hotScore": 80,
       "engagement": {
         "metric": "Google News · Britannica",
         "upvotes": null,
@@ -409,28 +464,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-53e13485148b",
-      "title": "[OC] When Jessie lets her hair down",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLURhZFpnd09PVXdwZGZfZjZrTHJ5QnNkdUdONW5pSm9TZDBjc3FucjVNMTBadVplMGl0aHdET3BFR0Zjb2dNRFNXelR1M0J1ME5hbXJpZ0tKaVdvM3Z4RDROX2h1ckJEb1BQY1MyX0JQcV9XNG9tNl9FSHJlTVgzNjhZRHc1X1BGS0pyajMzOFBlLU0?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-26T17:01:56.000Z",
-      "hotScore": 81,
+      "id": "gnews-8b989ee27f59",
+      "title": "Modern Art and Music: An Everlasting Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGbnFVSGowbjVLOC1lQnY1aWNXRmllT0tMMmg0dVlKRmR4aENObUhOYXlIdTBtdTFXN3VRdWQ2c01PN3diUFBYQXFta3pCUXMyZXNOejNyT3docVBQXy1n?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · TheCollector",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/Illustration",
+        "metric": "Google News · TheCollector",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"[OC] When Jessie lets her hair down\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Modern Art and Music: An Everlasting Exchange\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
       "keywords": [
-        "illustration",
-        "jessie",
-        "lets",
-        "hair",
-        "down"
+        "modern art",
+        "studio",
+        "modern",
+        "music",
+        "everlasting"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -493,34 +548,6 @@
       "summary": null
     },
     {
-      "id": "gnews-7c03e0b07f95",
-      "title": "The Best iPad for Drawing and Procreate, and Which Pencil to Buy",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQMk5RYkhhSWRZWnRPcVNpQ2JQaURtazExdW1hSFNPTS1WTFZMQXJESExJLUNVMU45WGE0aWYwM2tqMWJlbDY5OXBabGxlNEE1SlFjdGJIZGxKbUQtel9oVDZJYjloQnBLQTBFLVktVVdPUHJ6ZzJn?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · The Art Insider",
-      "publishedAt": "2026-12-13T08:00:00.000Z",
-      "hotScore": 80,
-      "engagement": {
-        "metric": "Google News · The Art Insider",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"The Best iPad for Drawing and Procreate, and Which Pencil to Buy\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
-      "keywords": [
-        "procreate",
-        "studio",
-        "ipad",
-        "drawing",
-        "pencil"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "reddit-idx-12196da6f19a",
       "title": "The Tortoise Trainer (1906) by Osman Hamdi Bey — Political Satire, Self-Critique, or Sufi Allegory?",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXdOeEt2czc4TzJKdXRuX1V0Z3ZiN253RDc5Y1FNX0xLSG1CV1RsZXhyaUpabFBoY3RiSUY4dTdfZ3RHSUszODctRUVONkZUc29wdGc2ODZ0UnFNVTJqWFROWU1oVDItYUhPUkZsWWhzTldDTEliYndCak4xRm5jWkRwRk8xazZYNHZYMzMwWVY3eXBrWmZJb19XLUthak0?oc=5",
@@ -549,40 +576,12 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-cd1e38c7bfec",
-      "title": "Notre-Dame’s New Windows Are a Divisive Departure",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0tPNDUwcUFJWVhNb1R2ZFVlOWlUdWtaNzVuMHVQcWNLQURud1pDNjhITXd4bmZuajJWN1FJRWlpUFVsNTRadU5BT0lMMjl6eDduMWhGVXlIQVA5djhUX2UtTkpoQ1lNcUlNRElrSjZLU0xRM1dMMlA1NXNqVHpqRUV1UUtUSVU2SElQa1RqeDlSaXVkOGVwa0h0eTBqbDNDank4?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-26T02:54:47.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Notre-Dame’s New Windows Are a Divisive Departure\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "arthistory",
-        "notre-dame",
-        "windows",
-        "divisive",
-        "departure"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-8987baa8ec05",
-      "title": "Some portraits from the last 5 ish months",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMTdYRUUzZTZkLXNPbHE0Slp2X1ptbDE2Q2gzX0t2VTZNUnVHb1dDYkdJOGJmRXpnWjZVRDcwczZuc1hIRDc5QkpjUWdLTkVCaUJ5UGpSZnVhcW9TZ2gxa3Z5R25iNnkyUlNicXY3VWI2OUF1Z2NHeEMtSjlHXzZBSHAzZjU4dkIzWlJHdWVKMTN4M3V6ei04cGs0TS1GUQ?oc=5",
+      "id": "reddit-idx-4b70acf3f386",
+      "title": "I painted a Nordic with a monster skull shield",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFFXbGdBeTJZN2FGbGJxb2lIVVVIRV9uT2VlTXVQRHV0RWJCYU9oNlB5M2cwcFZ4TXJsdjh2VGlLbHJRNEtsNl83Mk5lMnBtaEV1MHlnd2Q5WXZHcVd6dTdTeE4xLVoxMEFMR0cwX3llMHo5SXU4QXlFcFBvY1kxQkwxakNyUFMxWGd0bE03d2hNNWw4Mk0wWUdsREZ6R3dhdXFOMw?oc=5",
       "source": "reddit",
       "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-25T14:31:41.000Z",
+      "publishedAt": "2026-12-26T22:37:08.000Z",
       "hotScore": 78,
       "engagement": {
         "metric": "Trending thread · r/Illustration",
@@ -592,24 +591,25 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Some portraits from the last 5 ish months\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"I painted a Nordic with a monster skull shield\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "illustration",
-        "portraits",
-        "last",
-        "months"
+        "painted",
+        "nordic",
+        "monster",
+        "skull"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-426925b6d19b",
-      "title": "Sharing my fantasy art with a touch of nostalgia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOXZhRnp2NjFUVlFDcmVVcUJfa0k5UHI3MlN0NmlMLXZVbTBYRmVReWhSMkI2QnVra3hnQ0I3X3NnVXZCVmREM09PU3BBNHA3TVVvT0dNMEVPbExBUkdNdEF4aEVsTk9lMm9wejZLNlFTR3hOSlRkcDE2WXJWT0JwLVR1M2tZaS1ORDBGM2x2SHNHYXZVbFhLSTNGTkFOUHE3VnJVQnJxcw?oc=5",
+      "id": "reddit-idx-9fa937ef1a0d",
+      "title": "Floppy Cat",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKaEdyRy1TcXZSVWRjcUxvd3NUWkhaelpGV2k1MmtlTjhnX3FzcDNTR1g0NDhqbkdTMmR4dldxcUE0ZWZkUmVZTmlwOU1GSnAyM3d2SWFhQWpUeWNlUlg5QUx2Q2lnSEJhdzUwTkczdDhSaEww?oc=5",
       "source": "reddit",
       "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-24T19:35:49.000Z",
+      "publishedAt": "2026-12-26T15:15:01.000Z",
       "hotScore": 78,
       "engagement": {
         "metric": "Trending thread · r/Illustration",
@@ -619,25 +619,22 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Sharing my fantasy art with a touch of nostalgia\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Floppy Cat\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "illustration",
-        "sharing",
-        "fantasy",
-        "touch",
-        "nostalgia"
+        "floppy"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-us-2ee092e90dd8",
-      "title": "snl tonight host — Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
-      "url": "https://www.imdb.com/news/ni66168627/?ref_=nm_nwr_1",
+      "id": "gtrends-us-4e44c3e6bd6a",
+      "title": "msnbc — The 50-year-old law putting Trump’s immigration crackdown to the test",
+      "url": "https://www.ms.now/news/news-analysis/trump-immigration-crackdown-doj-ice-lawsuit",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-27T06:40:00.000Z",
+      "publishedAt": "2026-12-28T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -647,45 +644,45 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"snl tonight host Is SNL New Tonight? (December 26, 2026)? Host, Musical…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"msnbc The 50-year-old law putting Trump’s immigration crackdown to the…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "tonight",
-        "host",
-        "december"
+        "msnbc",
+        "50-year-old",
+        "putting"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWsKZGWo4GxeriYuV2FXABIpS6ID0mfunLVYLkq5q0SOVQN4E7eNXlbfTIdLk",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details"
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH63bO3-9aSNi2bYSImWHPodf_23mL0EqFvOSA40HQMRqvuCQZfXS6WI8Geb8",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "The 50-year-old law putting Trump’s immigration crackdown to the test"
     },
     {
-      "id": "gtrends-us-52e33c1a5b2b",
-      "title": "california lottery — Lottery ticket worth $25 million sold in California",
-      "url": "https://www.ktvu.com/news/25-million-lottery-ticket-california",
+      "id": "gtrends-us-a97f8ae63fbe",
+      "title": "san francisco weather — Dense fog advisory for Bay Area inland regions Sunday morning",
+      "url": "https://www.sacbee.com/news/weather-news/article318748710.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-27T06:40:00.000Z",
+      "publishedAt": "2026-12-28T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "100+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "100+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"california lottery Lottery ticket worth $25 million sold in California\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"san francisco weather Dense fog advisory for Bay Area inland regions Su…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "california",
-        "lottery",
-        "ticket"
+        "francisco",
+        "weather",
+        "dense"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaxhyJ4UonQVEf2vdwNRiJ-v0jL1-KMVbje2dRD4s00cSoD7HfNSIoofF2f2g",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "Lottery ticket worth $25 million sold in California"
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdYYp5Xe_hz7xfZzqWfGm-ICmG23jZWCP4os9EpnWtgE3sf8lBEiLqezngdv4",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "Dense fog advisory for Bay Area inland regions Sunday morning"
     }
   ]
 }
