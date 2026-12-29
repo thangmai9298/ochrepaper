@@ -1,8 +1,8 @@
 {
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
-  "date": "2026-12-28",
-  "scannedAt": "2026-12-28T14:53:04+07:00",
+  "date": "2026-12-29",
+  "scannedAt": "2026-12-29T14:58:19+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 21,
+    "nicheMatches": 20,
     "withImages": 10
   },
   "sources": {
@@ -34,7 +34,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 25,
+      "fetched": 24,
       "errors": []
     },
     "google-trends": {
@@ -45,32 +45,32 @@
   },
   "items": [
     {
-      "id": "press-16e7807b38a3",
-      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "id": "press-fa5daf64e641",
+      "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+      "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
       "source": "direct-rss",
-      "sourceLabel": "Colossal",
-      "publishedAt": "2026-12-21T20:00:00.000Z",
-      "hotScore": 95,
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-28T08:39:40.000Z",
+      "hotScore": 98,
       "engagement": {
-        "metric": "Colossal · Image ready",
+        "metric": "Creative Bloq · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"Got a new drawing tablet? These 9 accessories will make it even better…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
       "keywords": [
-        "studio",
-        "acrylic",
+        "paper",
         "editorial",
-        "prism-like",
-        "pavilion"
+        "drawing",
+        "tablet",
+        "these"
       ],
-      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
-      "imageSourceDomain": "thisiscolossal.com",
-      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9vMWKTUUBVNyuwsp8RjvCW-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Shortcut remotes, paper-feel nibs, stands and more for Wacom, Huion and XPPen tablets."
     },
     {
       "id": "press-c132b92bf5a1",
@@ -101,32 +101,32 @@
       "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-dar…"
     },
     {
-      "id": "press-b035c65ad21c",
-      "title": "2027 could be the year digital artists take back control",
-      "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
+      "id": "press-16e7807b38a3",
+      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
       "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-26T14:00:00.000Z",
-      "hotScore": 95,
+      "sourceLabel": "Colossal",
+      "publishedAt": "2026-12-21T20:00:00.000Z",
+      "hotScore": 92,
       "engagement": {
-        "metric": "Creative Bloq · Image ready",
+        "metric": "Colossal · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"2027 could be the year digital artists take back control Forget chasing…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
-        "digital art",
+        "studio",
+        "acrylic",
         "editorial",
-        "2027",
-        "could",
-        "year"
+        "prism-like",
+        "pavilion"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/RL8FHoQC9opcV65rYfgCU3-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Forget chasing the latest tech. I think the future of digital art is about experimentation, happy accidents and making things your own."
+      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+      "imageSourceDomain": "thisiscolossal.com",
+      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
     },
     {
       "id": "press-dd29c5b217fa",
@@ -135,7 +135,7 @@
       "source": "direct-rss",
       "sourceLabel": "Muddy Colors",
       "publishedAt": "2026-12-26T06:00:56.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "Muddy Colors · Image ready",
         "upvotes": null,
@@ -157,13 +157,69 @@
       "summary": "For the Holiday Season, I am curating a series of playlists from my Rediscovering Your Creative Self podcast that you can listen to. Each week, I will post a NEW PLAYLIST. This is the second in a series. The Rediscove…"
     },
     {
+      "id": "reddit-idx-e2a50001b3dc",
+      "title": "Built an archive of historic art exhibitions using open museum data — tracing which surviving paintings hung together in the same rooms",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ19uVVZ2NE9Ca2dEVHRKNHpZSnZla3U4c2xwTjhCSVdZSmQ3c0phblQ4NEoxbWN0S3FIaWVGTjl2ajU0UTcxMDh5S3NubS1RVlJ1Ull6TTZ5bUxOS0pqTmRuVERCSEd1OVd1UFJvU0dUY1NkNXF1TWV2Y0RIQ2s1V0c3OVV6cWJaQzB2bGhTcXg4RTBLVmF2ZEZXWGQ5VEE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-28T20:55:40.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Built an archive of historic art exhibitions using open museum data — t…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "museum",
+        "arthistory",
+        "built",
+        "archive",
+        "historic"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-f8ced6ef5f69",
+      "title": "Salman Toor's London exhibition companion",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmhfMzNBT3JMZEs0SkhDUU90cl9tbWdpenNEVENMcWJxQzFLQ0JvZW5aeWszdGE0WmZ6UFNBWXBlc1lBTTNWNHpzVnFqbC1hLW9pblFCZVNaUFhLRUF0MkJqRjdvMVpGbHM3ano1U3RyTzRfVzJQUVJpV2poVkU3dEtnbXNpYUt6cHJMQmd6QnM3YnhmMjJjbXR3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-28T11:51:23.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Salman Toor's London exhibition companion\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "exhibition",
+        "arthistory",
+        "salman",
+        "toor",
+        "london"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "press-79c3a4ec4b28",
       "title": "Systems Entwine in Raija Jokinen’s Poetic Flax Figures",
       "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
       "source": "direct-rss",
       "sourceLabel": "Colossal",
       "publishedAt": "2026-12-21T14:15:01.000Z",
-      "hotScore": 92,
+      "hotScore": 89,
       "engagement": {
         "metric": "Colossal · Image ready",
         "upvotes": null,
@@ -191,7 +247,7 @@
       "source": "direct-rss",
       "sourceLabel": "Booooooom",
       "publishedAt": "2026-12-21T13:00:17.000Z",
-      "hotScore": 92,
+      "hotScore": 89,
       "engagement": {
         "metric": "Booooooom · Image ready",
         "upvotes": null,
@@ -211,34 +267,6 @@
       "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Mckay1.jpg",
       "imageSourceDomain": "cdn.booooooom.com",
       "summary": "Andrew McKay Andrew McKay’s Website Andrew McKay on Instagram"
-    },
-    {
-      "id": "press-23523d719732",
-      "title": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing",
-      "url": "https://mymodernmet.com/archana-hande-weaving-light-lyon-biennale-2026/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-24T20:15:50.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Dazzling Installation of Light and Shadow Reveals the History Behind Ea…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "dazzling",
-        "installation",
-        "light"
-      ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/11/archana-hande-weaving-light-lyon-biennale-2026-8.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Dazzling Installation of Light and Shadow Reveals the History Behind Early Computing At the 18th Lyon Biennale, Indian artist Archana Hande examines the history of textile production through Weaving Light, 2009–2023–2…"
     },
     {
       "id": "press-7d61fd5d2c33",
@@ -269,12 +297,12 @@
       "summary": "Alic Brock Alic Brock’s Website Alic Brock on Instagram"
     },
     {
-      "id": "reddit-idx-06f4b932c1da",
-      "title": "Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough Institute of Modern Art.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3VaUk9DQllnTG9rNUo3TmFUYkZDWE81MVpQVm9XV1ZsamxiRlNQU0lrUDROTzVhNW94LTFER2Y4ZzBUUlRmN0dTSG9NanJheVRja3p2N19YZVRxak54VDh3S3BkZ0dvM1A0RVlhWFVEcWprcnhCQjRJT0JTYnMzbU9fV0kzNTlpNFppMEZnUG5SMDFQb1BHZU9RVmprSEZ0SGd1Mw?oc=5",
+      "id": "reddit-idx-2656a3e4c0b6",
+      "title": "Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700, enconchado (mother-of-pearl inlay on panel), Metropolitan Museum of Art",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFpEYXJpbnRxU3NVcGJHX1NuQXMtcW9hZTdJTS03b0dYZ09TZWg5cFVCbHJZa3BaZ0dwVVhxMTFZVkE2SnZZY3BiYl80NzAzUFhRTzM1bGhMc2E5VjVTYUVYZlVtbHZVclAtU0tmZWRPZ091OUhxWGw3TGlKNEZRbEhaUVNIVzlnYnBaYTRleUROcUxJUHVERGtYTDlyekFKVVE?oc=5",
       "source": "reddit",
       "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-24T14:35:55.000Z",
+      "publishedAt": "2026-12-25T21:43:58.000Z",
       "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/ArtHistory",
@@ -283,14 +311,14 @@
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"Divided Self (1979) by Jacqueline Morreau (1929-2016), Middlesbrough In…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700,…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "modern art",
+        "museum",
         "arthistory",
-        "divided",
-        "self",
-        "1979"
+        "attributed",
+        "miguel",
+        "gonzalez"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -325,40 +353,68 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-521fafbbbcc4",
-      "title": "Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National Gallery of Art, Washington, D.C.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSUhMd0lnd0tTY3ZONzB2TUVKZjdGUEhFMzBYRzV1N2g0ZHdLcGlJSnlZZWIzLV9oRWN5bU1BNjJFT2tDX1VPaGc4ajE2N09yZFcwVlFrZ3FqZkZLbHl0Z21zVHBfZkx3Tlh4QnZicWpGYTVoSjZ3UzV1a0hsM1R5RkNNNlhPTHJla3dzSko2d0MxcjAxWWVocmlKVnJNZFMtcmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-21T02:01:31.000Z",
-      "hotScore": 82,
+      "id": "gnews-30afbeecae5e",
+      "title": "12 Must-See Museum Exhibitions Opening in 2027",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MmJKU3pONDRFbkpDb3E5MDdiM0dzQjM0N0w1blpoRUNqbWZ3OXA4OFZxYVhYb0pnb0V2Q1prbFRMYVZDNGx6bVdZdXdIU2ZPbndKX2RlczhLXzlIajVFZkxFUFJJb1lZeno5NGtEcmE3NEJROW9CRXhTNTc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Galerie Magazine",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "hotScore": 83,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Google News · Galerie Magazine",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Andrew Wyeth, Wind from the Sea, 1947, Tempera on hardboard, National G…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "rewriteAngle": "Adapt \"12 Must-See Museum Exhibitions Opening in 2027\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "gallery",
-        "arthistory",
-        "andrew",
-        "wyeth",
-        "wind"
+        "museum",
+        "studio",
+        "must-see",
+        "exhibitions",
+        "opening"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-509cfd3bffea",
-      "title": "The Garden of Earthly Delights: A Deconstruction",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVdNZ2dBWXljQnBNbUtPM3k4NFFvOGdyWGJzaWhGU0VUTkt3RjRXNHByQVNuVlk1SzZuYWlQODVXRkZzLVIxOGZ4X0J3cXc2SUJ1akNDYzRsZEJneGozNHZNWDBKeld1Ymg1cDlnMzhFSFFuVDRvb0FyS3F5dGlOeVZfLXY3RW1YanVMTlVyUXhaX1YwaFpOLVpoZFBXTkFDVnBr?oc=5",
+      "id": "gnews-804e10dd7cf5",
+      "title": "Cleveland Museum of Art unveils its 2027 exhibition schedule",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnltVXhXYmpXcFVVaWxXck5tTDB4QmRaM25wbGNMUWl3RlRzVWpZeW5nYXRzNjBYaGRGcjJFbDVLdGxsQlRNcXNYcndnemZPbWg4RGxoSmdPbG1YR1hpWm95enpKTzYyS0NsWGw4NXRtVDZSWUZRTjhHajNBVFBXR3ZWV3dhYjBHTUpfMlVzcVl4TzlzQ2U0V29ISGJlM1NYeHdLM05QSWRNTkJhQzJVZTNvUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Cleveland.com",
+      "publishedAt": "2026-12-23T15:26:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · Cleveland.com",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Cleveland Museum of Art unveils its 2027 exhibition schedule\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "museum",
+        "exhibition",
+        "studio",
+        "cleveland",
+        "unveils"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-b8bb7271df0d",
+      "title": "The Dream of the Pomegranate by Felice Casorati (Palazzo Maffei, Verona)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzhuR3VTc1M3NzdkN3JuLTA2RWtGOVE2WXEwVlFuaU13TjZHYjFMbVRpVFliSzB1dmRKWng5cElHSmkzUUlOWmlwMXhQZEtLTDRsX3ZueUlVWnNWRG5vRXZEN1k3QmN5dW5sVEl3WmE5V2Q0cFhQc0lMVXB4WlBDWTVvVlBtTFNMMjJZejBLNVU4NTZlMTNaNEtVa2RLRVJNQURB?oc=5",
       "source": "reddit",
       "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-27T16:16:53.000Z",
+      "publishedAt": "2026-12-28T21:52:44.000Z",
       "hotScore": 81,
       "engagement": {
         "metric": "Trending thread · r/ArtHistory",
@@ -368,53 +424,53 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The Garden of Earthly Delights: A Deconstruction\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"The Dream of the Pomegranate by Felice Casorati (Palazzo Maffei, Verona)\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "arthistory",
-        "garden",
-        "earthly",
-        "delights",
-        "deconstruction"
+        "dream",
+        "pomegranate",
+        "felice",
+        "casorati"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-7bd034482105",
-      "title": "Paul Cézanne - The Lion and the Basin at Jas de Bouffan (1866)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTV9EcXRfSGtRSUZkTkpBUDE1OUNHQkhjaGF5dlctTWl6Tl9mdjlDZUEzcFV4MUx5QjBKa3FVMm00VFAxdTc0alMzVnE5ZjVsN093THRiR2pFT3ZuWVFmV0x5SWJQZnNOd01pOFZ5eXJRU1FuOGU2d0xlMzRIbm56aU1jTWE3c2c5a21vd1JtOFNrRXpvbXN4d2JsLXozN1lGN1FTVXBDOA?oc=5",
+      "id": "reddit-idx-ec182d9fb5d3",
+      "title": "[Agent Number 5]: Fanart Portrait \"Codename Kids Next Door\"",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckZVZW5kekM5U2Utek1yTTZfV2VLcjZVS2ZjUERjcl8xNlpFSi1ZNUFlOG5XWmtDM1V6Yk13dkNpME1OeDlsYnlUOTZXd0I2Nll1MEZUeEFMdTZjeURVQWJqWjN0ODZfWFJhR0pqV3NqVmg3VTFwY0VrQjJkMkJjZTUyR2hnaGZmd1lzdXY4ZE9jSC1adzBaNGhpdk5Ydm5kblJta3haVENNZjRS?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-27T20:15:49.000Z",
+      "sourceLabel": "r/DigitalPainting",
+      "publishedAt": "2026-12-28T16:03:46.000Z",
       "hotScore": 81,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Trending thread · r/DigitalPainting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Paul Cézanne - The Lion and the Basin at Jas de Bouffan (1866)\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"[Agent Number 5]: Fanart Portrait \"Codename Kids Next Door\"\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "arthistory",
-        "paul",
-        "zanne",
-        "lion",
-        "basin"
+        "digitalpainting",
+        "agent",
+        "number",
+        "fanart",
+        "portrait"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-be0ed92bc228",
-      "title": "Mystery shopper in a restaurant",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWU5d2hGdHZIVEY5Mzg5UVlDMU1HMkR6clNOSzlNVkR3Q05hUHpQenlvSTdWcWVsY29NbWZlWHVNYzM4RHdUNHU1Q2paUFVpNlhMSkRmYlBiR1p2cEg3Wmp2TEd6MVFnR3hvd0tIRE4ydUpyRnV2d3Y5ZlBUbVlrR3Fzc2NkNXFMNzhkSzNpVVo?oc=5",
+      "id": "reddit-idx-4df0ea142a02",
+      "title": "I drew my fav silly animal",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW56TzVOMjZYcC1JVi1IVVR1b0lDNE4yeWp4Rlg1a3M5UzJacmFweHJZc1JlaGtTQXlQWXBQa294Z3hwcmZmMzF5TGdJT201Q0lydXFWZms5RThVNTlUZEZtdEFCNVJrQVZBd0dJdHpkdzBxTGVZcUJXbGNJbV9OWDZxOXhaR0FIV3c?oc=5",
       "source": "reddit",
       "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-27T22:28:19.000Z",
+      "publishedAt": "2026-12-28T15:31:11.000Z",
       "hotScore": 81,
       "engagement": {
         "metric": "Trending thread · r/Illustration",
@@ -424,40 +480,38 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Mystery shopper in a restaurant\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"I drew my fav silly animal\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "illustration",
-        "mystery",
-        "shopper",
-        "restaurant"
+        "drew",
+        "silly",
+        "animal"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-72a2692550cc",
-      "title": "Pierre Soulages | Biography, Artwork, & Facts",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRmZUck5DT1JFZ3dITEpPYVhUSGxLNlkzeEJYOEJfcGZoXzlGSy1PUXJsYlk5N0N4TjREQzNPeUtaQk9HRVpWOUoyWldEd0JMaHpLN1EwdVNiZnlPV2trX1NR?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Britannica",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "hotScore": 80,
+      "id": "reddit-idx-277b1ad057c3",
+      "title": "some of my recent works",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGV6RWVUb21tOEN0NGxnSHQzODN2V01wbGxWdVo2di11QkJNUGtZdTcyV3M0bTNzLTZoaGhid1Jab1FVU2VyeG1SMjFmZ3ZINm0zZzFLY1RwcFdMajNYVUZBaXR5Snlmd2RJN3kyREZvTzZMbzBqVGp1T1J4WHF4cUMxdi02UQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-28T18:23:18.000Z",
+      "hotScore": 81,
       "engagement": {
-        "metric": "Google News · Britannica",
+        "metric": "Trending thread · r/Illustration",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Pierre Soulages | Biography, Artwork, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"some of my recent works\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "artwork",
-        "studio",
-        "pierre",
-        "soulages",
-        "biography"
+        "illustration",
+        "recent",
+        "works"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -492,68 +546,68 @@
       "summary": null
     },
     {
-      "id": "gnews-7f45b1e102d9",
-      "title": "Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdlI3RWdMS3ZPTEtjcnFvU1A0SXR2d3lKMlVYNEJZb0dqYmdJWDRiX29XcE1lZHpsM1d2aG5RMFF3ZmNZLW5hcjc1dGNEeTJ1am9Ta1hXTjlPeTVaOTZsZXJBMGZ6OVNrZ0pOa2dDNA?oc=5",
+      "id": "gnews-7dbbdeb1296e",
+      "title": "Monmouth Arts to present 'Illuminare,' a solo exhibition by artist Denise Dmochowski",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnZTRk5NVXAybmVKVUhUYVpTU3BXLW95aEVTbExYTHBHa3dVWGFGRkdOUkszb1BFZFNQUlFCWlc4RnRXeDZXMUFIWWQ2LXNmeWg0dHZWYmpTTThUalFhNzgyUDg4V1F4d3F2SG5wM1RsT0FWQmZKOU5UWUFlQTh1aG9YMV9MazllQnQ5S2xSQkxCOG5WMFpLTXNWNkM1dzRlcFlMRGlhY1NkT3EzV3QxSEg0ZzNmWEhoNlROdEoyQUFlaUdqaFNsWHNjWWpubUU?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Britannica",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "sourceLabel": "Google News · themonmouthjournaleastern.com",
+      "publishedAt": "2026-12-18T19:51:56.000Z",
       "hotScore": 80,
       "engagement": {
-        "metric": "Google News · Britannica",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
-      "keywords": [
-        "abstract",
-        "color theory",
-        "studio",
-        "piet",
-        "mondrian"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-a592d786aa69",
-      "title": "The Starry Night | Vincent van Gogh, Painting, History, & Facts",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41QVZoTEhOczJGTnhjNUVNMGgxMmVlcngyRzZZSzBnV3VaQ1JSWXY2MW01bUt1NElJMlBLYTFhU01wOVhUSkhpZlRCckZtQ2VvU1R3cXBwS1BRbkYxQmc?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Britannica",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "hotScore": 80,
-      "engagement": {
-        "metric": "Google News · Britannica",
+        "metric": "Google News · themonmouthjournaleastern.com",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The Starry Night | Vincent van Gogh, Painting, History, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Monmouth Arts to present 'Illuminare,' a solo exhibition by artist Deni…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "painting",
+        "exhibition",
+        "artist",
         "studio",
-        "starry",
-        "night",
-        "vincent"
+        "monmouth",
+        "arts"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-12196da6f19a",
-      "title": "The Tortoise Trainer (1906) by Osman Hamdi Bey — Political Satire, Self-Critique, or Sufi Allegory?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXdOeEt2czc4TzJKdXRuX1V0Z3ZiN253RDc5Y1FNX0xLSG1CV1RsZXhyaUpabFBoY3RiSUY4dTdfZ3RHSUszODctRUVONkZUc29wdGc2ODZ0UnFNVTJqWFROWU1oVDItYUhPUkZsWWhzTldDTEliYndCak4xRm5jWkRwRk8xazZYNHZYMzMwWVY3eXBrWmZJb19XLUthak0?oc=5",
+      "id": "press-2a8391897da4",
+      "title": "Illustrator Spotlight: Julia Kluge",
+      "url": "https://www.booooooom.com/2026/12/28/illustrator-spotlight-julia-kluge/",
+      "source": "direct-rss",
+      "sourceLabel": "Booooooom",
+      "publishedAt": "2026-12-28T13:00:33.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Booooooom · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Illustrator Spotlight: Julia Kluge Julia Kluge Julia Kluge’s Website Ju…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "keywords": [
+        "editorial",
+        "illustrator",
+        "spotlight",
+        "julia",
+        "kluge"
+      ],
+      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Julia1.jpg",
+      "imageSourceDomain": "cdn.booooooom.com",
+      "summary": "Julia Kluge Julia Kluge’s Website Julia Kluge on Instagram"
+    },
+    {
+      "id": "reddit-idx-509cfd3bffea",
+      "title": "The Garden of Earthly Delights: A Deconstruction",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVdNZ2dBWXljQnBNbUtPM3k4NFFvOGdyWGJzaWhGU0VUTkt3RjRXNHByQVNuVlk1SzZuYWlQODVXRkZzLVIxOGZ4X0J3cXc2SUJ1akNDYzRsZEJneGozNHZNWDBKeld1Ymg1cDlnMzhFSFFuVDRvb0FyS3F5dGlOeVZfLXY3RW1YanVMTlVyUXhaX1YwaFpOLVpoZFBXTkFDVnBr?oc=5",
       "source": "reddit",
       "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-25T12:59:20.000Z",
+      "publishedAt": "2026-12-27T16:16:53.000Z",
       "hotScore": 78,
       "engagement": {
         "metric": "Trending thread · r/ArtHistory",
@@ -563,126 +617,73 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The Tortoise Trainer (1906) by Osman Hamdi Bey — Political Satire, Self…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"The Garden of Earthly Delights: A Deconstruction\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
         "arthistory",
-        "tortoise",
-        "trainer",
-        "1906",
-        "osman"
+        "garden",
+        "earthly",
+        "delights",
+        "deconstruction"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-4b70acf3f386",
-      "title": "I painted a Nordic with a monster skull shield",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOFFXbGdBeTJZN2FGbGJxb2lIVVVIRV9uT2VlTXVQRHV0RWJCYU9oNlB5M2cwcFZ4TXJsdjh2VGlLbHJRNEtsNl83Mk5lMnBtaEV1MHlnd2Q5WXZHcVd6dTdTeE4xLVoxMEFMR0cwX3llMHo5SXU4QXlFcFBvY1kxQkwxakNyUFMxWGd0bE03d2hNNWw4Mk0wWUdsREZ6R3dhdXFOMw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-26T22:37:08.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"I painted a Nordic with a monster skull shield\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "illustration",
-        "painted",
-        "nordic",
-        "monster",
-        "skull"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-9fa937ef1a0d",
-      "title": "Floppy Cat",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKaEdyRy1TcXZSVWRjcUxvd3NUWkhaelpGV2k1MmtlTjhnX3FzcDNTR1g0NDhqbkdTMmR4dldxcUE0ZWZkUmVZTmlwOU1GSnAyM3d2SWFhQWpUeWNlUlg5QUx2Q2lnSEJhdzUwTkczdDhSaEww?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-26T15:15:01.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Floppy Cat\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "illustration",
-        "floppy"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gtrends-us-4e44c3e6bd6a",
-      "title": "msnbc — The 50-year-old law putting Trump’s immigration crackdown to the test",
-      "url": "https://www.ms.now/news/news-analysis/trump-immigration-crackdown-doj-ice-lawsuit",
+      "id": "gtrends-us-3fe2fb734138",
+      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-28T07:40:00.000Z",
+      "publishedAt": "2026-12-29T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "200+ searches (US)",
+        "metric": "100+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "200+"
+        "approxTraffic": "100+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"msnbc The 50-year-old law putting Trump’s immigration crackdown to the…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "msnbc",
-        "50-year-old",
-        "putting"
+        "mark",
+        "ruffalo",
+        "novelist"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH63bO3-9aSNi2bYSImWHPodf_23mL0EqFvOSA40HQMRqvuCQZfXS6WI8Geb8",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "The 50-year-old law putting Trump’s immigration crackdown to the test"
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
+      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
+      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
     },
     {
-      "id": "gtrends-us-a97f8ae63fbe",
-      "title": "san francisco weather — Dense fog advisory for Bay Area inland regions Sunday morning",
-      "url": "https://www.sacbee.com/news/weather-news/article318748710.html",
+      "id": "gtrends-us-dc065bbe58fd",
+      "title": "blue — Blue Star Donuts closes all four Portland locations after 14 years",
+      "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-28T07:40:00.000Z",
+      "publishedAt": "2026-12-29T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "200+ searches (US)",
+        "metric": "500+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "200+"
+        "approxTraffic": "500+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"san francisco weather Dense fog advisory for Bay Area inland regions Su…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"blue Blue Star Donuts closes all four Portland locations after 14 years\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "francisco",
-        "weather",
-        "dense"
+        "blue",
+        "star",
+        "donuts"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdYYp5Xe_hz7xfZzqWfGm-ICmG23jZWCP4os9EpnWtgE3sf8lBEiLqezngdv4",
-      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "Dense fog advisory for Bay Area inland regions Sunday morning"
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
+      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
+      "summary": "Blue Star Donuts closes all four Portland locations after 14 years"
     }
   ]
 }
