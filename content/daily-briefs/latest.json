@@ -1,8 +1,8 @@
 {
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
-  "date": "2026-12-29",
-  "scannedAt": "2026-12-29T14:58:19+07:00",
+  "date": "2026-12-30",
+  "scannedAt": "2026-12-30T14:44:57+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 20,
+    "nicheMatches": 22,
     "withImages": 10
   },
   "sources": {
@@ -25,16 +25,15 @@
     },
     "reddit": {
       "ok": true,
-      "fetched": 18,
+      "fetched": 24,
       "mode": "google-index",
       "errors": [
-        "r/painting: direct(HTTP 403 Blocked for https://www.reddit.com/r/painting/top.json?t=day&limit=10&raw_json=1) / index(0 results)",
         "r/watercolor: direct(HTTP 403 Blocked for https://www.reddit.com/r/watercolor/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
       ]
     },
     "google-news": {
       "ok": true,
-      "fetched": 24,
+      "fetched": 28,
       "errors": []
     },
     "google-trends": {
@@ -45,12 +44,124 @@
   },
   "items": [
     {
-      "id": "press-fa5daf64e641",
-      "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
-      "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+      "id": "press-41800694d72e",
+      "title": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi",
+      "url": "https://mymodernmet.com/guggenheim-abu-dhabi-museum-opening/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-29T17:35:17.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhab…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "museum",
+        "editorial",
+        "world",
+        "largest",
+        "guggenheim"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/guggenheim-abu-dhabi-museum-opening-10.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi After two decades of development, the long-awaited Guggenheim Abu Dhabi has officially opened its doors. Located on Saadiyat Island in the Unite…"
+    },
+    {
+      "id": "press-89f49d5d33e8",
+      "title": "Artist Paints Faceless Figures To Explore the Emotional Inner Worlds of Women",
+      "url": "https://mymodernmet.com/celine-ali-faceless-women-paintings/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-29T15:45:56.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Artist Paints Faceless Figures To Explore the Emotional Inner Worlds of…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "paints",
+        "faceless",
+        "figures"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/Leda-Reimagined_120x160cm.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Artist Paints Faceless Figures To Explore the Emotional Inner Worlds of Women The faceless women in Celine Ali’s paintings are a study in contrast. Her bold compositions feature figures in carefully rendered settings,…"
+    },
+    {
+      "id": "press-57a14fa66934",
+      "title": "Artist Kaanchi Chopra Creates Beautiful Botanical Art Urging Us To Appreciate Plant Life",
+      "url": "https://mymodernmet.com/kaanchi-chopra-the-earth-laughs-in-flowers/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-29T14:50:56.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Artist Kaanchi Chopra Creates Beautiful Botanical Art Urging Us To Appr…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "botanical",
+        "artist",
+        "editorial",
+        "kaanchi",
+        "chopra"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/1.-The-Earth-Laughs-in-Flowers.-Photographer-Credit_-Bhuwan-Somani-scaled.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Artist Kaanchi Chopra Creates Beautiful Botanical Art Urging Us To Appreciate Plant Life Artist Kaanchi Chopra wants you to care about plants. Not just regard them, but actively care about them as essential parts of o…"
+    },
+    {
+      "id": "press-ccb3182edfa0",
+      "title": "This artist captures the essence of everyday characters in his expressive minimalist sketches",
+      "url": "https://www.creativebloq.com/features/this-artist-captures-the-essence-of-everyday-characters-in-his-expressive-minimalist-sketches",
       "source": "direct-rss",
       "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-28T08:39:40.000Z",
+      "publishedAt": "2026-12-29T09:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"This artist captures the essence of everyday characters in his expressi…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "captures",
+        "essence",
+        "everyday"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9hkwMmYiCqKviMarP5jUwW-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "“Real life is the best inspiration for character designs,\" says artist Dan Kelby."
+    },
+    {
+      "id": "press-a9bed24becd4",
+      "title": "9 iPad accessories every creative needs, from Apple Pencils to paper-feel screens",
+      "url": "https://www.creativebloq.com/deals/9-ipad-accessories-every-creative-needs-from-apple-pencils-to-paper-feel-screens",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-29T08:36:42.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Creative Bloq · Image ready",
@@ -60,45 +171,43 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"Got a new drawing tablet? These 9 accessories will make it even better…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "rewriteAngle": "Turn \"9 iPad accessories every creative needs, from Apple Pencils to paper-fe…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
       "keywords": [
         "paper",
         "editorial",
-        "drawing",
-        "tablet",
-        "these"
+        "ipad",
+        "accessories",
+        "every"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/9vMWKTUUBVNyuwsp8RjvCW-1920-80.jpg",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/GvdpDbbeitCKBJdA4TY4pD-1920-80.jpg",
       "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Shortcut remotes, paper-feel nibs, stands and more for Wacom, Huion and XPPen tablets."
+      "summary": "These extras are worth checking out."
     },
     {
-      "id": "press-c132b92bf5a1",
-      "title": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty",
-      "url": "https://mymodernmet.com/ramona-russu-gold-leaf-portrait-paintings/",
+      "id": "press-b38dbd79c9d5",
+      "title": "Painting Willow",
+      "url": "https://muddycolors.com/2026/12/painting-willow/",
       "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-26T13:50:45.000Z",
-      "hotScore": 95,
+      "sourceLabel": "Muddy Colors",
+      "publishedAt": "2026-12-29T11:00:35.000Z",
+      "hotScore": 98,
       "engagement": {
-        "metric": "My Modern Met · Image ready",
+        "metric": "Muddy Colors · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded W…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Painting Willow At the IX Art Show last year, a friend and collector ap…\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "artist",
+        "painting",
         "editorial",
-        "uses",
-        "24-karat",
-        "gold"
+        "willow"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/ramona-russu-gold-leaf-paintings-4.jpeg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Artist Uses 24-Karat Gold Leaf To Transform Imperfections Into Gilded Works of Beauty Romanian-born artist Ramona Russu finds beauty in the imperfections that make us human. Her mixed-media paintings pair charcoal-dar…"
+      "imageUrl": "https://muddycolors.com/wp-content/uploads/2026/12/sdfsdf-329x300.jpg",
+      "imageSourceDomain": "muddycolors.com",
+      "summary": "At the IX Art Show last year, a friend and collector approached me about doing a private commission. We bookmarked Q3 of 2026, and he shared that he was interested in a painting of a willow tree. He and his daughter h…"
     },
     {
       "id": "press-16e7807b38a3",
@@ -157,13 +266,97 @@
       "summary": "For the Holiday Season, I am curating a series of playlists from my Rediscovering Your Creative Self podcast that you can listen to. Each week, I will post a NEW PLAYLIST. This is the second in a series. The Rediscove…"
     },
     {
+      "id": "reddit-idx-c00df434d605",
+      "title": "Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was a core member of The Hague School, and gave Van Gogh some of his first painting lessons.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbC16YWVvUWtkYy1XZEh4UGt2UXpuX0dydWFMaFFaM0VXU0dleE9rc0o0U0hXN00zdEtzSWg0Q0JZeE5lRGxIaEcyN3duS3pla3RhTTItYkl5VkMySU9GM01sOGNjdWlGRnJYalUwRDZnZUMtOVhJWU1GNTgwOWZFUzF5Y19lWlJ6M0RmY0F2c3UzVEdjdDJWbWx2UVRxRmhhNVE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-29T12:42:11.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "arthistory",
+        "winter",
+        "landscapes",
+        "dutch"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-1391c0604a5b",
+      "title": "me and my gf (on the right) went to do a live painting at an indian wedding",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWtaY1E5MFYyWjZLN0RxVkNVcXNiaXdTbFhTLTVRRzBaamNidFBJbUhWVWFYMkpsdjk4Vk5YbWFmWkRQelBESHRKZjExd0VINE5qT05WLUN4OHprRWw4WmJCd2VNWGM0bmVHT1lyVjJhUm9Ba0lFWml3Vmo2ZkhTWlZyQWIzNzRtQ3FxTGRmVE5FcTBZSzFyVURoYw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-29T10:27:32.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"me and my gf (on the right) went to do a live painting at an indian wed…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "right",
+        "went",
+        "live",
+        "indian"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-54744bd758ae",
+      "title": "r/painting on Reddit: Finally sharing my art on Reddit, just finished this one tonight",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFNLZUs1T21SdTN3eGVaRXVVM1U2QnJKZGN5QjFvZlF6TmpPWHNoOUJPVVpwV1BNbEdnNVJLNlNBdmtVSHpiQlZILUFXLWk4dVpFakVLOVJnRDBqMzk3cktILXduMktZemV5dzJ1a2xQRG9WN0R1Z0lLYTNYWXFmcWtfRERyU1Z3RmpsdndZTzBmMnJLeVgxU2VPY2hkS1E?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-30T00:10:25.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"r/painting on Reddit: Finally sharing my art on Reddit, just finished t…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "finally",
+        "sharing",
+        "finished",
+        "tonight"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "reddit-idx-e2a50001b3dc",
       "title": "Built an archive of historic art exhibitions using open museum data — tracing which surviving paintings hung together in the same rooms",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ19uVVZ2NE9Ca2dEVHRKNHpZSnZla3U4c2xwTjhCSVdZSmQ3c0phblQ4NEoxbWN0S3FIaWVGTjl2ajU0UTcxMDh5S3NubS1RVlJ1Ull6TTZ5bUxOS0pqTmRuVERCSEd1OVd1UFJvU0dUY1NkNXF1TWV2Y0RIQ2s1V0c3OVV6cWJaQzB2bGhTcXg4RTBLVmF2ZEZXWGQ5VEE?oc=5",
       "source": "reddit",
       "sourceLabel": "r/ArtHistory",
       "publishedAt": "2026-12-28T20:55:40.000Z",
-      "hotScore": 91,
+      "hotScore": 88,
       "engagement": {
         "metric": "Trending thread · r/ArtHistory",
         "upvotes": null,
@@ -185,333 +378,136 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-f8ced6ef5f69",
-      "title": "Salman Toor's London exhibition companion",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmhfMzNBT3JMZEs0SkhDUU90cl9tbWdpenNEVENMcWJxQzFLQ0JvZW5aeWszdGE0WmZ6UFNBWXBlc1lBTTNWNHpzVnFqbC1hLW9pblFCZVNaUFhLRUF0MkJqRjdvMVpGbHM3ano1U3RyTzRfVzJQUVJpV2poVkU3dEtnbXNpYUt6cHJMQmd6QnM3YnhmMjJjbXR3?oc=5",
+      "id": "reddit-idx-26506fec3c5e",
+      "title": "A small oil painting portrait of Clint Eastwood, my childhood hero. RIP.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalV1V0gxUWtvbXBwZFYzN0xwNUhvb1R1MlNmeDNqMkVSNkxOUndSRXpqOEs3VEtDdUR6ZXlhdzhvbWV5Qmo2QkRyVkZLWVFhM1QzRHItcWE5WDFtNV82aXl0U28yZVJwZ2VxNVNja3ZndS1VczFwbTRzUnlSaV9wYV83OEo4NHNPeGJJZTJfNVlVdmFJSm5Vc29RYlJDZk5K?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-28T11:51:23.000Z",
-      "hotScore": 91,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Salman Toor's London exhibition companion\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "exhibition",
-        "arthistory",
-        "salman",
-        "toor",
-        "london"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "press-79c3a4ec4b28",
-      "title": "Systems Entwine in Raija Jokinen’s Poetic Flax Figures",
-      "url": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
-      "source": "direct-rss",
-      "sourceLabel": "Colossal",
-      "publishedAt": "2026-12-21T14:15:01.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Colossal · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"Systems Entwine in Raija Jokinen’s Poetic Flax Figures At once solid an…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "abstract",
-        "editorial",
-        "systems",
-        "entwine",
-        "raija"
-      ],
-      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/RaijaJokinen_ASecret_2022_1-e1797862930634.jpg",
-      "imageSourceDomain": "thisiscolossal.com",
-      "summary": "At once solid and mesh-like, figurative and abstract, floral and bodily, the poetic works entwine systems of life. Do stories and artists like this matter to you? Become a Colossal Member today and support independent…"
-    },
-    {
-      "id": "press-1b4067be87d2",
-      "title": "“Tête-à-Tête” by Artist Andrew James McKay",
-      "url": "https://www.booooooom.com/2026/12/21/tete-a-tete-by-artist-andrew-james-mckay/",
-      "source": "direct-rss",
-      "sourceLabel": "Booooooom",
-      "publishedAt": "2026-12-21T13:00:17.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Booooooom · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"“Tête-à-Tête” by Artist Andrew James McKay Andrew McKay Andrew McKay’s…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "andrew",
-        "james",
-        "mckay"
-      ],
-      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Mckay1.jpg",
-      "imageSourceDomain": "cdn.booooooom.com",
-      "summary": "Andrew McKay Andrew McKay’s Website Andrew McKay on Instagram"
-    },
-    {
-      "id": "press-7d61fd5d2c33",
-      "title": "“A Box of Surprises” by Artist Alic Brock",
-      "url": "https://www.booooooom.com/2026/12/17/a-box-of-surprises-by-artist-alic-brock/",
-      "source": "direct-rss",
-      "sourceLabel": "Booooooom",
-      "publishedAt": "2026-12-17T13:00:25.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Booooooom · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"“A Box of Surprises” by Artist Alic Brock Alic Brock Alic Brock’s Websi…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "surprises",
-        "alic",
-        "brock"
-      ],
-      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Brock1.jpg",
-      "imageSourceDomain": "cdn.booooooom.com",
-      "summary": "Alic Brock Alic Brock’s Website Alic Brock on Instagram"
-    },
-    {
-      "id": "reddit-idx-2656a3e4c0b6",
-      "title": "Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700, enconchado (mother-of-pearl inlay on panel), Metropolitan Museum of Art",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFpEYXJpbnRxU3NVcGJHX1NuQXMtcW9hZTdJTS03b0dYZ09TZWg5cFVCbHJZa3BaZ0dwVVhxMTFZVkE2SnZZY3BiYl80NzAzUFhRTzM1bGhMc2E5VjVTYUVYZlVtbHZVclAtU0tmZWRPZ091OUhxWGw3TGlKNEZRbEhaUVNIVzlnYnBaYTRleUROcUxJUHVERGtYTDlyekFKVVE?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-25T21:43:58.000Z",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-23T14:24:55.000Z",
       "hotScore": 85,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Trending thread · r/painting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Attributed to Miguel Gonzalez, The Adoration of the Magi, c. 1695–1700,…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"A small oil painting portrait of Clint Eastwood, my childhood hero. RIP.\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
       "keywords": [
-        "museum",
-        "arthistory",
-        "attributed",
-        "miguel",
-        "gonzalez"
+        "painting",
+        "oil painting",
+        "small",
+        "portrait",
+        "clint"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-f8c1c543c421",
-      "title": "How to Choose Art Based on Your Interior Design Taste",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTVYMzJPcmZLMlF0TTQzMFBGZUdCdUhOU25OeUxnRUs1Z0p5dmJFLWotSmU2eU9vMEVTaGpBeTVvcjdnN3dJMk5kb3VnS1lOTFBTVy12bkhZSlh2ZTg5UTU5azhIazcyWlpwY1VBckJJZDBwTktmZWpUbUZpR3V1bmhLeHhpVVRHdWNxSQ?oc=5",
+      "id": "reddit-idx-22ce3993dda5",
+      "title": "Going through an existential crisis with inadequacy of my art and not knowing if I even like my own work anymore. Artist madness?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNjk4N0NDalRtRDI2MExwU1U3eXZCQ0l0ZHlvTjBwR2QxRHNmeWtkVnRCSnRHcDJFZXV1dVliOXdVS0I3aWx0TXI0aW9DUDRlaHQwRFZsMGU0N0l6RklLZjc3NVpfWTdlXzVPejdvMGIzNWs5NUVBUFJPcnAyZFZDTGJpaGVlelowYy1zdW1tNEhQVmFlSXRj?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-22T21:39:29.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Going through an existential crisis with inadequacy of my art and not k…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "painting",
+        "going",
+        "through",
+        "existential"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-3968240ba4ea",
+      "title": "Took up painting to have something to do other than drugs and gambling...Critiques welcome",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOENtS1M3Njl0ZVNLb1BFV1g1V21MM3ZLNVpiQTMwbHVLZnFDMV83Tl9ESDFMU1c3MU1YdmlTdUxxTlVSaS1YWFBYS1NGRndqSTlheXg1ZmJwUEFEemNkeVBvWHRtMVRycUJKeVlKMkdIRlotTzVUektsX25tb2pTN0VHenc4VlplT19vU3pJNlh1S2poUEREemVxZHdISDg?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-23T05:35:24.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Took up painting to have something to do other than drugs and gambling.…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "took",
+        "something",
+        "other",
+        "drugs"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-3479250529e2",
+      "title": "How do I fix this painting?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON3pjMGpyeXhVN2hkMF9RQmNnNGx2a2lmZ1VLdkYtU191OWg1RThrNldwLW9LV0U3eUd3WDhKQzhJQm0xdTl6NWRxQ1k5UGJrQXMxYkhKaG1xSVNuU2J4bW1IYW0yZWotV1VfZmM1Si1VRV9BNEhYdzB2LXNuYnRCWEd6RzE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-23T00:36:55.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"How do I fix this painting?\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-72a2692550cc",
+      "title": "Pierre Soulages | Biography, Artwork, & Facts",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uRmZUck5DT1JFZ3dITEpPYVhUSGxLNlkzeEJYOEJfcGZoXzlGSy1PUXJsYlk5N0N4TjREQzNPeUtaQk9HRVpWOUoyWldEd0JMaHpLN1EwdVNiZnlPV2trX1NR?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Artsy",
-      "publishedAt": "2026-12-23T06:00:00.000Z",
-      "hotScore": 83,
+      "sourceLabel": "Google News · Britannica",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Google News · Artsy",
+        "metric": "Google News · Britannica",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"How to Choose Art Based on Your Interior Design Taste\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "rewriteAngle": "Adapt \"Pierre Soulages | Biography, Artwork, & Facts\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "interior",
+        "artwork",
         "studio",
-        "choose",
-        "based",
-        "design"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-30afbeecae5e",
-      "title": "12 Must-See Museum Exhibitions Opening in 2027",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MmJKU3pONDRFbkpDb3E5MDdiM0dzQjM0N0w1blpoRUNqbWZ3OXA4OFZxYVhYb0pnb0V2Q1prbFRMYVZDNGx6bVdZdXdIU2ZPbndKX2RlczhLXzlIajVFZkxFUFJJb1lZeno5NGtEcmE3NEJROW9CRXhTNTc?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Galerie Magazine",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · Galerie Magazine",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"12 Must-See Museum Exhibitions Opening in 2027\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "museum",
-        "studio",
-        "must-see",
-        "exhibitions",
-        "opening"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-804e10dd7cf5",
-      "title": "Cleveland Museum of Art unveils its 2027 exhibition schedule",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnltVXhXYmpXcFVVaWxXck5tTDB4QmRaM25wbGNMUWl3RlRzVWpZeW5nYXRzNjBYaGRGcjJFbDVLdGxsQlRNcXNYcndnemZPbWg4RGxoSmdPbG1YR1hpWm95enpKTzYyS0NsWGw4NXRtVDZSWUZRTjhHajNBVFBXR3ZWV3dhYjBHTUpfMlVzcVl4TzlzQ2U0V29ISGJlM1NYeHdLM05QSWRNTkJhQzJVZTNvUQ?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Cleveland.com",
-      "publishedAt": "2026-12-23T15:26:00.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · Cleveland.com",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Cleveland Museum of Art unveils its 2027 exhibition schedule\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "museum",
-        "exhibition",
-        "studio",
-        "cleveland",
-        "unveils"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-b8bb7271df0d",
-      "title": "The Dream of the Pomegranate by Felice Casorati (Palazzo Maffei, Verona)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzhuR3VTc1M3NzdkN3JuLTA2RWtGOVE2WXEwVlFuaU13TjZHYjFMbVRpVFliSzB1dmRKWng5cElHSmkzUUlOWmlwMXhQZEtLTDRsX3ZueUlVWnNWRG5vRXZEN1k3QmN5dW5sVEl3WmE5V2Q0cFhQc0lMVXB4WlBDWTVvVlBtTFNMMjJZejBLNVU4NTZlMTNaNEtVa2RLRVJNQURB?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-28T21:52:44.000Z",
-      "hotScore": 81,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The Dream of the Pomegranate by Felice Casorati (Palazzo Maffei, Verona)\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "arthistory",
-        "dream",
-        "pomegranate",
-        "felice",
-        "casorati"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-ec182d9fb5d3",
-      "title": "[Agent Number 5]: Fanart Portrait \"Codename Kids Next Door\"",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckZVZW5kekM5U2Utek1yTTZfV2VLcjZVS2ZjUERjcl8xNlpFSi1ZNUFlOG5XWmtDM1V6Yk13dkNpME1OeDlsYnlUOTZXd0I2Nll1MEZUeEFMdTZjeURVQWJqWjN0ODZfWFJhR0pqV3NqVmg3VTFwY0VrQjJkMkJjZTUyR2hnaGZmd1lzdXY4ZE9jSC1adzBaNGhpdk5Ydm5kblJta3haVENNZjRS?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/DigitalPainting",
-      "publishedAt": "2026-12-28T16:03:46.000Z",
-      "hotScore": 81,
-      "engagement": {
-        "metric": "Trending thread · r/DigitalPainting",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"[Agent Number 5]: Fanart Portrait \"Codename Kids Next Door\"\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "digitalpainting",
-        "agent",
-        "number",
-        "fanart",
-        "portrait"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-4df0ea142a02",
-      "title": "I drew my fav silly animal",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW56TzVOMjZYcC1JVi1IVVR1b0lDNE4yeWp4Rlg1a3M5UzJacmFweHJZc1JlaGtTQXlQWXBQa294Z3hwcmZmMzF5TGdJT201Q0lydXFWZms5RThVNTlUZEZtdEFCNVJrQVZBd0dJdHpkdzBxTGVZcUJXbGNJbV9OWDZxOXhaR0FIV3c?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-28T15:31:11.000Z",
-      "hotScore": 81,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"I drew my fav silly animal\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "illustration",
-        "drew",
-        "silly",
-        "animal"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-277b1ad057c3",
-      "title": "some of my recent works",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGV6RWVUb21tOEN0NGxnSHQzODN2V01wbGxWdVo2di11QkJNUGtZdTcyV3M0bTNzLTZoaGhid1Jab1FVU2VyeG1SMjFmZ3ZINm0zZzFLY1RwcFdMajNYVUZBaXR5Snlmd2RJN3kyREZvTzZMbzBqVGp1T1J4WHF4cUMxdi02UQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-28T18:23:18.000Z",
-      "hotScore": 81,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"some of my recent works\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "illustration",
-        "recent",
-        "works"
+        "pierre",
+        "soulages",
+        "biography"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -546,96 +542,124 @@
       "summary": null
     },
     {
-      "id": "gnews-7dbbdeb1296e",
-      "title": "Monmouth Arts to present 'Illuminare,' a solo exhibition by artist Denise Dmochowski",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSnZTRk5NVXAybmVKVUhUYVpTU3BXLW95aEVTbExYTHBHa3dVWGFGRkdOUkszb1BFZFNQUlFCWlc4RnRXeDZXMUFIWWQ2LXNmeWg0dHZWYmpTTThUalFhNzgyUDg4V1F4d3F2SG5wM1RsT0FWQmZKOU5UWUFlQTh1aG9YMV9MazllQnQ5S2xSQkxCOG5WMFpLTXNWNkM1dzRlcFlMRGlhY1NkT3EzV3QxSEg0ZzNmWEhoNlROdEoyQUFlaUdqaFNsWHNjWWpubUU?oc=5",
+      "id": "gnews-7f45b1e102d9",
+      "title": "Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FdlI3RWdMS3ZPTEtjcnFvU1A0SXR2d3lKMlVYNEJZb0dqYmdJWDRiX29XcE1lZHpsM1d2aG5RMFF3ZmNZLW5hcjc1dGNEeTJ1am9Ta1hXTjlPeTVaOTZsZXJBMGZ6OVNrZ0pOa2dDNA?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · themonmouthjournaleastern.com",
-      "publishedAt": "2026-12-18T19:51:56.000Z",
+      "sourceLabel": "Google News · Britannica",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
       "hotScore": 80,
       "engagement": {
-        "metric": "Google News · themonmouthjournaleastern.com",
+        "metric": "Google News · Britannica",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Monmouth Arts to present 'Illuminare,' a solo exhibition by artist Deni…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"Piet Mondrian - Abstract Art, Neo-Plasticism, Color Theory\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
-        "exhibition",
-        "artist",
+        "abstract",
+        "color theory",
         "studio",
-        "monmouth",
-        "arts"
+        "piet",
+        "mondrian"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "press-2a8391897da4",
-      "title": "Illustrator Spotlight: Julia Kluge",
-      "url": "https://www.booooooom.com/2026/12/28/illustrator-spotlight-julia-kluge/",
-      "source": "direct-rss",
-      "sourceLabel": "Booooooom",
-      "publishedAt": "2026-12-28T13:00:33.000Z",
-      "hotScore": 78,
+      "id": "gtrends-gb-9bb3b6b7978f",
+      "title": "man utd news — Man Utd and Everton interested in bringing John Stones back to England as doubts grow over Lisandro Martinez's United future - Paper Talk",
+      "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (GB)",
+      "publishedAt": "2026-12-30T06:10:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Booooooom · Image ready",
+        "metric": "100+ searches (GB)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "100+"
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"man utd news Man Utd and Everton interested in bringing John Stones bac…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "paper",
+        "gb",
+        "trend",
+        "news",
+        "everton"
+      ],
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEsC1S0OvViLKGNN39t8keTRvuPoo5HoqOE0ewe9o-X3Sn7a662ffU2Lj5Xec",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "Man Utd and Everton interested in bringing John Stones back to England as doubts grow over Lisandro Martinez's United future - Paper Talk"
+    },
+    {
+      "id": "gnews-78a965dc081b",
+      "title": "Color of the Year 2027: Here Are the Hues Paint Companies Predict You’ll Be Seeing Everywhere",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVNtSGN1TDBwWnFuSFZyVjY3b29sTHVOb3FfWF8xUTZyeXZKSnFQY1ZmSVZKS0hqZUZmVU5UZU5MejI4QkFHdVEzcEFjd3pTT1JxTmZUVVJLWjh3Rm01ZUtQYlN2b3pRQlY4eWRsYXdpZV9mVTRyNk9sa0tuVW9NRXBYNDk2OWJMOXRYbFJUTlNoZW5zYmxiZEltTExMb1dzSnUtdjhGYw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Architectural Digest",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "hotScore": 77,
+      "engagement": {
+        "metric": "Google News · Architectural Digest",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
-      "relevance": "macro-trend",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"Illustrator Spotlight: Julia Kluge Julia Kluge Julia Kluge’s Website Ju…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "relevance": "niche-match",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"Color of the Year 2027: Here Are the Hues Paint Companies Predict You’l…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
-        "editorial",
-        "illustrator",
-        "spotlight",
-        "julia",
-        "kluge"
+        "color of the year",
+        "studio",
+        "color",
+        "year",
+        "2027"
       ],
-      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Julia1.jpg",
-      "imageSourceDomain": "cdn.booooooom.com",
-      "summary": "Julia Kluge Julia Kluge’s Website Julia Kluge on Instagram"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "reddit-idx-509cfd3bffea",
-      "title": "The Garden of Earthly Delights: A Deconstruction",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVdNZ2dBWXljQnBNbUtPM3k4NFFvOGdyWGJzaWhGU0VUTkt3RjRXNHByQVNuVlk1SzZuYWlQODVXRkZzLVIxOGZ4X0J3cXc2SUJ1akNDYzRsZEJneGozNHZNWDBKeld1Ymg1cDlnMzhFSFFuVDRvb0FyS3F5dGlOeVZfLXY3RW1YanVMTlVyUXhaX1YwaFpOLVpoZFBXTkFDVnBr?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-27T16:16:53.000Z",
-      "hotScore": 78,
+      "id": "gnews-d43cb77a0914",
+      "title": "38 Museum Exhibitions and Biennials to See This Winter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42Q290MXpCNkUxMWxueG9RNWpzelZudVlDRVRCUThJR2s4SHhWdWh2OTRpZVIybWNIR2d2VTBSOGZrc0JfVDgwLVJSN3NYa0RwYVYxRXg5MlYxODkxRUJvcDRwU3IySGJLWGhuZnAyYUQwaWhmb0hTYjcwdjRTUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · ARTnews.com",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "hotScore": 77,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Google News · ARTnews.com",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The Garden of Earthly Delights: A Deconstruction\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"38 Museum Exhibitions and Biennials to See This Winter\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "arthistory",
-        "garden",
-        "earthly",
-        "delights",
-        "deconstruction"
+        "museum",
+        "studio",
+        "exhibitions",
+        "biennials",
+        "winter"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-us-3fe2fb734138",
-      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "id": "gtrends-us-ff5bf3335356",
+      "title": "stable ronaldo — Streamer begins 72-hour isolation in white room with no phone and canned chicken for food",
+      "url": "https://www.newsbreak.com/the-mirror-us-1900780/5098270799371-streamer-begins-72-hour-isolation-in-white-room-with-no-phone-and-canned-chicken-for-food",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-29T07:40:00.000Z",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "100+ searches (US)",
@@ -645,45 +669,17 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"stable ronaldo Streamer begins 72-hour isolation in white room with no…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "mark",
-        "ruffalo",
-        "novelist"
+        "stable",
+        "ronaldo",
+        "streamer"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
-    },
-    {
-      "id": "gtrends-us-dc065bbe58fd",
-      "title": "blue — Blue Star Donuts closes all four Portland locations after 14 years",
-      "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-29T07:30:00.000Z",
-      "hotScore": 64,
-      "engagement": {
-        "metric": "500+ searches (US)",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": "500+"
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"blue Blue Star Donuts closes all four Portland locations after 14 years\" only if pairing with a timely color palette or editorial wall-art moodboard.",
-      "keywords": [
-        "us",
-        "trend",
-        "blue",
-        "star",
-        "donuts"
-      ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Blue Star Donuts closes all four Portland locations after 14 years"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPLcd1FnxGVGkC1M2XHlsD2IQnWIwAysTIgh_UI_CH-8cAOb9ISmYzReiWK6U",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Streamer begins 72-hour isolation in white room with no phone and canned chicken for food"
     }
   ]
 }
