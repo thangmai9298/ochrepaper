@@ -1,8 +1,8 @@
 {
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
-  "date": "2026-12-31",
-  "scannedAt": "2026-12-31T14:47:59+07:00",
+  "date": "2027-01-01",
+  "scannedAt": "2027-01-01T14:58:30+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -33,7 +33,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 28,
+      "fetched": 31,
       "errors": []
     },
     "google-trends": {
@@ -44,13 +44,209 @@
   },
   "items": [
     {
+      "id": "press-5206eea83576",
+      "title": "Gunpowder on Canvas Offers a Beautiful and Poignant Way of Expressing Our Modern World",
+      "url": "https://mymodernmet.com/cai-guo-qiang-ngv-triennial/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-31T20:15:49.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Gunpowder on Canvas Offers a Beautiful and Poignant Way of Expressing O…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "canvas",
+        "artist",
+        "editorial",
+        "gunpowder",
+        "offers"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/cai-guo-qiang-1.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Gunpowder on Canvas Offers a Beautiful and Poignant Way of Expressing Our Modern World Chinese artist Cai Guo-Qiang is no stranger to the power of explosives and pyrotechnics. In 2008, he served as director of visual…"
+    },
+    {
+      "id": "press-835b890e4323",
+      "title": "Artist Uses Simple Wooden Sculptures to Explore the Divisions Shaping Our Society",
+      "url": "https://mymodernmet.com/wood-stitch-studio/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-31T18:25:40.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Artist Uses Simple Wooden Sculptures to Explore the Divisions Shaping O…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "studio",
+        "editorial",
+        "uses",
+        "simple"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/wooden-sculptures-craig-doiron-1.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Artist Uses Simple Wooden Sculptures to Explore the Divisions Shaping Our Society Nova Scotia-based artist Craig Doiron of Wood Stitch Studio uses simple blocks of wood to visualize the complex societal issues of our…"
+    },
+    {
+      "id": "press-1e01dd604fd4",
+      "title": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts",
+      "url": "https://mymodernmet.com/wally-dion-grass-quilts-ngv-triennial/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-31T17:35:25.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Vast Prairie Ecosystem Celebrated Through a Series of Monumental Transl…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "vast",
+        "prairie",
+        "ecosystem"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/wally-dion-3.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts In 2022, Canadian artist Wally Dion began working on a textile art project. Titled Grass Quilts, the endeavor pays tribute to each el…"
+    },
+    {
+      "id": "press-8de766b1408f",
+      "title": "Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played",
+      "url": "https://mymodernmet.com/louise-paramor-chess-set-ngv/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2026-12-31T15:45:19.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "artist",
+        "sculpture",
+        "editorial",
+        "challenges",
+        "game"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/louise-paramor-chess-set-4.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played Artist Louise Paramor brings the game of chess to life in her large-scale participatory sculpture, Chess set, as part of the NGV Triennial 2026 in…"
+    },
+    {
+      "id": "press-aeea13304f1a",
+      "title": "6 artists who inspired us to pick up a pencil in 2026",
+      "url": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"6 artists who inspired us to pick up a pencil in 2026 These artists sho…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "paper",
+        "editorial",
+        "artists",
+        "inspired",
+        "pick"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/4iskBT3HXUbVmRrZAvfyjU-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "These artists show that pencil on paper still stands out in digital times."
+    },
+    {
+      "id": "press-134d0685c232",
+      "title": "How to paint beautiful foliage with gouache",
+      "url": "https://www.creativebloq.com/how-to/how-to-paint-beautiful-foliage-with-gouache",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"How to paint beautiful foliage with gouache Learn how to create gorgeou…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "gouache",
+        "editorial",
+        "paint",
+        "beautiful",
+        "foliage"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/t2T8HJbjMTSh45DY3Hs7vN-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Learn how to create gorgeous green backgrounds with this step-by-step guide."
+    },
+    {
+      "id": "press-e3722b41565a",
+      "title": "There's an air of classic Disney to this artist's whimsical sketches",
+      "url": "https://www.creativebloq.com/features/theres-an-air-of-classic-disney-to-this-artists-whimsical-sketches",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"There's an air of classic Disney to this artist's whimsical sketches Ta…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "sketchbook",
+        "artist",
+        "editorial",
+        "classic",
+        "disney"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Zvzsczr2hh3TpKPzjE2g7H-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "Take a peek inside Aneta Fontner-Dorozynska's sketchbook."
+    },
+    {
       "id": "press-390f676d4c46",
       "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
       "url": "https://mymodernmet.com/farah-khan-willies-gan/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-30T15:45:09.000Z",
-      "hotScore": 98,
+      "hotScore": 95,
       "engagement": {
         "metric": "My Modern Met · Image ready",
         "upvotes": null,
@@ -72,178 +268,12 @@
       "summary": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art The National Gallery of Victoria in Melbourne, Australia, is home to a remarkable collection of 19th-century European paintin…"
     },
     {
-      "id": "press-18814e128e4c",
-      "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
-      "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
-      "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Creative Bloq · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"A year in review: 2026 was a strange year to be a digital artist, and A…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "year",
-        "review",
-        "2026"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/cE6TxsNUGvuot837sGUs9A-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "From AI-generated briefs and disappearing junior jobs to artists crossing into 3D, it's been a year of big changes for digital creativity."
-    },
-    {
-      "id": "press-d2177f02c986",
-      "title": "The best print advert of 2026 saw Ikea subvert its own design formula",
-      "url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
-      "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-30T08:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Creative Bloq · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The best print advert of 2026 saw Ikea subvert its own design formula I…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "print",
-        "editorial",
-        "advert",
-        "2026",
-        "ikea"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/eqnRkW62Jybu6NPGpfWGbC-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "It tricked us into looking a second longer."
-    },
-    {
-      "id": "press-41800694d72e",
-      "title": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi",
-      "url": "https://mymodernmet.com/guggenheim-abu-dhabi-museum-opening/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-29T17:35:17.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhab…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
-      "keywords": [
-        "museum",
-        "editorial",
-        "world",
-        "largest",
-        "guggenheim"
-      ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/guggenheim-abu-dhabi-museum-opening-10.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "The World’s Largest Guggenheim Museum Has Officially Opened in Abu Dhabi After two decades of development, the long-awaited Guggenheim Abu Dhabi has officially opened its doors. Located on Saadiyat Island in the Unite…"
-    },
-    {
-      "id": "press-b38dbd79c9d5",
-      "title": "Painting Willow",
-      "url": "https://muddycolors.com/2026/12/painting-willow/",
-      "source": "direct-rss",
-      "sourceLabel": "Muddy Colors",
-      "publishedAt": "2026-12-29T11:00:35.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "Muddy Colors · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Painting Willow At the IX Art Show last year, a friend and collector ap…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "painting",
-        "editorial",
-        "willow"
-      ],
-      "imageUrl": "https://muddycolors.com/wp-content/uploads/2026/12/sdfsdf-329x300.jpg",
-      "imageSourceDomain": "muddycolors.com",
-      "summary": "At the IX Art Show last year, a friend and collector approached me about doing a private commission. We bookmarked Q3 of 2026, and he shared that he was interested in a painting of a willow tree. He and his daughter h…"
-    },
-    {
-      "id": "press-16e7807b38a3",
-      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-      "source": "direct-rss",
-      "sourceLabel": "Colossal",
-      "publishedAt": "2026-12-21T20:00:00.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "Colossal · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
-      "keywords": [
-        "studio",
-        "acrylic",
-        "editorial",
-        "prism-like",
-        "pavilion"
-      ],
-      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
-      "imageSourceDomain": "thisiscolossal.com",
-      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
-    },
-    {
-      "id": "press-dd29c5b217fa",
-      "title": "Creative Podcast Playlist: Studio Habits, Rituals and Creative Energy",
-      "url": "https://muddycolors.com/2026/12/creative-podcast-playlist-studio-habits-rituals-and-creative-energy/",
-      "source": "direct-rss",
-      "sourceLabel": "Muddy Colors",
-      "publishedAt": "2026-12-26T06:00:56.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "Muddy Colors · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Creative Podcast Playlist: Studio Habits, Rituals and Creative Energy F…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "studio",
-        "editorial",
-        "creative",
-        "podcast",
-        "playlist"
-      ],
-      "imageUrl": "https://muddycolors.com/wp-content/uploads/2026/12/Bambo-Brush_LisaLCyr-400x300.jpg",
-      "imageSourceDomain": "muddycolors.com",
-      "summary": "For the Holiday Season, I am curating a series of playlists from my Rediscovering Your Creative Self podcast that you can listen to. Each week, I will post a NEW PLAYLIST. This is the second in a series. The Rediscove…"
-    },
-    {
-      "id": "reddit-idx-b55f28a08e6d",
-      "title": "Hey guys what do your think of these prints? (Also feel free to download as wallpapers for any mobile device as it’s free 🙂) RGB warning ⚠️",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjg2VFE0Wi1SRGszd2EwSTducUVuSzNndWlPN3B0bGZSdVlHVEJXRFotM3ZFVUd6bGZBb0VIY2dBTlBCNGhVQ0pQai1ONjhMQzJTLVBDc0FDcFdXWjVvcEh3eDRhbXdFaXpGbWx5djExZTI4ZXVrQTNROWNDRFRpcU9ndlhLeUNXYlc1RFVCbWtvX3NLY0pubUJaMDFVNS1RMzFTMHlSTEgxSWs?oc=5",
+      "id": "reddit-idx-1572041f3668",
+      "title": "Started drawing/painting a couple days ago, this one is my 3rd attempt.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzloaGFvanJPMjJ5VnM1M1Job1JQN0o1Y3pDQUM5TVp5SHoycnlMNkR3UUhFRy1WekZSSm14UEQtRkdHSmtoX25aYUdIVWd1Z2J2X0dlTUxjNkhxQkZ4Q2pCN3lESkVTU1dDb2dqU09DVEpOUDZkc0VYcXB1WVFwSGphVjdseXZORnl3VndPQ3pkZ0dSdVR3ZFBhV19UUktneG1waVNLSGw?oc=5",
       "source": "reddit",
       "sourceLabel": "r/DigitalPainting",
-      "publishedAt": "2026-12-30T20:57:52.000Z",
+      "publishedAt": "2026-12-31T12:39:54.000Z",
       "hotScore": 91,
       "engagement": {
         "metric": "Trending thread · r/DigitalPainting",
@@ -253,69 +283,17 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Hey guys what do your think of these prints? (Also feel free to downloa…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "rewriteAngle": "Adapt \"Started drawing/painting a couple days ago, this one is my 3rd attempt.\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "prints",
+        "painting",
         "digitalpainting",
-        "guys",
-        "think",
-        "these"
+        "started",
+        "drawing",
+        "couple"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
-    },
-    {
-      "id": "reddit-idx-0dbd84f2e2e3",
-      "title": "r/Illustration",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83NGpCSkVpRGZrMDh0VFNWRmV5QjJoZXNMSXF6WTBtV3QyUjBqSHRNYzZlUXdpLWE1cjBJZUl1Z0VlUzBsUGRpT3Y4YlpsMllzdzc0VFQwcnk3X2NxMVdvSDNUeGtvVlNVMnRObWQyNDVBMlY4cFFydw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-30T17:54:36.000Z",
-      "hotScore": 91,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"r/Illustration\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "illustration"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "press-1b4067be87d2",
-      "title": "“Tête-à-Tête” by Artist Andrew James McKay",
-      "url": "https://www.booooooom.com/2026/12/21/tete-a-tete-by-artist-andrew-james-mckay/",
-      "source": "direct-rss",
-      "sourceLabel": "Booooooom",
-      "publishedAt": "2026-12-21T13:00:17.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "Booooooom · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"“Tête-à-Tête” by Artist Andrew James McKay Andrew McKay Andrew McKay’s…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "artist",
-        "editorial",
-        "andrew",
-        "james",
-        "mckay"
-      ],
-      "imageUrl": "https://cdn.booooooom.com/wp-content/uploads/2026/12/Mckay1.jpg",
-      "imageSourceDomain": "cdn.booooooom.com",
-      "summary": "Andrew McKay Andrew McKay’s Website Andrew McKay on Instagram"
     },
     {
       "id": "reddit-idx-c00df434d605",
@@ -346,28 +324,27 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-e2a50001b3dc",
-      "title": "Built an archive of historic art exhibitions using open museum data — tracing which surviving paintings hung together in the same rooms",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ19uVVZ2NE9Ca2dEVHRKNHpZSnZla3U4c2xwTjhCSVdZSmQ3c0phblQ4NEoxbWN0S3FIaWVGTjl2ajU0UTcxMDh5S3NubS1RVlJ1Ull6TTZ5bUxOS0pqTmRuVERCSEd1OVd1UFJvU0dUY1NkNXF1TWV2Y0RIQ2s1V0c3OVV6cWJaQzB2bGhTcXg4RTBLVmF2ZEZXWGQ5VEE?oc=5",
+      "id": "reddit-idx-25e093b9dfcb",
+      "title": "My oil painting of Pringles and Caviar",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0VJYTZnVHVYdGctaV8xUlBvUzgtT3FVRnhQcnBVVmRUQlhUb2F6RG9NNG9uWk9uQUptcWY5a2xZRGFUOFBpRUpydEpzVl82R0VDRldVYTY0RXN0N1d0V3ZjUTQxaF9zeFptSzBRZ09heXdQaHN2T2Z6MWtDTzBIYllHYmk0VkJnMGlmak4ydmNLbExS?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-28T20:55:40.000Z",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-29T16:11:27.000Z",
       "hotScore": 88,
       "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
+        "metric": "Trending thread · r/painting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Built an archive of historic art exhibitions using open museum data — t…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"My oil painting of Pringles and Caviar\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
       "keywords": [
-        "museum",
-        "arthistory",
-        "built",
-        "archive",
-        "historic"
+        "painting",
+        "oil painting",
+        "pringles",
+        "caviar"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -402,83 +379,136 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-25e093b9dfcb",
-      "title": "My oil painting of Pringles and Caviar",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0VJYTZnVHVYdGctaV8xUlBvUzgtT3FVRnhQcnBVVmRUQlhUb2F6RG9NNG9uWk9uQUptcWY5a2xZRGFUOFBpRUpydEpzVl82R0VDRldVYTY0RXN0N1d0V3ZjUTQxaF9zeFptSzBRZ09heXdQaHN2T2Z6MWtDTzBIYllHYmk0VkJnMGlmak4ydmNLbExS?oc=5",
+      "id": "reddit-idx-b55f28a08e6d",
+      "title": "Hey guys what do your think of these prints? (Also feel free to download as wallpapers for any mobile device as it’s free 🙂) RGB warning ⚠️",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYjg2VFE0Wi1SRGszd2EwSTducUVuSzNndWlPN3B0bGZSdVlHVEJXRFotM3ZFVUd6bGZBb0VIY2dBTlBCNGhVQ0pQai1ONjhMQzJTLVBDc0FDcFdXWjVvcEh3eDRhbXdFaXpGbWx5djExZTI4ZXVrQTNROWNDRFRpcU9ndlhLeUNXYlc1RFVCbWtvX3NLY0pubUJaMDFVNS1RMzFTMHlSTEgxSWs?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/painting",
-      "publishedAt": "2026-12-29T16:11:27.000Z",
+      "sourceLabel": "r/DigitalPainting",
+      "publishedAt": "2026-12-30T20:57:52.000Z",
       "hotScore": 88,
       "engagement": {
-        "metric": "Trending thread · r/painting",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"My oil painting of Pringles and Caviar\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
-      "keywords": [
-        "painting",
-        "oil painting",
-        "pringles",
-        "caviar"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-54744bd758ae",
-      "title": "r/painting on Reddit: Finally sharing my art on Reddit, just finished this one tonight",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFNLZUs1T21SdTN3eGVaRXVVM1U2QnJKZGN5QjFvZlF6TmpPWHNoOUJPVVpwV1BNbEdnNVJLNlNBdmtVSHpiQlZILUFXLWk4dVpFakVLOVJnRDBqMzk3cktILXduMktZemV5dzJ1a2xQRG9WN0R1Z0lLYTNYWXFmcWtfRERyU1Z3RmpsdndZTzBmMnJLeVgxU2VPY2hkS1E?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/painting",
-      "publishedAt": "2026-12-30T00:10:25.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/painting",
+        "metric": "Trending thread · r/DigitalPainting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"r/painting on Reddit: Finally sharing my art on Reddit, just finished t…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Hey guys what do your think of these prints? (Also feel free to downloa…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "painting",
-        "finally",
-        "sharing",
-        "finished",
-        "tonight"
+        "prints",
+        "digitalpainting",
+        "guys",
+        "think",
+        "these"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-757a691a9a35",
-      "title": "After seeing Dune, I knew I had to finally make a Dune inspired painting. Here's Astro cruising on a sandworm !!",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX2RWaWtSMjBwMFUzYWo1RWVqSUFJMHNDODNYVkVxUmpDZXdSZUtMTVlJT2VDQXZMMEhjdVVmdHZEWTJUVmstQm11MFpKLVNGYmlKM2pjN2VIQVJzMW9DVXJoT2MtR09vUW9YMnFMTTZNTU9Bc200TDNMam5XMkxTYkdWVEdPUnZ3Z24wY09QNUZiRncwRGw0cW5mMkloa2Y4SlE?oc=5",
+      "id": "reddit-idx-0dbd84f2e2e3",
+      "title": "r/Illustration",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83NGpCSkVpRGZrMDh0VFNWRmV5QjJoZXNMSXF6WTBtV3QyUjBqSHRNYzZlUXdpLWE1cjBJZUl1Z0VlUzBsUGRpT3Y4YlpsMllzdzc0VFQwcnk3X2NxMVdvSDNUeGtvVlNVMnRObWQyNDVBMlY4cFFydw?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/painting",
-      "publishedAt": "2026-12-29T15:53:41.000Z",
+      "sourceLabel": "r/Illustration",
+      "publishedAt": "2026-12-30T17:54:36.000Z",
       "hotScore": 88,
       "engagement": {
-        "metric": "Trending thread · r/painting",
+        "metric": "Trending thread · r/Illustration",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"r/Illustration\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "illustration"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-b4334ec2f3e0",
+      "title": "I love criticism that modernist and contemporary art is lazy and uninspiring, the very notion and essence of culture",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPam1DUVB0TTh6S3pPVWtKNWdNX1o1VDhaTm5CSkR5QVBxandKajcxTlZkMHdZTzNvejRTbWFNYk5qM0owN2dZMXBFdlNIS0ZGc0hZYkZVRG1lTzVOVlNBM05FUkw3d1FVMl83eHdhRU9RZDNTWlA3bVQ1ZXVZY2JqOXFIRmN5OHp6Vm9VMG55RGdUWUJaeVY5enFLTmx6TjBHSjE3aw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-26T18:05:18.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"I love criticism that modernist and contemporary art is lazy and uninsp…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
+      "keywords": [
+        "contemporary art",
+        "arthistory",
+        "love",
+        "criticism",
+        "modernist"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-e2a50001b3dc",
+      "title": "Built an archive of historic art exhibitions using open museum data — tracing which surviving paintings hung together in the same rooms",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ19uVVZ2NE9Ca2dEVHRKNHpZSnZla3U4c2xwTjhCSVdZSmQ3c0phblQ4NEoxbWN0S3FIaWVGTjl2ajU0UTcxMDh5S3NubS1RVlJ1Ull6TTZ5bUxOS0pqTmRuVERCSEd1OVd1UFJvU0dUY1NkNXF1TWV2Y0RIQ2s1V0c3OVV6cWJaQzB2bGhTcXg4RTBLVmF2ZEZXWGQ5VEE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-28T20:55:40.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"After seeing Dune, I knew I had to finally make a Dune inspired paintin…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "rewriteAngle": "Adapt \"Built an archive of historic art exhibitions using open museum data — t…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
       "keywords": [
-        "painting",
-        "seeing",
-        "dune",
-        "knew",
-        "finally"
+        "museum",
+        "arthistory",
+        "built",
+        "archive",
+        "historic"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-f8c1c543c421",
+      "title": "How to Choose Art Based on Your Interior Design Taste",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTTVYMzJPcmZLMlF0TTQzMFBGZUdCdUhOU25OeUxnRUs1Z0p5dmJFLWotSmU2eU9vMEVTaGpBeTVvcjdnN3dJMk5kb3VnS1lOTFBTVy12bkhZSlh2ZTg5UTU5azhIazcyWlpwY1VBckJJZDBwTktmZWpUbUZpR3V1bmhLeHhpVVRHdWNxSQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Artsy",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · Artsy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"How to Choose Art Based on Your Interior Design Taste\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "interior",
+        "studio",
+        "choose",
+        "based",
+        "design"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -507,34 +537,6 @@
         "pierre",
         "soulages",
         "biography"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-8b989ee27f59",
-      "title": "Modern Art and Music: An Everlasting Exchange",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGbnFVSGowbjVLOC1lQnY1aWNXRmllT0tMMmg0dVlKRmR4aENObUhOYXlIdTBtdTFXN3VRdWQ2c01PN3diUFBYQXFta3pCUXMyZXNOejNyT3docVBQXy1n?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · TheCollector",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "hotScore": 80,
-      "engagement": {
-        "metric": "Google News · TheCollector",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"Modern Art and Music: An Everlasting Exchange\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "modern art",
-        "studio",
-        "modern",
-        "music",
-        "everlasting"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -597,40 +599,40 @@
       "summary": null
     },
     {
-      "id": "gnews-4bbcb7da3aec",
-      "title": "MassMu opens 'Modern Moments' exhibition",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWTNGUlI2ellCZ09YazEwWXUtUFpjM0RDdmxiY01QX19HQTNCREE0NzFhY2lzLWRFUmVsWUdYR2t5T3pxSHhEZHZXb2hfTlFPSjdsNzhLMktqb1FYNlM3VEVoNGh1N3dJcVNfQXBZVGlOUnZLSTkxRmJQT0xhZ1ZEWl85YXc3OWotTDVXaGMzeEZ4YjZjY2ZxVERTVkJCT0dYUVVhLV9sYjg4eVo2X3ExWGxoVWdmTkU?oc=5",
+      "id": "gnews-8b989ee27f59",
+      "title": "Modern Art and Music: An Everlasting Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGbnFVSGowbjVLOC1lQnY1aWNXRmllT0tMMmg0dVlKRmR4aENObUhOYXlIdTBtdTFXN3VRdWQ2c01PN3diUFBYQXFta3pCUXMyZXNOejNyT3docVBQXy1n?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Massillon Independent",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "sourceLabel": "Google News · TheCollector",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
       "hotScore": 77,
       "engagement": {
-        "metric": "Google News · Massillon Independent",
+        "metric": "Google News · TheCollector",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"MassMu opens 'Modern Moments' exhibition\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "suggestedSilo": "shop",
+      "rewriteAngle": "Explore \"Modern Art and Music: An Everlasting Exchange\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
       "keywords": [
-        "exhibition",
+        "modern art",
         "studio",
-        "massmu",
-        "opens",
-        "modern"
+        "modern",
+        "music",
+        "everlasting"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gtrends-us-b0363a3d262f",
-      "title": "lake tahoe snow storm — ‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-      "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+      "id": "gtrends-us-da2fb1455813",
+      "title": "west coast new years countdown — What Are You Doing New Year’s Eve?",
+      "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-31T07:30:00.000Z",
+      "publishedAt": "2027-01-01T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -640,25 +642,25 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"lake tahoe snow storm ‘Extreme’ Avalanche Threat in California Prompts…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"west coast new years countdown What Are You Doing New Year’s Eve?\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "lake",
-        "tahoe",
-        "snow"
+        "west",
+        "coast",
+        "years"
       ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
-      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5m9vF8nUDWd_xtdN77xmYtPVpDgNT2vuNG8_zIMOjcjWDfQ6cmm1rZNmRHIU",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "What Are You Doing New Year’s Eve?"
     },
     {
-      "id": "gtrends-us-e8f9b2093a79",
-      "title": "bar — What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
-      "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+      "id": "gtrends-us-beb3adcd93e1",
+      "title": "california new years countdown live — How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027",
+      "url": "https://parade.com/news/how-to-watch-disneylands-new-years-eve-fireworks-live-stream",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-31T07:30:00.000Z",
+      "publishedAt": "2027-01-01T07:40:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -668,17 +670,17 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"bar What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"california new years countdown live How to Watch Disneyland’s New Year’…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "happened",
-        "aired",
-        "harry"
+        "california",
+        "years",
+        "countdown"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series"
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZfmPOQYiuPFFFFi-ZTN8MeBKyrtvUAD429V0wAeV0_i_eAxo6xy2PFHut1Y",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027"
     }
   ]
 }
