@@ -1,8 +1,8 @@
 {
   "site": "OchrePaper",
   "domain": "ochrepaper.com",
-  "date": "2027-01-01",
-  "scannedAt": "2027-01-01T14:58:30+07:00",
+  "date": "2027-01-02",
+  "scannedAt": "2027-01-02T14:37:31+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -33,7 +33,7 @@
     },
     "google-news": {
       "ok": true,
-      "fetched": 31,
+      "fetched": 30,
       "errors": []
     },
     "google-trends": {
@@ -43,6 +43,62 @@
     }
   },
   "items": [
+    {
+      "id": "press-abc6e9f987b9",
+      "title": "Illuminating Exhibition Shows How Korean Artists Found New Inspiration in Postwar Paris",
+      "url": "https://mymodernmet.com/etrangers-a-paris-exhibition-seoul/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2027-01-01T20:15:13.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Illuminating Exhibition Shows How Korean Artists Found New Inspiration…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "keywords": [
+        "exhibition",
+        "editorial",
+        "illuminating",
+        "shows",
+        "korean"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/etrangers-a-paris-2.jpg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Illuminating Exhibition Shows How Korean Artists Found New Inspiration in Postwar Paris For generations, Paris has been a global art capital, attracting artists from around the world seeking creative inspiration. A ne…"
+    },
+    {
+      "id": "press-c9337de93d79",
+      "title": "Artist Combines Sacred Geometry and Reiki To Create Mesmerizing Woven Art",
+      "url": "https://mymodernmet.com/sacred-woven-threads-reiki-art/",
+      "source": "direct-rss",
+      "sourceLabel": "My Modern Met",
+      "publishedAt": "2027-01-01T17:35:55.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "My Modern Met · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Artist Combines Sacred Geometry and Reiki To Create Mesmerizing Woven A…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "artist",
+        "editorial",
+        "combines",
+        "sacred",
+        "geometry"
+      ],
+      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/sacred-woven-threads-reiki-art-2.jpeg",
+      "imageSourceDomain": "mymodernmet.com",
+      "summary": "Artist Combines Sacred Geometry and Reiki To Create Mesmerizing Woven Art How can we infuse art with intention? This is the focus of artist Catherine Hiles’ work, which combines the spiritual practice of reiki with th…"
+    },
     {
       "id": "press-5206eea83576",
       "title": "Gunpowder on Canvas Offers a Beautiful and Poignant Way of Expressing Our Modern World",
@@ -100,13 +156,41 @@
       "summary": "Artist Uses Simple Wooden Sculptures to Explore the Divisions Shaping Our Society Nova Scotia-based artist Craig Doiron of Wood Stitch Studio uses simple blocks of wood to visualize the complex societal issues of our…"
     },
     {
+      "id": "press-1edd1f2ff65b",
+      "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
+      "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
+      "source": "direct-rss",
+      "sourceLabel": "Creative Bloq",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Creative Bloq · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"Sketchbook showcase: ballpoint drawings help this artist define his vis…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "sketchbook",
+        "artist",
+        "editorial",
+        "showcase",
+        "ballpoint"
+      ],
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1920-80.jpg",
+      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
+      "summary": "André Pelaes David finds strength in simplicity."
+    },
+    {
       "id": "press-1e01dd604fd4",
       "title": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts",
       "url": "https://mymodernmet.com/wally-dion-grass-quilts-ngv-triennial/",
       "source": "direct-rss",
       "sourceLabel": "My Modern Met",
       "publishedAt": "2026-12-31T17:35:25.000Z",
-      "hotScore": 98,
+      "hotScore": 95,
       "engagement": {
         "metric": "My Modern Met · Image ready",
         "upvotes": null,
@@ -128,41 +212,13 @@
       "summary": "Vast Prairie Ecosystem Celebrated Through a Series of Monumental Translucent Quilts In 2022, Canadian artist Wally Dion began working on a textile art project. Titled Grass Quilts, the endeavor pays tribute to each el…"
     },
     {
-      "id": "press-8de766b1408f",
-      "title": "Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played",
-      "url": "https://mymodernmet.com/louise-paramor-chess-set-ngv/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-31T15:45:19.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played…\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "artist",
-        "sculpture",
-        "editorial",
-        "challenges",
-        "game"
-      ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/louise-paramor-chess-set-4.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Artist Challenges You to a Game of Chess Unlike Any You’ve Ever Played Artist Louise Paramor brings the game of chess to life in her large-scale participatory sculpture, Chess set, as part of the NGV Triennial 2026 in…"
-    },
-    {
       "id": "press-aeea13304f1a",
       "title": "6 artists who inspired us to pick up a pencil in 2026",
       "url": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026",
       "source": "direct-rss",
       "sourceLabel": "Creative Bloq",
       "publishedAt": "2026-12-31T14:00:00.000Z",
-      "hotScore": 98,
+      "hotScore": 95,
       "engagement": {
         "metric": "Creative Bloq · Image ready",
         "upvotes": null,
@@ -184,88 +240,60 @@
       "summary": "These artists show that pencil on paper still stands out in digital times."
     },
     {
-      "id": "press-134d0685c232",
-      "title": "How to paint beautiful foliage with gouache",
-      "url": "https://www.creativebloq.com/how-to/how-to-paint-beautiful-foliage-with-gouache",
+      "id": "press-16e7807b38a3",
+      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
+      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
       "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "hotScore": 98,
+      "sourceLabel": "Colossal",
+      "publishedAt": "2026-12-21T20:00:00.000Z",
+      "hotScore": 92,
       "engagement": {
-        "metric": "Creative Bloq · Image ready",
+        "metric": "Colossal · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"How to paint beautiful foliage with gouache Learn how to create gorgeou…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "suggestedSilo": "swatches",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color \"First…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
-        "gouache",
+        "studio",
+        "acrylic",
         "editorial",
-        "paint",
-        "beautiful",
-        "foliage"
+        "prism-like",
+        "pavilion"
       ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/t2T8HJbjMTSh45DY3Hs7vN-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Learn how to create gorgeous green backgrounds with this step-by-step guide."
+      "imageUrl": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+      "imageSourceDomain": "thisiscolossal.com",
+      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little…"
     },
     {
-      "id": "press-e3722b41565a",
-      "title": "There's an air of classic Disney to this artist's whimsical sketches",
-      "url": "https://www.creativebloq.com/features/theres-an-air-of-classic-disney-to-this-artists-whimsical-sketches",
-      "source": "direct-rss",
-      "sourceLabel": "Creative Bloq",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "hotScore": 98,
+      "id": "reddit-idx-d7cafee4a3c4",
+      "title": "I met this Guna woman in Panama and painted her portrait in oil. Here's the whole process, from pencil to finished painting.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3FNY0x5TC05Z3pCRGpFWkh0Njd5eldIa3ZjQkt4NlY4eEw1UDRlMjgxbGhEaGl0ajUtd0ROaVh3bEg1Ym5RemRxOEVBVjNnRDIwbjh3ZTVsemNaN2lWdEp2aEVobWN2M1J2V2VYR1Bma3BrNWI5SzloUjMxMGVrN3pTUEVrZEtxT2Z2Y1lZSGRBUFRISVFoNDU4dU9EYzJp?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2027-01-01T01:59:54.000Z",
+      "hotScore": 88,
       "engagement": {
-        "metric": "Creative Bloq · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"There's an air of classic Disney to this artist's whimsical sketches Ta…\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
-      "keywords": [
-        "sketchbook",
-        "artist",
-        "editorial",
-        "classic",
-        "disney"
-      ],
-      "imageUrl": "https://cdn.mos.cms.futurecdn.net/Zvzsczr2hh3TpKPzjE2g7H-1920-80.jpg",
-      "imageSourceDomain": "cdn.mos.cms.futurecdn.net",
-      "summary": "Take a peek inside Aneta Fontner-Dorozynska's sketchbook."
-    },
-    {
-      "id": "press-390f676d4c46",
-      "title": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art",
-      "url": "https://mymodernmet.com/farah-khan-willies-gan/",
-      "source": "direct-rss",
-      "sourceLabel": "My Modern Met",
-      "publishedAt": "2026-12-30T15:45:09.000Z",
-      "hotScore": 95,
-      "engagement": {
-        "metric": "My Modern Met · Image ready",
+        "metric": "Trending thread · r/painting",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Fashion House Reimagines 19th-Century Paintings as Intricately Beaded W…\" into a critique, exhibition, and spatial-composition essay explaining how artworks shape light, visual balance, and mood.",
+      "rewriteAngle": "Adapt \"I met this Guna woman in Panama and painted her portrait in oil. Here's…\" into an original studio guide with archival material specs and visual swatch callouts.",
       "keywords": [
-        "gallery",
-        "editorial",
-        "fashion",
-        "house",
-        "reimagines"
+        "painting",
+        "guna",
+        "woman",
+        "panama",
+        "painted"
       ],
-      "imageUrl": "https://mymodernmet.com/wp/wp-content/uploads/2026/12/farah-khan-willies-gan-14.jpg",
-      "imageSourceDomain": "mymodernmet.com",
-      "summary": "Fashion House Reimagines 19th-Century Paintings as Intricately Beaded Works of Wearable Art The National Gallery of Victoria in Melbourne, Australia, is home to a remarkable collection of 19th-century European paintin…"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "reddit-idx-1572041f3668",
@@ -274,7 +302,7 @@
       "source": "reddit",
       "sourceLabel": "r/DigitalPainting",
       "publishedAt": "2026-12-31T12:39:54.000Z",
-      "hotScore": 91,
+      "hotScore": 88,
       "engagement": {
         "metric": "Trending thread · r/DigitalPainting",
         "upvotes": null,
@@ -290,89 +318,6 @@
         "started",
         "drawing",
         "couple"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-c00df434d605",
-      "title": "Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was a core member of The Hague School, and gave Van Gogh some of his first painting lessons.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbC16YWVvUWtkYy1XZEh4UGt2UXpuX0dydWFMaFFaM0VXU0dleE9rc0o0U0hXN00zdEtzSWg0Q0JZeE5lRGxIaEcyN3duS3pla3RhTTItYkl5VkMySU9GM01sOGNjdWlGRnJYalUwRDZnZUMtOVhJWU1GNTgwOWZFUzF5Y19lWlJ6M0RmY0F2c3UzVEdjdDJWbWx2UVRxRmhhNVE?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/ArtHistory",
-      "publishedAt": "2026-12-29T12:42:11.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/ArtHistory",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "painting",
-        "arthistory",
-        "winter",
-        "landscapes",
-        "dutch"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-25e093b9dfcb",
-      "title": "My oil painting of Pringles and Caviar",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0VJYTZnVHVYdGctaV8xUlBvUzgtT3FVRnhQcnBVVmRUQlhUb2F6RG9NNG9uWk9uQUptcWY5a2xZRGFUOFBpRUpydEpzVl82R0VDRldVYTY0RXN0N1d0V3ZjUTQxaF9zeFptSzBRZ09heXdQaHN2T2Z6MWtDTzBIYllHYmk0VkJnMGlmak4ydmNLbExS?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/painting",
-      "publishedAt": "2026-12-29T16:11:27.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/painting",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "supplies",
-      "rewriteAngle": "Turn \"My oil painting of Pringles and Caviar\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
-      "keywords": [
-        "painting",
-        "oil painting",
-        "pringles",
-        "caviar"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-1391c0604a5b",
-      "title": "me and my gf (on the right) went to do a live painting at an indian wedding",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWtaY1E5MFYyWjZLN0RxVkNVcXNiaXdTbFhTLTVRRzBaamNidFBJbUhWVWFYMkpsdjk4Vk5YbWFmWkRQelBESHRKZjExd0VINE5qT05WLUN4OHprRWw4WmJCd2VNWGM0bmVHT1lyVjJhUm9Ba0lFWml3Vmo2ZkhTWlZyQWIzNzRtQ3FxTGRmVE5FcTBZSzFyVURoYw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/painting",
-      "publishedAt": "2026-12-29T10:27:32.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/painting",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Adapt \"me and my gf (on the right) went to do a live painting at an indian wed…\" into an original studio guide with archival material specs and visual swatch callouts.",
-      "keywords": [
-        "painting",
-        "right",
-        "went",
-        "live",
-        "indian"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -407,30 +352,6 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-0dbd84f2e2e3",
-      "title": "r/Illustration",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83NGpCSkVpRGZrMDh0VFNWRmV5QjJoZXNMSXF6WTBtV3QyUjBqSHRNYzZlUXdpLWE1cjBJZUl1Z0VlUzBsUGRpT3Y4YlpsMllzdzc0VFQwcnk3X2NxMVdvSDNUeGtvVlNVMnRObWQyNDVBMlY4cFFydw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/Illustration",
-      "publishedAt": "2026-12-30T17:54:36.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/Illustration",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "shop",
-      "rewriteAngle": "Explore \"r/Illustration\" as a modern/contemporary art-movement, illustration, or visual-perspective essay, then close with subtle external references for readers who want to study further.",
-      "keywords": [
-        "illustration"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "reddit-idx-b4334ec2f3e0",
       "title": "I love criticism that modernist and contemporary art is lazy and uninspiring, the very notion and essence of culture",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPam1DUVB0TTh6S3pPVWtKNWdNX1o1VDhaTm5CSkR5QVBxandKajcxTlZkMHdZTzNvejRTbWFNYk5qM0owN2dZMXBFdlNIS0ZGc0hZYkZVRG1lTzVOVlNBM05FUkw3d1FVMl83eHdhRU9RZDNTWlA3bVQ1ZXVZY2JqOXFIRmN5OHp6Vm9VMG55RGdUWUJaeVY5enFLTmx6TjBHSjE3aw?oc=5",
@@ -459,6 +380,34 @@
       "summary": null
     },
     {
+      "id": "reddit-idx-c00df434d605",
+      "title": "Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was a core member of The Hague School, and gave Van Gogh some of his first painting lessons.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbC16YWVvUWtkYy1XZEh4UGt2UXpuX0dydWFMaFFaM0VXU0dleE9rc0o0U0hXN00zdEtzSWg0Q0JZeE5lRGxIaEcyN3duS3pla3RhTTItYkl5VkMySU9GM01sOGNjdWlGRnJYalUwRDZnZUMtOVhJWU1GNTgwOWZFUzF5Y19lWlJ6M0RmY0F2c3UzVEdjdDJWbWx2UVRxRmhhNVE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/ArtHistory",
+      "publishedAt": "2026-12-29T12:42:11.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/ArtHistory",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"Winter landscapes by Dutch painter Anton Mauve (1838 - 1888). Mauve was…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "arthistory",
+        "winter",
+        "landscapes",
+        "dutch"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "reddit-idx-e2a50001b3dc",
       "title": "Built an archive of historic art exhibitions using open museum data — tracing which surviving paintings hung together in the same rooms",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ19uVVZ2NE9Ca2dEVHRKNHpZSnZla3U4c2xwTjhCSVdZSmQ3c0phblQ4NEoxbWN0S3FIaWVGTjl2ajU0UTcxMDh5S3NubS1RVlJ1Ull6TTZ5bUxOS0pqTmRuVERCSEd1OVd1UFJvU0dUY1NkNXF1TWV2Y0RIQ2s1V0c3OVV6cWJaQzB2bGhTcXg4RTBLVmF2ZEZXWGQ5VEE?oc=5",
@@ -481,6 +430,61 @@
         "built",
         "archive",
         "historic"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-25e093b9dfcb",
+      "title": "My oil painting of Pringles and Caviar",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0VJYTZnVHVYdGctaV8xUlBvUzgtT3FVRnhQcnBVVmRUQlhUb2F6RG9NNG9uWk9uQUptcWY5a2xZRGFUOFBpRUpydEpzVl82R0VDRldVYTY0RXN0N1d0V3ZjUTQxaF9zeFptSzBRZ09heXdQaHN2T2Z6MWtDTzBIYllHYmk0VkJnMGlmak4ydmNLbExS?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-29T16:11:27.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "supplies",
+      "rewriteAngle": "Turn \"My oil painting of Pringles and Caviar\" into an SEO-ready traditional or digital painting tutorial unpacking brushwork, value hierarchy, workflow steps, and practical studio craft.",
+      "keywords": [
+        "painting",
+        "oil painting",
+        "pringles",
+        "caviar"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-1391c0604a5b",
+      "title": "me and my gf (on the right) went to do a live painting at an indian wedding",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQWtaY1E5MFYyWjZLN0RxVkNVcXNiaXdTbFhTLTVRRzBaamNidFBJbUhWVWFYMkpsdjk4Vk5YbWFmWkRQelBESHRKZjExd0VINE5qT05WLUN4OHprRWw4WmJCd2VNWGM0bmVHT1lyVjJhUm9Ba0lFWml3Vmo2ZkhTWlZyQWIzNzRtQ3FxTGRmVE5FcTBZSzFyVURoYw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/painting",
+      "publishedAt": "2026-12-29T10:27:32.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/painting",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "wall-art-guides",
+      "rewriteAngle": "Adapt \"me and my gf (on the right) went to do a live painting at an indian wed…\" into an original studio guide with archival material specs and visual swatch callouts.",
+      "keywords": [
+        "painting",
+        "right",
+        "went",
+        "live",
+        "indian"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -571,12 +575,12 @@
       "summary": null
     },
     {
-      "id": "gnews-78a965dc081b",
-      "title": "Color of the Year 2027: Here Are the Hues Paint Companies Predict You’ll Be Seeing Everywhere",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVNtSGN1TDBwWnFuSFZyVjY3b29sTHVOb3FfWF8xUTZyeXZKSnFQY1ZmSVZKS0hqZUZmVU5UZU5MejI4QkFHdVEzcEFjd3pTT1JxTmZUVVJLWjh3Rm01ZUtQYlN2b3pRQlY4eWRsYXdpZV9mVTRyNk9sa0tuVW9NRXBYNDk2OWJMOXRYbFJUTlNoZW5zYmxiZEltTExMb1dzSnUtdjhGYw?oc=5",
+      "id": "gnews-33cad1bf49fe",
+      "title": "The Delicious Murk: 2027’s Color Palette Is Moodier and Muddier",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHl3VXYxRTA1eS1YRENzd0dDVTJ6VlBaTmItY1pPdDFZSFRSMms4SGJOVjU0VU8xZWZlZk1Na25FSk44LThUekZLSGJHZnFDTFN4S2sxbk43TTRONmlFN3BsWWJiWnJzY3U0dzhYdmxoV2I2bUJpUW5iQW1zcWdWX3NiakwtT0RrNmN0NnZwX0lkQk5ReEtFM1RPeklKYUo5NjhmS3dB?oc=5",
       "source": "google-news",
       "sourceLabel": "Google News · Architectural Digest",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
       "hotScore": 77,
       "engagement": {
         "metric": "Google News · Architectural Digest",
@@ -586,12 +590,12 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "swatches",
-      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"Color of the Year 2027: Here Are the Hues Paint Companies Predict You’l…\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
+      "rewriteAngle": "Write an editorial color-trend and color-theory essay on \"The Delicious Murk: 2027’s Color Palette Is Moodier and Muddier\" unpacking palette harmony, undertones, sRGB/pigment pairings, and cultural mood—no storefront sales copy.",
       "keywords": [
-        "color of the year",
+        "palette",
         "studio",
-        "color",
-        "year",
+        "delicious",
+        "murk",
         "2027"
       ],
       "imageUrl": null,
@@ -627,12 +631,12 @@
       "summary": null
     },
     {
-      "id": "gtrends-us-da2fb1455813",
-      "title": "west coast new years countdown — What Are You Doing New Year’s Eve?",
-      "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+      "id": "gtrends-us-492fd54d7c4a",
+      "title": "cairns taipans — Basketball coach faces lengthy ban after 'impending violence' threat",
+      "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
+      "publishedAt": "2027-01-02T07:20:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -642,45 +646,45 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"west coast new years countdown What Are You Doing New Year’s Eve?\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"cairns taipans Basketball coach faces lengthy ban after 'impending viol…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "west",
-        "coast",
-        "years"
+        "cairns",
+        "taipans",
+        "basketball"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5m9vF8nUDWd_xtdN77xmYtPVpDgNT2vuNG8_zIMOjcjWDfQ6cmm1rZNmRHIU",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "What Are You Doing New Year’s Eve?"
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "Basketball coach faces lengthy ban after 'impending violence' threat"
     },
     {
-      "id": "gtrends-us-beb3adcd93e1",
-      "title": "california new years countdown live — How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027",
-      "url": "https://parade.com/news/how-to-watch-disneylands-new-years-eve-fireworks-live-stream",
+      "id": "gtrends-us-cb1e2e110bfa",
+      "title": "maria timofeeva — January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market",
+      "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5c08389f-92f4-4ae4-bddd-f8c651e6e730/",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
+      "publishedAt": "2027-01-02T07:20:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "200+ searches (US)",
+        "metric": "100+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "200+"
+        "approxTraffic": "100+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "wall-art-guides",
-      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"california new years countdown live How to Watch Disneyland’s New Year’…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
+      "rewriteAngle": "Seasonal cultural pulse: keep an eye on \"maria timofeeva January 2, 2027: Caroline Dolehide vs Oksana Selekhmete…\" only if pairing with a timely color palette or editorial wall-art moodboard.",
       "keywords": [
         "us",
         "trend",
-        "california",
-        "years",
-        "countdown"
+        "maria",
+        "timofeeva",
+        "january"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZfmPOQYiuPFFFFi-ZTN8MeBKyrtvUAD429V0wAeV0_i_eAxo6xy2PFHut1Y",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027"
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFljESHhpQ0tk7yytTT2la7x09A1-I8Cq8YBWq98SmtO3RJN3XaahOwI8V6zY",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market"
     }
   ]
 }
